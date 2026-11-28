@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "45eaa7f4d78f22b8",
+      "title": "President Barrow Urges Kiang West Voters to Re-Elect Him, Promises Further Development",
+      "summary": "By Makutu Manneh President Adama Barrow has urged voters in Kiang West to support his re-election bid in the December 5 presidential election, citing his administration’s development record and pledging to expand access to essential services if granted another five-year mandat...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/president-barrow-urges-kiang-west-voters-to-re-elect-him-promises-further-development/",
+      "publishedAt": "2026-11-28T17:07:18.000Z",
+      "collectedAt": "2026-11-28T19:52:34.770Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "41fd6ef99bd6d98b",
       "title": "Five Years On, Trust Bank Deepens Partnership With Bwiam General Hospital With D200,000 Donation",
       "summary": "By Makutu Manneh Trust Bank Ltd. has marked five years of partnership with Bwiam General Hospital by donating essential cleaning supplies and other materials valued at D200,000 to the hospital’s maternity ward as part of its 2026 corporate social responsibility (CSR) initiativ...",
@@ -873,7 +897,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-11-28T10:09:40.414Z",
+      "collectedAt": "2026-11-28T19:52:33.294Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -896,7 +920,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-11-28T10:09:40.414Z",
+      "collectedAt": "2026-11-28T19:52:33.294Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -912,7 +936,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-28T10:09:46.891Z",
-    "count": 38
+    "generatedAt": "2026-11-28T19:52:38.855Z",
+    "count": 39
   }
 }

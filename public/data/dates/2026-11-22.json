@@ -210,34 +210,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "8eaf5deee8043291",
-      "title": "Political Analyst Juwara Says December Presidential Race Remains Open, With No Clear Frontrunner",
-      "summary": "By Makutu Manneh Political analyst Lamin Juwara has said the 5 December 2026 presidential election remains wide open, with no candidate yet assured of victory. Speaking on The Brunch show on Kerr Fatou on Saturday, Juwara described the race as fluid, noting that many voters ar...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-says-december-presidential-race-remains-open-with-no-clear-frontrunner/",
-      "publishedAt": "2026-11-22T00:27:04.000Z",
-      "collectedAt": "2026-11-22T06:19:22.523Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-28T10:09:46.891Z",
-    "count": 10
+    "generatedAt": "2026-11-28T19:52:38.855Z",
+    "count": 9
   }
 }

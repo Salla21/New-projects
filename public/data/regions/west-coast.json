@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "71d4dc5640bdccd4",
+      "title": "Team Gambia’s Lamin J. Darboe Warns Against Electing Barrow to a Third Term",
+      "summary": "By Makutu Manneh Lamin J. Darboe, the presidential candidate of the Team Gambia Grand Coalition, has urged Gambians to reject President Adama Barrow’s bid for a third term, warning that his re-election could pave the way for him to remain in power for as long as 20 years. Spea...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/team-gambias-lamin-j-darboe-warns-against-electing-barrow-to-a-third-term/",
+      "publishedAt": "2026-11-28T17:03:57.000Z",
+      "collectedAt": "2026-11-28T19:52:34.770Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4871e162c2efd447",
       "title": "Dr Lamin J. Darbo Pledges One Term & New Gambia",
       "summary": "By Louise Jobe and Hatab Nyang Team Gambia Grand Coalition presidential candidate Dr Lamin J. Darbo has pledged to serve for one five-year term if elected on December 5, saying he would not contest or support a candidate in the 2031 presidential election. Speaking during the c...",
@@ -351,30 +374,6 @@
       "status": "published"
     },
     {
-      "id": "8eaf5deee8043291",
-      "title": "Political Analyst Juwara Says December Presidential Race Remains Open, With No Clear Frontrunner",
-      "summary": "By Makutu Manneh Political analyst Lamin Juwara has said the 5 December 2026 presidential election remains wide open, with no candidate yet assured of victory. Speaking on The Brunch show on Kerr Fatou on Saturday, Juwara described the race as fluid, noting that many voters ar...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-says-december-presidential-race-remains-open-with-no-clear-frontrunner/",
-      "publishedAt": "2026-11-22T00:27:04.000Z",
-      "collectedAt": "2026-11-22T06:19:22.523Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "7df537de5df55004",
       "title": "D170,000 Gone? Man Says He Paid Father for Marriage That Never Happened",
       "summary": "A father in Kololi has denied receiving more than D170,000 from a young man who wanted…\nThe post D170,000 Gone? Man Says He Paid Father for Marriage That Never Happened appeared first on What's On Gambia.",
@@ -383,7 +382,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/d170000-gone-man-says-he-paid-father-for-marriage-that-never-happened/",
       "publishedAt": "2026-11-04T06:20:12.000Z",
-      "collectedAt": "2026-11-28T10:09:40.414Z",
+      "collectedAt": "2026-11-28T19:52:33.294Z",
       "region": "west-coast",
       "categories": [],
       "contentType": "article",
@@ -397,7 +396,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-28T10:09:46.891Z",
+    "generatedAt": "2026-11-28T19:52:38.855Z",
     "count": 17
   }
 }
