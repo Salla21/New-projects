@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "76f97f038b9d77e3",
+      "title": "Darboe Urges Supporters to Turn Enthusiasm Into Votes as Thousands Welcome Him Home",
+      "summary": "By Seedy Jobe Thousands of supporters welcomed ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, to his residence in Pipeline on Sunday following his return from a campaign tour, as the opposition leader urged supporters to translate their enthusiasm ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-supporters-to-turn-enthusiasm-into-votes-as-thousands-welcome-him-home/",
+      "publishedAt": "2026-11-29T18:22:17.000Z",
+      "collectedAt": "2026-11-29T20:20:06.810Z",
+      "region": "kanifing",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "ec8469d0b9864041",
       "title": "KMC Rejects LG Service Commission Appointment of Director of Finance & Acting CEO",
       "summary": "By Yankuba Jallow Mrs Joanna Hall’s attempt to return to her former position as Director of Finance at the Kanifing Municipal Council (KMC) has met fresh resistance after the KMC General Council formally rejected her proposed reinstatement. The Local Government Service Commiss...",
@@ -114,7 +139,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-29T10:11:09.406Z",
-    "count": 5
+    "generatedAt": "2026-11-29T20:20:10.919Z",
+    "count": 6
   }
 }

@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "76f97f038b9d77e3",
+      "title": "Darboe Urges Supporters to Turn Enthusiasm Into Votes as Thousands Welcome Him Home",
+      "summary": "By Seedy Jobe Thousands of supporters welcomed ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, to his residence in Pipeline on Sunday following his return from a campaign tour, as the opposition leader urged supporters to translate their enthusiasm ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-supporters-to-turn-enthusiasm-into-votes-as-thousands-welcome-him-home/",
+      "publishedAt": "2026-11-29T18:22:17.000Z",
+      "collectedAt": "2026-11-29T20:20:06.810Z",
+      "region": "kanifing",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "07317623cc71fe9c",
+      "title": "Darboe Urges Peaceful Change Through Ballot Box, Pledges New Constitution Within 18 Months",
+      "summary": "ANM Ousainu Darboe By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the Gambia First Coalition, a UDP-led alliance, has urged Gambians to pursue political change through peaceful and democratic means, pledging to deliver a new constitution within the first 18 mo...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-peaceful-change-through-ballot-box-pledges-new-constitution-within-18-months-2/",
+      "publishedAt": "2026-11-29T12:32:58.000Z",
+      "collectedAt": "2026-11-29T20:20:06.810Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "748e57ca37e8072a",
+      "title": "Bensouda Challenges Barrow to Debate, Says Elections Should Be About Issues, Not Crowds",
+      "summary": "By Fatou Sillah Talib Ahmed Bensouda, the presidential candidate of UNITE Party and Coalition 2026, has challenged President Adama Barrow to a public debate, arguing that political campaigns should focus on addressing the challenges facing ordinary Gambians rather than competi...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/bensouda-challenges-barrow-to-debate-says-elections-should-be-about-issues-not-crowds/",
+      "publishedAt": "2026-11-29T12:02:43.000Z",
+      "collectedAt": "2026-11-29T20:20:06.810Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "c4d553e0c70bb15f",
       "title": "Manneh Urges Somita Residents Not to Allow Politics to Divide Them",
       "summary": "By Seedy Jobe Ebrima Tabora Manneh, the presidential candidate of the People’s Alliance Party (PAP), has urged Gambians to reject political divisions, tribalism and mistrust, saying no politician is worth sacrificing peaceful coexistence and longstanding community relationship...",
@@ -994,7 +1066,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-29T10:11:09.406Z",
-    "count": 42
+    "generatedAt": "2026-11-29T20:20:10.919Z",
+    "count": 45
   }
 }

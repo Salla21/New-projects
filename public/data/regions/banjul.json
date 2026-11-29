@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "07317623cc71fe9c",
+      "title": "Darboe Urges Peaceful Change Through Ballot Box, Pledges New Constitution Within 18 Months",
+      "summary": "ANM Ousainu Darboe By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the Gambia First Coalition, a UDP-led alliance, has urged Gambians to pursue political change through peaceful and democratic means, pledging to deliver a new constitution within the first 18 mo...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-peaceful-change-through-ballot-box-pledges-new-constitution-within-18-months-2/",
+      "publishedAt": "2026-11-29T12:32:58.000Z",
+      "collectedAt": "2026-11-29T20:20:06.810Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "748e57ca37e8072a",
+      "title": "Bensouda Challenges Barrow to Debate, Says Elections Should Be About Issues, Not Crowds",
+      "summary": "By Fatou Sillah Talib Ahmed Bensouda, the presidential candidate of UNITE Party and Coalition 2026, has challenged President Adama Barrow to a public debate, arguing that political campaigns should focus on addressing the challenges facing ordinary Gambians rather than competi...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/bensouda-challenges-barrow-to-debate-says-elections-should-be-about-issues-not-crowds/",
+      "publishedAt": "2026-11-29T12:02:43.000Z",
+      "collectedAt": "2026-11-29T20:20:06.810Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "c4d553e0c70bb15f",
       "title": "Manneh Urges Somita Residents Not to Allow Politics to Divide Them",
       "summary": "By Seedy Jobe Ebrima Tabora Manneh, the presidential candidate of the People’s Alliance Party (PAP), has urged Gambians to reject political divisions, tribalism and mistrust, saying no politician is worth sacrificing peaceful coexistence and longstanding community relationship...",
@@ -1545,7 +1592,7 @@
       "sourceUrl": "https://thefatunetwork.com/feed/",
       "originalUrl": "https://thefatunetwork.com/gibba-calls-for-united-opposition-as-bensouda-says-barrow-is-the-common-problem/",
       "publishedAt": "2026-11-22T12:42:08.000Z",
-      "collectedAt": "2026-11-29T10:11:03.962Z",
+      "collectedAt": "2026-11-29T20:20:05.643Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1568,7 +1615,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/bedrooms-no-longer-need-nawec-as-glowing-waist-beads-take-over/",
       "publishedAt": "2026-11-18T07:27:50.000Z",
-      "collectedAt": "2026-11-29T10:11:03.833Z",
+      "collectedAt": "2026-11-29T20:20:05.533Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1589,7 +1636,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-11-29T10:11:03.833Z",
+      "collectedAt": "2026-11-29T20:20:05.533Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1612,7 +1659,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/gambians-snub-chella-nigerian-stars-debut-concert-suffers-poor-turnout/",
       "publishedAt": "2026-11-18T07:23:29.000Z",
-      "collectedAt": "2026-11-29T10:11:03.833Z",
+      "collectedAt": "2026-11-29T20:20:05.533Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1633,7 +1680,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/from-studio-partners-to-rivals-what-really-happened-between-an2-and-attack/",
       "publishedAt": "2026-11-18T07:21:17.000Z",
-      "collectedAt": "2026-11-29T10:11:03.833Z",
+      "collectedAt": "2026-11-29T20:20:05.533Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1654,7 +1701,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-11-29T10:11:03.833Z",
+      "collectedAt": "2026-11-29T20:20:05.533Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1670,7 +1717,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-29T10:11:09.406Z",
-    "count": 72
+    "generatedAt": "2026-11-29T20:20:10.919Z",
+    "count": 74
   }
 }

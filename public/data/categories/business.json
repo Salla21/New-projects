@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "76f97f038b9d77e3",
+      "title": "Darboe Urges Supporters to Turn Enthusiasm Into Votes as Thousands Welcome Him Home",
+      "summary": "By Seedy Jobe Thousands of supporters welcomed ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, to his residence in Pipeline on Sunday following his return from a campaign tour, as the opposition leader urged supporters to translate their enthusiasm ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-supporters-to-turn-enthusiasm-into-votes-as-thousands-welcome-him-home/",
+      "publishedAt": "2026-11-29T18:22:17.000Z",
+      "collectedAt": "2026-11-29T20:20:06.810Z",
+      "region": "kanifing",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "45eaa7f4d78f22b8",
       "title": "President Barrow Urges Kiang West Voters to Re-Elect Him, Promises Further Development",
       "summary": "By Makutu Manneh President Adama Barrow has urged voters in Kiang West to support his re-election bid in the December 5 presidential election, citing his administration’s development record and pledging to expand access to essential services if granted another five-year mandat...",
@@ -873,7 +898,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-11-29T10:11:03.833Z",
+      "collectedAt": "2026-11-29T20:20:05.533Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -896,7 +921,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-11-29T10:11:03.833Z",
+      "collectedAt": "2026-11-29T20:20:05.533Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -912,7 +937,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-29T10:11:09.406Z",
-    "count": 38
+    "generatedAt": "2026-11-29T20:20:10.919Z",
+    "count": 39
   }
 }
