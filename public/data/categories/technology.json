@@ -264,34 +264,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "0e2aa3b9b578ea28",
-      "title": "DA Jawo Expects Some Presidential Candidates to Withdraw and Join Coalitions Before November 24",
-      "summary": "Demba Ali Jawo, Former Minister of Information By Makutu Manneh Veteran journalist and former Information Minister Demba Ali Jawo has predicted that some presidential candidates will recognise before November 24 that they have no realistic chance of winning the December electi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/da-jawo-expects-some-presidential-candidates-to-withdraw-and-join-coalitions-before-november-24/",
-      "publishedAt": "2026-11-22T00:30:45.000Z",
-      "collectedAt": "2026-11-22T06:19:22.523Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-28T19:52:38.855Z",
-    "count": 12
+    "generatedAt": "2026-11-29T01:10:25.830Z",
+    "count": 11
   }
 }

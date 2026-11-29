@@ -1779,7 +1779,7 @@
       "sourceUrl": "https://thefatunetwork.com/feed/",
       "originalUrl": "https://thefatunetwork.com/gibba-calls-for-united-opposition-as-bensouda-says-barrow-is-the-common-problem/",
       "publishedAt": "2026-11-22T12:42:08.000Z",
-      "collectedAt": "2026-11-22T16:12:17.642Z",
+      "collectedAt": "2026-11-29T01:10:20.496Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1792,105 +1792,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "6b35ce4b6a5108d5",
-      "title": "Bensouda Pledges Economic Reforms to Boost Local Production and Create Jobs",
-      "summary": "Mayor Talib Ahmed Bensouda By Fatou Sillah Talib Ahmed Bensouda, leader of UNITE and presidential candidate for Coalition 2026, has pledged to introduce economic reforms aimed at reducing The Gambia’s dependence on imports, boosting local production, and creating employment op...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/bensouda-pledges-economic-reforms-to-boost-local-production-and-create-jobs/",
-      "publishedAt": "2026-11-22T01:33:03.000Z",
-      "collectedAt": "2026-11-22T06:19:22.523Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "c82ad2491141d63c",
-      "title": "Analyst Questions Team Gambia’s Absence from Larger Opposition Coalitions",
-      "summary": "By Makutu Manneh Political analyst Lamin Juwara has expressed surprise that the Team Gambia Grand Coalition has not joined one of the larger opposition alliances ahead of the December presidential election. Speaking on The Brunch show on Kerr Fatou on Saturday, Juwara noted th...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/analyst-questions-team-gambias-absence-from-larger-opposition-coalitions/",
-      "publishedAt": "2026-11-22T00:41:06.000Z",
-      "collectedAt": "2026-11-22T06:19:22.523Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "11ca830bf3944542",
-      "title": "Darboe Pledges Visible Change in Fass If Elected",
-      "summary": "ANM Ousainu Darboe By Seedy Jobe Gambia First Coalition presidential candidate Ousainou Darboe, who leads the UDP-led alliance, has assured residents of Fass that they will begin to see change the day after the 5 December election if they vote for him. Speaking in Fass during ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-pledges-visible-change-in-fass-if-elected/",
-      "publishedAt": "2026-11-22T00:34:39.000Z",
-      "collectedAt": "2026-11-22T06:19:22.523Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "0e2aa3b9b578ea28",
-      "title": "DA Jawo Expects Some Presidential Candidates to Withdraw and Join Coalitions Before November 24",
-      "summary": "Demba Ali Jawo, Former Minister of Information By Makutu Manneh Veteran journalist and former Information Minister Demba Ali Jawo has predicted that some presidential candidates will recognise before November 24 that they have no realistic chance of winning the December electi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/da-jawo-expects-some-presidential-candidates-to-withdraw-and-join-coalitions-before-november-24/",
-      "publishedAt": "2026-11-22T00:30:45.000Z",
-      "collectedAt": "2026-11-22T06:19:22.523Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-28T19:52:38.855Z",
-    "count": 80
+    "generatedAt": "2026-11-29T01:10:25.830Z",
+    "count": 76
   }
 }
