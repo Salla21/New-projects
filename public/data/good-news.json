@@ -1,6 +1,100 @@
 {
   "items": [
     {
+      "id": "e91ad02148983b22",
+      "title": "US Family Hires Private Investigator to Find Truth About Money Sent to The Gambia",
+      "summary": "Alleged Scamming Incident By Yankuba Jallow A private investigator in The Gambia said a man called Musa used emotional blackmail to get money from a woman in the United States by making her believe that he had lost his sister and needed financial support. Modou Lamin Faye, a p...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/us-family-hires-private-investigator-to-find-truth-about-money-sent-to-the-gambia/",
+      "publishedAt": "2026-11-30T12:33:24.000Z",
+      "collectedAt": "2026-11-30T15:08:50.465Z",
+      "region": "west-coast",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "873cdb2099093087",
+      "title": "GT Board Launches Safeguards Against Exploitation and Abuse in Tourism Sector",
+      "summary": "By Madiba Singhateh The Gambia Tourism Board and several international partners have launched an initiative to help tourism businesses prevent sexual exploitation, abuse and gender-based violence, while setting up workplace policies, staff training and referral channels for pe...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/gt-board-launches-safeguards-against-exploitation-and-abuse-in-tourism-sector/",
+      "publishedAt": "2026-11-30T12:31:39.000Z",
+      "collectedAt": "2026-11-30T15:08:50.465Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "f2e37729d17ba700",
+      "title": "PAP Leader Urges Gambia to Look Beyond Struggling Nations and Aspire to Global Development Standards",
+      "summary": "By Seedy Jobe Ebrima Tabora Manneh, the presidential candidate of the People’s Alliance Party (PAP), has urged Gambians to raise their development ambitions, arguing that measuring the country’s progress against other struggling nations perpetuates poverty and limits national ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/pap-leader-urges-gambia-to-look-beyond-struggling-nations-and-aspire-to-global-development-standards/",
+      "publishedAt": "2026-11-30T12:28:59.000Z",
+      "collectedAt": "2026-11-30T15:08:53.670Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "e8dacf3e7d5db349",
+      "title": "ECOWAS Parliament Opens Budget Session with Calls for Institutional Cooperation",
+      "summary": "By Kebba AF Touray, reporting from the ECOWAS Parliament in Abuja Regional leaders have called for stronger cooperation among ECOWAS institutions to help implement decisions and advance regional integration. The call was made on Friday, November 27, during the opening of the E...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/ecowas-parliament-opens-budget-session-with-calls-for-institutional-cooperation/",
+      "publishedAt": "2026-11-30T12:28:33.000Z",
+      "collectedAt": "2026-11-30T15:08:50.465Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "bc075e021ee8a778",
       "title": "Gajigo Accuses Barrow Government of Fomenting Ethnic Division to Win Election",
       "summary": "By Makutu Manneh Dr. Ousman Gajigo, a prominent politician and economist, has accused President Adama Barrow’s administration of deliberately sowing ethnic division and discord to secure electoral victory, arguing that the government lacks a credible record of accomplishments ...",
@@ -477,7 +571,7 @@
       "sourceUrl": "https://thefatunetwork.com/feed/",
       "originalUrl": "https://thefatunetwork.com/tambadou-takes-on-police-as-foreign-investors-file-9-complaints-in-bitcoin-tower-fraud-battle/",
       "publishedAt": "2026-11-22T14:39:08.000Z",
-      "collectedAt": "2026-11-30T03:17:12.462Z",
+      "collectedAt": "2026-11-30T15:08:50.705Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -493,7 +587,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-30T03:17:19.306Z",
-    "count": 21
+    "generatedAt": "2026-11-30T15:08:57.772Z",
+    "count": 25
   }
 }

@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "8457e5123203693b",
+      "title": "Gibba Alleges Barrow Engaged in Nighttime Rituals in Basse, Challenges Him to Deny Claims",
+      "summary": "By Seedy Jobe The No-To Alliance presidential candidate, Almameh Gibba, has challenged President Adama Barrow’s account of his extended stay in Basse during his campaign tour, alleging that the president participated in traditional nighttime rituals in the area. Speaking at a ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gibba-alleges-barrow-engaged-in-nighttime-rituals-in-basse-challenges-him-to-deny-claims/",
+      "publishedAt": "2026-11-30T13:23:34.000Z",
+      "collectedAt": "2026-11-30T15:08:53.670Z",
+      "region": "upper-river",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "7136d1f12f45ded7",
       "title": "Trust Bank Donates D200,000 Worth of Supplies to Basse District Hospital’s Male Medical Ward",
       "summary": "By Makutu Manneh Trust Bank Limited has donated essential supplies and equipment valued at D200,000 to the Male Medical Ward of Basse District Hospital as part of its ongoing corporate social responsibility initiative aimed at strengthening healthcare delivery across The Gambi...",
@@ -73,7 +96,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-30T03:17:19.306Z",
-    "count": 3
+    "generatedAt": "2026-11-30T15:08:57.772Z",
+    "count": 4
   }
 }

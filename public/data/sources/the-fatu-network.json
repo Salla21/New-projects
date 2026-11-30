@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "4c3348dccf2938c2",
+      "title": "Muhammed Jah Joins Dangote in West African Electricity and Industrialisation Initiative",
+      "summary": "Written by: Seringe S.T. Touray Gambian businessman and QGroup founder and chairman Muhammed Jah has joined some of West Africa’s leading industrialists and entrepreneurs in a regional initiative to tackle electricity shortages, lower energy costs and accelerate industrial dev...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/muhammed-jah-joins-dangote-in-west-african-electricity-and-industrialisation-initiative/",
+      "publishedAt": "2026-11-30T13:46:25.000Z",
+      "collectedAt": "2026-11-30T15:08:50.705Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "9bbba996b4ce55f8",
       "title": "Senegalese Mayor Allegedly Set on Fire by Wife as He Slept; Suspect Arrested While Attempting to Flee to The Gambia",
       "summary": "Published by: The Fatu NetworkA mayor in southern Senegal’s Casamance region is in serious condition after his wife allegedly poured petrol on him and set him on fire while he was asleep, before attempting to flee to The Gambia. Sagar Coly, the mayor of Oulampane in the Bignon...",
@@ -163,7 +184,7 @@
       "sourceUrl": "https://thefatunetwork.com/feed/",
       "originalUrl": "https://thefatunetwork.com/bensouda-pledges-death-penalty-enforcement-justice-reforms/",
       "publishedAt": "2026-11-22T17:07:30.000Z",
-      "collectedAt": "2026-11-30T03:17:12.462Z",
+      "collectedAt": "2026-11-30T15:08:50.705Z",
       "region": "central-river",
       "categories": [
         "politics"
@@ -186,7 +207,7 @@
       "sourceUrl": "https://thefatunetwork.com/feed/",
       "originalUrl": "https://thefatunetwork.com/tambadou-takes-on-police-as-foreign-investors-file-9-complaints-in-bitcoin-tower-fraud-battle/",
       "publishedAt": "2026-11-22T14:39:08.000Z",
-      "collectedAt": "2026-11-30T03:17:12.462Z",
+      "collectedAt": "2026-11-30T15:08:50.705Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -199,33 +220,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "dd178ab260590a38",
-      "title": "Gibba Calls for United Opposition as Bensouda Says Barrow Is the ‘Common Problem’",
-      "summary": "By Mama A Touray APRC No to Alliance candidate Almameh Gibba has called for greater unity among opposition parties ahead of the 5 December presidential election, describing a united opposition as the best chance of political change in The Gambia. Gibba made the remarks while s...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/gibba-calls-for-united-opposition-as-bensouda-says-barrow-is-the-common-problem/",
-      "publishedAt": "2026-11-22T12:42:08.000Z",
-      "collectedAt": "2026-11-30T03:17:12.462Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-30T03:17:19.306Z",
+    "generatedAt": "2026-11-30T15:08:57.772Z",
     "count": 10
   }
 }

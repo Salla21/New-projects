@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "e91ad02148983b22",
+      "title": "US Family Hires Private Investigator to Find Truth About Money Sent to The Gambia",
+      "summary": "Alleged Scamming Incident By Yankuba Jallow A private investigator in The Gambia said a man called Musa used emotional blackmail to get money from a woman in the United States by making her believe that he had lost his sister and needed financial support. Modou Lamin Faye, a p...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/us-family-hires-private-investigator-to-find-truth-about-money-sent-to-the-gambia/",
+      "publishedAt": "2026-11-30T12:33:24.000Z",
+      "collectedAt": "2026-11-30T15:08:50.465Z",
+      "region": "west-coast",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "71d4dc5640bdccd4",
       "title": "Team Gambia’s Lamin J. Darboe Warns Against Electing Barrow to a Third Term",
       "summary": "By Makutu Manneh Lamin J. Darboe, the presidential candidate of the Team Gambia Grand Coalition, has urged Gambians to reject President Adama Barrow’s bid for a third term, warning that his re-election could pave the way for him to remain in power for as long as 20 years. Spea...",
@@ -359,7 +383,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/d170000-gone-man-says-he-paid-father-for-marriage-that-never-happened/",
       "publishedAt": "2026-11-04T06:20:12.000Z",
-      "collectedAt": "2026-11-30T03:17:12.358Z",
+      "collectedAt": "2026-11-30T15:08:50.654Z",
       "region": "west-coast",
       "categories": [],
       "contentType": "article",
@@ -373,7 +397,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-30T03:17:19.306Z",
-    "count": 16
+    "generatedAt": "2026-11-30T15:08:57.772Z",
+    "count": 17
   }
 }
