@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "bc075e021ee8a778",
+      "title": "Gajigo Accuses Barrow Government of Fomenting Ethnic Division to Win Election",
+      "summary": "By Makutu Manneh Dr. Ousman Gajigo, a prominent politician and economist, has accused President Adama Barrow’s administration of deliberately sowing ethnic division and discord to secure electoral victory, arguing that the government lacks a credible record of accomplishments ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gajigo-accuses-barrow-government-of-fomenting-ethnic-division-to-win-election/",
+      "publishedAt": "2026-11-29T20:26:21.000Z",
+      "collectedAt": "2026-11-30T03:17:15.214Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "45eaa7f4d78f22b8",
       "title": "President Barrow Urges Kiang West Voters to Re-Elect Him, Promises Further Development",
       "summary": "By Makutu Manneh President Adama Barrow has urged voters in Kiang West to support his re-election bid in the December 5 presidential election, citing his administration’s development record and pledging to expand access to essential services if granted another five-year mandat...",
@@ -453,7 +477,7 @@
       "sourceUrl": "https://thefatunetwork.com/feed/",
       "originalUrl": "https://thefatunetwork.com/tambadou-takes-on-police-as-foreign-investors-file-9-complaints-in-bitcoin-tower-fraud-battle/",
       "publishedAt": "2026-11-22T14:39:08.000Z",
-      "collectedAt": "2026-11-22T16:12:17.642Z",
+      "collectedAt": "2026-11-30T03:17:12.462Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -469,7 +493,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-29T20:20:10.919Z",
-    "count": 20
+    "generatedAt": "2026-11-30T03:17:19.306Z",
+    "count": 21
   }
 }

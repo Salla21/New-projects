@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "e1c4997fb0c6e375",
+      "title": "Barrow Accuses Almameh Gibba of Receiving UDP Funds to Undermine His Support in Foni",
+      "summary": "President Adama Barrow has accused Almameh Gibba, the presidential candidate of the No-To Alliance, of receiving financial backing from the United Democratic Party (UDP) to undermine his electoral support in Foni. The president made the allegation while addressing supporters a...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/barrow-accuses-almameh-gibba-of-receiving-udp-funds-to-undermine-his-support-in-foni/",
+      "publishedAt": "2026-11-29T22:23:17.000Z",
+      "collectedAt": "2026-11-30T03:17:15.214Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "76f97f038b9d77e3",
       "title": "Darboe Urges Supporters to Turn Enthusiasm Into Votes as Thousands Welcome Him Home",
       "summary": "By Seedy Jobe Thousands of supporters welcomed ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, to his residence in Pipeline on Sunday following his return from a campaign tour, as the opposition leader urged supporters to translate their enthusiasm ...",
@@ -898,7 +922,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-11-29T20:20:05.533Z",
+      "collectedAt": "2026-11-30T03:17:12.358Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -921,7 +945,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-11-29T20:20:05.533Z",
+      "collectedAt": "2026-11-30T03:17:12.358Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -937,7 +961,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-29T20:20:10.919Z",
-    "count": 39
+    "generatedAt": "2026-11-30T03:17:19.306Z",
+    "count": 40
   }
 }
