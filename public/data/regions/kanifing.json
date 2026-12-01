@@ -113,33 +113,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "b091bd55eadc30d8",
-      "title": "Justice M.S. Jallow Threatens to Jail Journalist for Taking Photo Outside Court",
-      "summary": "Prison Officers Tried to Seize Her Phone By Yankuba Jallow Justice Momodou S.M. Jallow has warned a reporter for The Alkamba Times, Sainabou Sambou, that he could cite her for contempt and send her to Mile 2 after she tried to photograph an accused person outside the Bundung H...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/justice-m-s-jallow-threatens-to-jail-journalist-for-taking-photo-outside-court/",
-      "publishedAt": "2026-11-23T17:12:36.000Z",
-      "collectedAt": "2026-11-23T20:05:54.308Z",
-      "region": "kanifing",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Yankuba Jallow",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-30T15:08:57.772Z",
-    "count": 6
+    "generatedAt": "2026-12-01T06:41:46.645Z",
+    "count": 5
   }
 }

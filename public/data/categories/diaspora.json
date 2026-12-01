@@ -316,58 +316,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "5d7e725a75c0d006",
-      "title": "Almameh Gibba Accuses Government of Failing Gambians over AKI Deaths & Irregular Migration",
-      "summary": "By Nelson Manneh Presidential candidate Almameh Gibba has accused the government of failing Gambians, citing the deaths of dozens of children in public hospitals and the deaths of young people attempting to reach Europe by sea. Honourable Gibba made the remarks at a campaign r...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/almameh-gibba-accuses-government-of-failing-gambians-over-aki-deaths-irregular-migration/",
-      "publishedAt": "2026-11-23T12:10:00.000Z",
-      "collectedAt": "2026-11-23T20:05:54.308Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "81c077bc71db150b",
-      "title": "Talib Bensouda Pledges Jobs to End Backway",
-      "summary": "By Kebba A.F. Touray UNITE and Coalition 2026 presidential candidate Talib Ahmed Bensouda has pledged that his movement wants to end irregular migration to Europe by creating jobs in The Gambia. Bensouda made the pledge during campaign meetings on Friday, November 20, in Kunta...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/talib-bensouda-pledges-jobs-to-end-backway/",
-      "publishedAt": "2026-11-23T11:47:00.000Z",
-      "collectedAt": "2026-11-23T20:05:54.308Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-30T15:08:57.772Z",
-    "count": 15
+    "generatedAt": "2026-12-01T06:41:46.645Z",
+    "count": 13
   }
 }

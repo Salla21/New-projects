@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "08803801e6a22317",
+      "title": "Barrow tells Foni residents Jammeh will never be president of The Gambia again",
+      "summary": "Written by: Mama A. Touray President Adama Barrow on Sunday told the people of Foni that former President Yahya Jammeh would never be president of The Gambia again. He made the remarks while calling on the people of Foni to rally behind him and his alliance partners in the for...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/barrow-tells-foni-residents-jammeh-will-never-be-president-of-the-gambia-again/",
+      "publishedAt": "2026-11-30T18:57:26.000Z",
+      "collectedAt": "2026-12-01T06:41:41.243Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4bc93a6900e5a769",
+      "title": "Barrow accuses UDP of sponsoring Almameh Gibba’s candidacy to undermine his votes in Foni",
+      "summary": "Written by: Mama A. Touray President Adama Barrow on Sunday accused the United Democratic Party (UDP) of sponsoring Hon. Almameh Gibba’s presidential candidacy to undermine his electoral support in Foni. Barrow made the allegations during a meeting in Foni Bondali following hi...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/barrow-accuses-udp-of-sponsoring-almameh-gibbas-candidacy-to-undermine-his-support-in-foni/",
+      "publishedAt": "2026-11-30T15:40:54.000Z",
+      "collectedAt": "2026-12-01T06:41:41.243Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4c3348dccf2938c2",
       "title": "Muhammed Jah Joins Dangote in West African Electricity and Industrialisation Initiative",
       "summary": "Written by: Seringe S.T. Touray Gambian businessman and QGroup founder and chairman Muhammed Jah has joined some of West Africa’s leading industrialists and entrepreneurs in a regional initiative to tackle electricity shortages, lower energy costs and accelerate industrial dev...",
@@ -174,56 +221,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "d1ea1f91241d489f",
-      "title": "Bensouda Pledges Death Penalty Enforcement, Justice Reforms",
-      "summary": "By Mama A Touray Coalition 2026 leader Talib Ahmed Bensouda has pledged to enforce the death penalty for murder and reform The Gambia’s justice system if elected president, making security and governance central themes of his campaign in the Central River Region. Addressing su...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/bensouda-pledges-death-penalty-enforcement-justice-reforms/",
-      "publishedAt": "2026-11-22T17:07:30.000Z",
-      "collectedAt": "2026-11-30T15:08:50.705Z",
-      "region": "central-river",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "36b9c28f1f754118",
-      "title": "TAMBADOU TAKES ON POLICE AS FOREIGN INVESTORS FILE 9 COMPLAINTS IN BITCOIN TOWER FRAUD BATTLE",
-      "summary": "Written by: Seringe ST Touray Veteran Gambian lawyer Sheriff Marie Tambadou, who is representing Austrian investor Manuel Di Stofleth-Mitterer, is leading his legal fight against the Gambia Police Force as the struggle over control of the unfinished Bitcoin Tower and The Edge ...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/tambadou-takes-on-police-as-foreign-investors-file-9-complaints-in-bitcoin-tower-fraud-battle/",
-      "publishedAt": "2026-11-22T14:39:08.000Z",
-      "collectedAt": "2026-11-30T15:08:50.705Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-30T15:08:57.772Z",
+    "generatedAt": "2026-12-01T06:41:46.645Z",
     "count": 10
   }
 }

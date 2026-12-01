@@ -70,33 +70,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "1ef6d1d0f9e00b66",
-      "title": "President Adama Barrow Tells URR Voters His Re-election Would Extend Services",
-      "summary": "By Kebba Secka President Adama Barrow has told voters in the Upper River Region that re-electing him would allow his government to extend electricity, water, schools and roads to communities that have yet to benefit. He made the statement during campaign meetings in Kolibana, ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/president-adama-barrow-tells-urr-voters-his-re-election-would-extend-services/",
-      "publishedAt": "2026-11-23T12:03:00.000Z",
-      "collectedAt": "2026-11-23T20:05:54.308Z",
-      "region": "upper-river",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-30T15:08:57.772Z",
-    "count": 4
+    "generatedAt": "2026-12-01T06:41:46.645Z",
+    "count": 3
   }
 }
