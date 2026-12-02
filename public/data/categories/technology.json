@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "66c49d29a633a9be",
+      "title": "UNITE’s Kemo Bojang Predicts Bensouda Victory in KM, Banjul, West Coast and Kuntaur",
+      "summary": "Kemo Bojang, Spokesperson Unite Party By Makutu Manneh Kemo Bojang, the UNITE Party’s deputy leader for political matters and media relations, has expressed confidence that the party’s presidential candidate, Talib Ahmed Bensouda, will secure victories in Kanifing Municipality...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/unites-kemo-bojang-predicts-bensouda-victory-in-km-banjul-west-coast-and-kuntaur/",
+      "publishedAt": "2026-12-02T00:06:04.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "502c90934249ce65",
+      "title": "UNITE pledges affordable housing and vows to “restore trust in governance” as Bensouda tours Kombo",
+      "summary": "Written by: Dawda Baldeh The UNITE party, operating under the Coalition 2026 banner and led by presidential flagbearer Talib Ahmed Bensouda, has intensified its grassroots campaign across the Kombo districts of the West Coast Region and the Kanifing Municipality. Following his...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/unite-pledges-affordable-housing-and-vows-to-restore-trust-in-governance-as-bensouda-tours-kombo/",
+      "publishedAt": "2026-12-01T09:41:16.000Z",
+      "collectedAt": "2026-12-02T05:42:06.398Z",
+      "region": "kanifing",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e18205120946cde8",
       "title": "Lawyer Ousainou Darboe Pledges Stronger Security and Justice for Victims of Foreign Exchange Bureau Killings",
       "summary": "By Mariama Marong United Democratic Party leader and Gambia First Coalition head Lawyer Ousainou Darboe has pledged to strengthen security and ensure justice for victims of violent crimes, including reported killings of foreign exchange bureau workers. Darboe made the remarks ...",
@@ -270,7 +318,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-01T06:41:46.645Z",
-    "count": 11
+    "generatedAt": "2026-12-02T05:42:13.035Z",
+    "count": 13
   }
 }

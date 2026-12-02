@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "7998718100ac143f",
+      "title": "Trust Bank Donates D200,000 Worth of Supplies to Bundung Maternal and Child Health Hospital",
+      "summary": "By Makutu Manneh Trust Bank Ltd has donated essential supplies valued at D200,000 to the Bundung Maternal and Child Health Hospital, reinforcing its commitment to improving healthcare delivery for mothers and children across The Gambia. The donation, which includes a water tan...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/trust-bank-donates-d200000-worth-of-supplies-to-bundung-maternal-and-child-health-hospital-2/",
+      "publishedAt": "2026-12-01T19:30:51.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "kanifing",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "502c90934249ce65",
+      "title": "UNITE pledges affordable housing and vows to “restore trust in governance” as Bensouda tours Kombo",
+      "summary": "Written by: Dawda Baldeh The UNITE party, operating under the Coalition 2026 banner and led by presidential flagbearer Talib Ahmed Bensouda, has intensified its grassroots campaign across the Kombo districts of the West Coast Region and the Kanifing Municipality. Following his...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/unite-pledges-affordable-housing-and-vows-to-restore-trust-in-governance-as-bensouda-tours-kombo/",
+      "publishedAt": "2026-12-01T09:41:16.000Z",
+      "collectedAt": "2026-12-02T05:42:06.398Z",
+      "region": "kanifing",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "76f97f038b9d77e3",
       "title": "Darboe Urges Supporters to Turn Enthusiasm Into Votes as Thousands Welcome Him Home",
       "summary": "By Seedy Jobe Thousands of supporters welcomed ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, to his residence in Pipeline on Sunday following his return from a campaign tour, as the opposition leader urged supporters to translate their enthusiasm ...",
@@ -116,7 +163,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-01T06:41:46.645Z",
-    "count": 5
+    "generatedAt": "2026-12-02T05:42:13.035Z",
+    "count": 7
   }
 }

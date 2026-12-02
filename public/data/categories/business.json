@@ -1,6 +1,128 @@
 {
   "items": [
     {
+      "id": "5c5bae2f87db29b3",
+      "title": "Darboe Pledges Security, Markets and Cold Storage Facilities for Women Farmers",
+      "summary": "ANM Ousainu Darboe By Seedy Jobe The presidential candidate of the United Democratic Party (UDP)-led Gambia First Coalition (GFC), ANM Ousainu Darboe, has pledged to improve security, expand market access and provide cold storage facilities for women farmers if elected preside...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-pledges-security-markets-and-cold-storage-facilities-for-women-farmers/",
+      "publishedAt": "2026-12-02T00:32:41.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "7998718100ac143f",
+      "title": "Trust Bank Donates D200,000 Worth of Supplies to Bundung Maternal and Child Health Hospital",
+      "summary": "By Makutu Manneh Trust Bank Ltd has donated essential supplies valued at D200,000 to the Bundung Maternal and Child Health Hospital, reinforcing its commitment to improving healthcare delivery for mothers and children across The Gambia. The donation, which includes a water tan...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/trust-bank-donates-d200000-worth-of-supplies-to-bundung-maternal-and-child-health-hospital-2/",
+      "publishedAt": "2026-12-01T19:30:51.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "kanifing",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "d3d5bad315cac142",
+      "title": "Darboe Holds IGP Responsible for Police Conduct During Brikama Clashes",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has held the Inspector General of Police (IGP) responsible for the violence that erupted in Brikama following clashes between supporters of the National People’s Party (NPP) and the UDP-l...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-holds-igp-responsible-for-police-conduct-during-brikama-clashes/",
+      "publishedAt": "2026-12-01T15:06:10.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1b8863c6c37ae2a2",
+      "title": "IEC, Moral Guarantors describe Brikama violence as breach of Peace Pact",
+      "summary": "Published by: The Fatu Network The Independent Electoral Commission (IEC), Moral Guarantors and International IDEA have described the violent confrontation between supporters of the National People’s Party (NPP) and the United Democratic Party (UDP) in Brikama as a breach of t...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/iec-moral-guarantors-describe-brikama-violence-as-breach-of-peace-pact/",
+      "publishedAt": "2026-12-01T13:54:01.000Z",
+      "collectedAt": "2026-12-02T05:42:06.398Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1daaa920f9e948e2",
+      "title": "Dr. Isatou Touray Urges Gambian Youth to Shun Irregular Migration, Pledges Better Opportunities",
+      "summary": "By Fatou Sillah Independent presidential candidate and former vice president Dr. Isatou Touray has urged young Gambians to abandon irregular migration, commonly known as the “backway,” promising to create better employment and economic opportunities if elected president. Speak...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/dr-isatou-touray-urges-gambian-youth-to-shun-irregular-migration-pledges-better-opportunities/",
+      "publishedAt": "2026-12-01T10:13:42.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4aeeeb4f9c3379c9",
       "title": "Trust Bank Donates D250,000 to Tanka Tanka Psychiatric Hospital",
       "summary": "By Makutu Manneh Trust Bank PLC on Monday extended its 2026 Corporate Social Responsibility Health Tour to Tanka Tanka Psychiatric Hospital, donating materials valued at D250,000 to support the facility’s operations and improve mental healthcare delivery. The donation followed...",
@@ -841,78 +963,6 @@
       "status": "published"
     },
     {
-      "id": "56cfff20d57b9497",
-      "title": "GOING AGAINST THE TIDE: DR ISATOU TOURAY",
-      "summary": "Independent presidential candidate, Dr Isatou Touray must be fighting against all odds to assert herself as Gambia’s first ever female presidential candidate. The former vice president who had earlier served as minister of trade and of health, has the courage to push ahead to ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/going-against-the-tide-dr-isatou-touray/",
-      "publishedAt": "2026-11-24T09:20:29.000Z",
-      "collectedAt": "2026-11-24T17:27:10.533Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "cf0926f5bfe05949",
-      "title": "APC Presidential Candidate Sima Questions Gambia’s Growing Dependence on Imports",
-      "summary": "By Makutu Manneh Modou Lamin Sima, presidential candidate of the Alliance of Progressive Citizens (APC), has questioned The Gambia’s growing dependence on imported essential commodities, particularly rice and cooking oil, amid rising living costs and increasing economic hardsh...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/apc-presidential-candidate-sima-questions-gambias-growing-dependence-on-imports/",
-      "publishedAt": "2026-11-24T01:21:25.000Z",
-      "collectedAt": "2026-11-24T05:52:04.059Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "8fbe67fba7320976",
-      "title": "Barrow Accuses Opposition of Opposing Development, Urges Sare Yoro Golori Residents to Support His Re-election",
-      "summary": "By Makutu Manneh President Adama Barrow has accused opposition politicians of opposing his government’s development initiatives, claiming they fear that continued progress under his administration would undermine their chances of winning the presidency. Speaking at a campaign ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-accuses-opposition-of-opposing-development-urges-sare-yoro-golori-residents-to-support-his-re-election/",
-      "publishedAt": "2026-11-23T22:27:40.000Z",
-      "collectedAt": "2026-11-24T05:52:04.059Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "f24f4bdce172e0a6",
       "title": "DRAMA! 25-Year-Old Man Allegedly Caught in Bed With Stepmother’s 18-Year-Old Daughter",
       "summary": "A family scandal has reportedly erupted in Faji Kunda after a Sierra Leonean-born man, aged between…\nThe post DRAMA! 25-Year-Old Man Allegedly Caught in Bed With Stepmother’s 18-Year-Old Daughter appeared first on What's On Gambia.",
@@ -921,7 +971,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-01T06:41:41.153Z",
+      "collectedAt": "2026-12-02T05:42:06.335Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -944,7 +994,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-01T06:41:41.153Z",
+      "collectedAt": "2026-12-02T05:42:06.335Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -960,7 +1010,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-01T06:41:46.645Z",
-    "count": 40
+    "generatedAt": "2026-12-02T05:42:13.035Z",
+    "count": 42
   }
 }

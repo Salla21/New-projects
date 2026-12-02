@@ -1,6 +1,81 @@
 {
   "items": [
     {
+      "id": "5c5bae2f87db29b3",
+      "title": "Darboe Pledges Security, Markets and Cold Storage Facilities for Women Farmers",
+      "summary": "ANM Ousainu Darboe By Seedy Jobe The presidential candidate of the United Democratic Party (UDP)-led Gambia First Coalition (GFC), ANM Ousainu Darboe, has pledged to improve security, expand market access and provide cold storage facilities for women farmers if elected preside...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-pledges-security-markets-and-cold-storage-facilities-for-women-farmers/",
+      "publishedAt": "2026-12-02T00:32:41.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "d3d5bad315cac142",
+      "title": "Darboe Holds IGP Responsible for Police Conduct During Brikama Clashes",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has held the Inspector General of Police (IGP) responsible for the violence that erupted in Brikama following clashes between supporters of the National People’s Party (NPP) and the UDP-l...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-holds-igp-responsible-for-police-conduct-during-brikama-clashes/",
+      "publishedAt": "2026-12-01T15:06:10.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1daaa920f9e948e2",
+      "title": "Dr. Isatou Touray Urges Gambian Youth to Shun Irregular Migration, Pledges Better Opportunities",
+      "summary": "By Fatou Sillah Independent presidential candidate and former vice president Dr. Isatou Touray has urged young Gambians to abandon irregular migration, commonly known as the “backway,” promising to create better employment and economic opportunities if elected president. Speak...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/dr-isatou-touray-urges-gambian-youth-to-shun-irregular-migration-pledges-better-opportunities/",
+      "publishedAt": "2026-12-01T10:13:42.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e91ad02148983b22",
       "title": "US Family Hires Private Investigator to Find Truth About Money Sent to The Gambia",
       "summary": "Alleged Scamming Incident By Yankuba Jallow A private investigator in The Gambia said a man called Musa used emotional blackmail to get money from a woman in the United States by making her believe that he had lost his sister and needed financial support. Modou Lamin Faye, a p...",
@@ -292,34 +367,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "eb5730f7f7c096c0",
-      "title": "Darboe Says Campaign Trail Reflects Growing Determination for Change of Government in December",
-      "summary": "By Seedy Jobe Gambia First Coalition–UDP-led Alliance presidential candidate ANM Ousainu Darboe says the enthusiasm and turnout witnessed during his campaign tour demonstrate what he describes as a growing determination among Gambians to vote for a change of government in the ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-says-campaign-trail-reflects-growing-determination-for-change-of-government-in-december/",
-      "publishedAt": "2026-11-24T01:18:32.000Z",
-      "collectedAt": "2026-11-24T05:52:04.059Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-01T06:41:46.645Z",
-    "count": 13
+    "generatedAt": "2026-12-02T05:42:13.035Z",
+    "count": 15
   }
 }

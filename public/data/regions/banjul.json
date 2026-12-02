@@ -1,6 +1,149 @@
 {
   "items": [
     {
+      "id": "5c5bae2f87db29b3",
+      "title": "Darboe Pledges Security, Markets and Cold Storage Facilities for Women Farmers",
+      "summary": "ANM Ousainu Darboe By Seedy Jobe The presidential candidate of the United Democratic Party (UDP)-led Gambia First Coalition (GFC), ANM Ousainu Darboe, has pledged to improve security, expand market access and provide cold storage facilities for women farmers if elected preside...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-pledges-security-markets-and-cold-storage-facilities-for-women-farmers/",
+      "publishedAt": "2026-12-02T00:32:41.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "66c49d29a633a9be",
+      "title": "UNITE’s Kemo Bojang Predicts Bensouda Victory in KM, Banjul, West Coast and Kuntaur",
+      "summary": "Kemo Bojang, Spokesperson Unite Party By Makutu Manneh Kemo Bojang, the UNITE Party’s deputy leader for political matters and media relations, has expressed confidence that the party’s presidential candidate, Talib Ahmed Bensouda, will secure victories in Kanifing Municipality...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/unites-kemo-bojang-predicts-bensouda-victory-in-km-banjul-west-coast-and-kuntaur/",
+      "publishedAt": "2026-12-02T00:06:04.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "a0bdec4fa5322f6d",
+      "title": "Barrow Pledges Road Construction in Faraba Banta If Re-Elected",
+      "summary": "By Makutu Manneh President Adama Barrow has pledged to construct roads in Faraba Banta and improve connectivity between communities in Kombo East if he secures a third term in the December 5 presidential election. Speaking at a campaign rally in Faraba Banta, in the West Coast...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/barrow-pledges-road-construction-in-faraba-banta-if-re-elected/",
+      "publishedAt": "2026-12-01T19:06:51.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "644f22c6140ca8b5",
+      "title": "Dr. Ismaila Ceesay Accuses UDP of Attempting to Disrupt Presidential Election",
+      "summary": "By Fatou Sillah The Minister of Information, Media and Broadcasting Services, Dr. Ismaila Ceesay, has accused the United Democratic Party (UDP) of deliberately attempting to create chaos and instability to prevent the 2026 presidential election from taking place. Speaking on W...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/dr-ismaila-ceesay-accuses-udp-of-attempting-to-disrupt-presidential-election/",
+      "publishedAt": "2026-12-01T15:51:34.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1daaa920f9e948e2",
+      "title": "Dr. Isatou Touray Urges Gambian Youth to Shun Irregular Migration, Pledges Better Opportunities",
+      "summary": "By Fatou Sillah Independent presidential candidate and former vice president Dr. Isatou Touray has urged young Gambians to abandon irregular migration, commonly known as the “backway,” promising to create better employment and economic opportunities if elected president. Speak...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/dr-isatou-touray-urges-gambian-youth-to-shun-irregular-migration-pledges-better-opportunities/",
+      "publishedAt": "2026-12-01T10:13:42.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "06e146c6889202d7",
+      "title": "Bensouda Accuses Barrow of Adding D90 Billion to Gambia’s National Debt",
+      "summary": "By Fatou Sillah Talib Ahmed Bensouda, the presidential candidate of UNITE Party and Coalition 2026, has accused President Adama Barrow’s administration of increasing The Gambia’s national debt by D90 billion over the past decade, arguing that the government’s reliance on borro...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/bensouda-accuses-barrow-of-adding-d90-billion-to-gambias-national-debt/",
+      "publishedAt": "2026-12-01T10:04:54.000Z",
+      "collectedAt": "2026-12-02T05:42:08.964Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4aeeeb4f9c3379c9",
       "title": "Trust Bank Donates D250,000 to Tanka Tanka Psychiatric Hospital",
       "summary": "By Makutu Manneh Trust Bank PLC on Monday extended its 2026 Corporate Social Responsibility Health Tour to Tanka Tanka Psychiatric Hospital, donating materials valued at D250,000 to support the facility’s operations and improve mental healthcare delivery. The donation followed...",
@@ -1670,101 +1813,6 @@
       "status": "published"
     },
     {
-      "id": "a496cf0e81ab7cde",
-      "title": "WHAT IS FORBIDDEN WITHIN A POLLING STATION?",
-      "summary": "According to section 68 of the Elections Act, the following would constitute an offence if they occur within a polling station: “(1) If, after a person has passed through the compartment in a polling station but before he or she has left the polling station, a polling agent re...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/what-is-forbidden-within-a-polling-station/",
-      "publishedAt": "2026-11-24T09:21:57.000Z",
-      "collectedAt": "2026-11-24T17:27:10.533Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "56cfff20d57b9497",
-      "title": "GOING AGAINST THE TIDE: DR ISATOU TOURAY",
-      "summary": "Independent presidential candidate, Dr Isatou Touray must be fighting against all odds to assert herself as Gambia’s first ever female presidential candidate. The former vice president who had earlier served as minister of trade and of health, has the courage to push ahead to ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/going-against-the-tide-dr-isatou-touray/",
-      "publishedAt": "2026-11-24T09:20:29.000Z",
-      "collectedAt": "2026-11-24T17:27:10.533Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "eb5730f7f7c096c0",
-      "title": "Darboe Says Campaign Trail Reflects Growing Determination for Change of Government in December",
-      "summary": "By Seedy Jobe Gambia First Coalition–UDP-led Alliance presidential candidate ANM Ousainu Darboe says the enthusiasm and turnout witnessed during his campaign tour demonstrate what he describes as a growing determination among Gambians to vote for a change of government in the ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-says-campaign-trail-reflects-growing-determination-for-change-of-government-in-december/",
-      "publishedAt": "2026-11-24T01:18:32.000Z",
-      "collectedAt": "2026-11-24T05:52:04.059Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "8fbe67fba7320976",
-      "title": "Barrow Accuses Opposition of Opposing Development, Urges Sare Yoro Golori Residents to Support His Re-election",
-      "summary": "By Makutu Manneh President Adama Barrow has accused opposition politicians of opposing his government’s development initiatives, claiming they fear that continued progress under his administration would undermine their chances of winning the presidency. Speaking at a campaign ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-accuses-opposition-of-opposing-development-urges-sare-yoro-golori-residents-to-support-his-re-election/",
-      "publishedAt": "2026-11-23T22:27:40.000Z",
-      "collectedAt": "2026-11-24T05:52:04.059Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "296d3df912977502",
       "title": "Bedrooms No Longer Need NAWEC as Glowing Waist Beads Take Over!",
       "summary": "A new bedroom trend is catching fire among young Gambian women, with glow-in-the-dark waist beads adding…\nThe post Bedrooms No Longer Need NAWEC as Glowing Waist Beads Take Over! appeared first on What's On Gambia.",
@@ -1773,7 +1821,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/bedrooms-no-longer-need-nawec-as-glowing-waist-beads-take-over/",
       "publishedAt": "2026-11-18T07:27:50.000Z",
-      "collectedAt": "2026-12-01T06:41:41.153Z",
+      "collectedAt": "2026-12-02T05:42:06.335Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1794,7 +1842,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-01T06:41:41.153Z",
+      "collectedAt": "2026-12-02T05:42:06.335Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1817,7 +1865,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/gambians-snub-chella-nigerian-stars-debut-concert-suffers-poor-turnout/",
       "publishedAt": "2026-11-18T07:23:29.000Z",
-      "collectedAt": "2026-12-01T06:41:41.153Z",
+      "collectedAt": "2026-12-02T05:42:06.335Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1838,7 +1886,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/from-studio-partners-to-rivals-what-really-happened-between-an2-and-attack/",
       "publishedAt": "2026-11-18T07:21:17.000Z",
-      "collectedAt": "2026-12-01T06:41:41.153Z",
+      "collectedAt": "2026-12-02T05:42:06.335Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1859,7 +1907,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-01T06:41:41.153Z",
+      "collectedAt": "2026-12-02T05:42:06.335Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1875,7 +1923,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-01T06:41:46.645Z",
-    "count": 81
+    "generatedAt": "2026-12-02T05:42:13.035Z",
+    "count": 83
   }
 }

@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "1b8863c6c37ae2a2",
+      "title": "IEC, Moral Guarantors describe Brikama violence as breach of Peace Pact",
+      "summary": "Published by: The Fatu Network The Independent Electoral Commission (IEC), Moral Guarantors and International IDEA have described the violent confrontation between supporters of the National People’s Party (NPP) and the United Democratic Party (UDP) in Brikama as a breach of t...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/iec-moral-guarantors-describe-brikama-violence-as-breach-of-peace-pact/",
+      "publishedAt": "2026-12-01T13:54:01.000Z",
+      "collectedAt": "2026-12-02T05:42:06.398Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "502c90934249ce65",
+      "title": "UNITE pledges affordable housing and vows to “restore trust in governance” as Bensouda tours Kombo",
+      "summary": "Written by: Dawda Baldeh The UNITE party, operating under the Coalition 2026 banner and led by presidential flagbearer Talib Ahmed Bensouda, has intensified its grassroots campaign across the Kombo districts of the West Coast Region and the Kanifing Municipality. Following his...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/unite-pledges-affordable-housing-and-vows-to-restore-trust-in-governance-as-bensouda-tours-kombo/",
+      "publishedAt": "2026-12-01T09:41:16.000Z",
+      "collectedAt": "2026-12-02T05:42:06.398Z",
+      "region": "kanifing",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "08803801e6a22317",
       "title": "Barrow tells Foni residents Jammeh will never be president of The Gambia again",
       "summary": "Written by: Mama A. Touray President Adama Barrow on Sunday told the people of Foni that former President Yahya Jammeh would never be president of The Gambia again. He made the remarks while calling on the people of Foni to rally behind him and his alliance partners in the for...",
@@ -224,7 +272,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-01T06:41:46.645Z",
-    "count": 10
+    "generatedAt": "2026-12-02T05:42:13.035Z",
+    "count": 12
   }
 }
