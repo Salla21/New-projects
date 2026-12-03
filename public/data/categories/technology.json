@@ -1,6 +1,55 @@
 {
   "items": [
     {
+      "id": "566b41ee42cf2f5c",
+      "title": "Barrow Insists December 5 Election Will Proceed, Says Darboe Will Know His Fate Before Midnight",
+      "summary": "By Makutu Manneh President Adama Barrow has declared that Saturday’s presidential election will proceed as scheduled, predicting that Ousainou Darboe, leader of the opposition United Democratic Party (UDP), will know of his defeat before midnight on election day. Speaking at a...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/barrow-insists-december-5-election-will-proceed-says-darboe-will-know-his-fate-before-midnight/",
+      "publishedAt": "2026-12-02T13:49:27.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "a5d6f36a3d7bb073",
+      "title": "NPP/UDP: A CALL FOR DÉTENTE",
+      "summary": "Election is about citizens selecting one among them to manage the affairs of the country. This is why it is stated loud and clear in section 26 of the Constitution, that “Every citizen of The Gambia of full age and capacity shall have the right, without unreasonable restrictio...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/npp-udp-a-call-for-detente/",
+      "publishedAt": "2026-12-02T10:29:01.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "66c49d29a633a9be",
       "title": "UNITE’s Kemo Bojang Predicts Bensouda Victory in KM, Banjul, West Coast and Kuntaur",
       "summary": "Kemo Bojang, Spokesperson Unite Party By Makutu Manneh Kemo Bojang, the UNITE Party’s deputy leader for political matters and media relations, has expressed confidence that the party’s presidential candidate, Talib Ahmed Bensouda, will secure victories in Kanifing Municipality...",
@@ -291,34 +340,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "8c0864f81da5e62f",
-      "title": "Gibba Warns of Unprecedented Border Conflict if Barrow Is Re-elected",
-      "summary": "By Seedy Jobe The presidential candidate of the No-To-Alliance Movement, Hon. Almameh Gibba, has warned that Gambians could live to regret re-electing President Adama Barrow, alleging that a second Barrow victory could lead to unprecedented fighting along The Gambia’s southern...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gibba-warns-of-unprecedented-border-conflict-if-barrow-is-re-elected/",
-      "publishedAt": "2026-11-24T14:27:33.000Z",
-      "collectedAt": "2026-11-24T17:27:13.315Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-02T05:42:13.035Z",
-    "count": 13
+    "generatedAt": "2026-12-03T06:54:00.020Z",
+    "count": 14
   }
 }

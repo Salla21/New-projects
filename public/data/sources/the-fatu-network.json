@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "a549acbce2bd8ec9",
+      "title": "SIS Denies Links to Brikama SSP Incident",
+      "summary": "The State Intelligence Service (SIS) has categorically denied allegations by United Democratic Party (UDP) leader Ousainou Darboe linking its officers to an incident at the Brikama Police Station (SSP), describing the claims as unfounded. In a statement issued on Wednesday, th...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/sis-denies-links-to-brikama-ssp-incident/",
+      "publishedAt": "2026-12-02T21:27:22.000Z",
+      "collectedAt": "2026-12-03T06:53:53.103Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "83ea275713c2f825",
+      "title": "Information Minister accuses BAC chairman of masterminding Brikama SSP incident",
+      "summary": "Written by: Mama A. Touray The Minister of Information, Media and Broadcasting Services, Dr Ismaila Ceesay, has accused the chairman of the Brikama Area Council (BAC), Yankuba Darboe, of masterminding the incident at SSP in Brikama on Monday night. Dr Ceesay made the allegatio...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/information-minister-accuses-bac-chairman-of-masterminding-brikama-ssp-incident/",
+      "publishedAt": "2026-12-02T15:05:18.000Z",
+      "collectedAt": "2026-12-03T06:53:53.103Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "1b8863c6c37ae2a2",
       "title": "IEC, Moral Guarantors describe Brikama violence as breach of Peace Pact",
       "summary": "Published by: The Fatu Network The Independent Electoral Commission (IEC), Moral Guarantors and International IDEA have described the violent confrontation between supporters of the National People’s Party (NPP) and the United Democratic Party (UDP) in Brikama as a breach of t...",
@@ -245,34 +292,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "3b7440f6e367f853",
-      "title": "The Robe and the Lens: Balancing Judicial Authority and Press Freedom",
-      "summary": "OPINION/LEGAL ANALYSIS By Sarjo Barrow, Esq. Two freedoms, one courthouse Since 2017, The Gambia has changed in ways many once thought unlikely. Journalists now report, question and criticize with a freedom difficult to imagine a decade ago. Our courts, in my view, have also r...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/the-robe-and-the-lens-balancing-judicial-authority-and-press-freedom/",
-      "publishedAt": "2026-11-24T19:46:08.000Z",
-      "collectedAt": "2026-11-25T02:12:29.091Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-02T05:42:13.035Z",
-    "count": 12
+    "generatedAt": "2026-12-03T06:54:00.020Z",
+    "count": 13
   }
 }

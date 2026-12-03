@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "6fdd818b61385ded",
+      "title": "Baluwo and GFF Renew Four-Year Partnership to Support Gambian Domestic Football",
+      "summary": "By Makutu Manneh Baluwo and the Gambia Football Federation (GFF) on Wednesday, December 2, 2026, renewed their partnership for another four years, reaffirming their commitment to the development of domestic football, particularly the men’s First Division League. Speaking at th...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/baluwo-and-gff-renew-four-year-partnership-to-support-gambian-domestic-football/",
+      "publishedAt": "2026-12-03T01:40:49.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4bda6608794c12a3",
       "title": "Bensouda Pledges Premier League-Style Football Model for The Gambia",
       "summary": "Mayor Talib Ahmed Bensouda By Fatou Sillah Talib Ahmed Bensouda, presidential candidate of UNITE Party and Coalition 2026, has pledged to transform sports development in The Gambia by introducing a sustainable football model inspired by some of Europe’s leading professional le...",
@@ -98,7 +122,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-02T05:42:13.035Z",
-    "count": 4
+    "generatedAt": "2026-12-03T06:54:00.020Z",
+    "count": 5
   }
 }

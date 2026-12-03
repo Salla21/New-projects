@@ -1,6 +1,197 @@
 {
   "items": [
     {
+      "id": "a549acbce2bd8ec9",
+      "title": "SIS Denies Links to Brikama SSP Incident",
+      "summary": "The State Intelligence Service (SIS) has categorically denied allegations by United Democratic Party (UDP) leader Ousainou Darboe linking its officers to an incident at the Brikama Police Station (SSP), describing the claims as unfounded. In a statement issued on Wednesday, th...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/sis-denies-links-to-brikama-ssp-incident/",
+      "publishedAt": "2026-12-02T21:27:22.000Z",
+      "collectedAt": "2026-12-03T06:53:53.103Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "83ea275713c2f825",
+      "title": "Information Minister accuses BAC chairman of masterminding Brikama SSP incident",
+      "summary": "Written by: Mama A. Touray The Minister of Information, Media and Broadcasting Services, Dr Ismaila Ceesay, has accused the chairman of the Brikama Area Council (BAC), Yankuba Darboe, of masterminding the incident at SSP in Brikama on Monday night. Dr Ceesay made the allegatio...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/information-minister-accuses-bac-chairman-of-masterminding-brikama-ssp-incident/",
+      "publishedAt": "2026-12-02T15:05:18.000Z",
+      "collectedAt": "2026-12-03T06:53:53.103Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4f21368af6e98f1a",
+      "title": "Darbo Accuses Barrow Government of Land Grabbing, Urges Sukuta Residents to Back Team Gambia",
+      "summary": "By Makutu Manneh Lamin J. Darbo, the presidential candidate of the Team Gambia Grand Coalition, has urged residents of Sukuta to support his coalition in the December 5 presidential election, accusing the Barrow administration of acquiring community lands for private interests...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darbo-accuses-barrow-government-of-land-grabbing-urges-sukuta-residents-to-back-team-gambia/",
+      "publishedAt": "2026-12-02T13:42:00.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "335ca904c1629c25",
+      "title": "Darboe Urges Lamin Babylon Supporters to Safeguard Votes, Reject Vote Buying and Violence",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has urged supporters in Lamin Babylon to focus on safeguarding their votes, resisting attempts at vote buying and maintaining peace ahead of Saturday’s presidential election. Speaking at ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-lamin-babylon-supporters-to-safeguard-votes-reject-vote-buying-and-violence/",
+      "publishedAt": "2026-12-02T12:47:56.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "6d14dc3b26ca8ca4",
+      "title": "NPP Calls on IEC to Investigate Alleged Violence at Brikama SSP Involving UDP Supporters",
+      "summary": "By Yankuba Jallow The National People’s Party (NPP) has called on the Independent Electoral Commission (IEC) to investigate what it described as attacks on its supporters and damage to vehicles during an incident at SSP in the early hours of Tuesday, December 1. In a statement...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/npp-calls-on-iec-to-investigate-alleged-violence-at-brikama-ssp-involving-udp-supporters/",
+      "publishedAt": "2026-12-02T12:06:00.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4b7ed2dec546b143",
+      "title": "Gambia First UDP-Led Coalition Accuses Security Forces of Firing Tear Gas & Live Ammunition at Brikama Rally",
+      "summary": "By Nelson Manneh The Gambia First Coalition (GFC) UDP-led Alliance has accused security forces of firing tear gas and live ammunition during a confrontation near its Brikama SSP campaign rally on November 30. The alliance said people sustained injuries and called for an indepe...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/gambia-first-udp-led-coalition-accuses-security-forces-of-firing-tear-gas-live-ammunition-at-brikama-rally/",
+      "publishedAt": "2026-12-02T11:51:00.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "ab41f34bb6c87b21",
+      "title": "Police Confirm Injuries in Brikama SSP Political Violence",
+      "summary": "Police Say No Fatalities Reported By Nelson Manneh The Gambia Police Force on 1 December announced that some people sustained injuries during clashes near Brikama SSP on the night of November 30, but it has received no reports of fatalities linked to the incident. Police said ...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/police-confirm-injuries-in-brikama-ssp-political-violence/",
+      "publishedAt": "2026-12-02T11:35:00.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "west-coast",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "437d85ba7ceb9d28",
+      "title": "IEC & Partners Urge Restraint After NPP–UDP Violence in Brikama",
+      "summary": "By Nelson Manneh The Independent Electoral Commission (IEC), the Moral Guarantors and International IDEA have urged supporters of the National People’s Party (NPP) and the United Democratic Party (UDP) to remain calm after clashes in Brikama, warning that violence could disrup...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/iec-partners-urge-restraint-after-npp-udp-violence-in-brikama/",
+      "publishedAt": "2026-12-02T10:48:05.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "d3d5bad315cac142",
       "title": "Darboe Holds IGP Responsible for Police Conduct During Brikama Clashes",
       "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has held the Inspector General of Police (IGP) responsible for the violence that erupted in Brikama following clashes between supporters of the National People’s Party (NPP) and the UDP-l...",
@@ -282,53 +473,6 @@
       "status": "published"
     },
     {
-      "id": "a0d8034277b9bd92",
-      "title": "APC’s Modou Lamin Sima Pledges to Cut Food Imports & Expand Local Production",
-      "summary": "By Yankuba Jallow APC presidential candidate Modou Lamin Sima has pledged to reduce food imports, expand local production and build factories to process groundnuts into oil if elected. Speaking at campaign rallies in Sabach Sanjal and Kaur, Sima said poverty, high living costs...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/apcs-modou-lamin-sima-pledges-to-cut-food-imports-expand-local-production/",
-      "publishedAt": "2026-11-24T11:55:00.000Z",
-      "collectedAt": "2026-11-24T17:27:10.533Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "6edd9e6bad9161ee",
-      "title": "Lamin J. Darbo pledges to end self-perpetuating rule in The Gambia",
-      "summary": "By Yankuba Jallow Dr Lamin J. Darbo, presidential candidate for the Team Gambia Grand Coalition, has repeated his promise to serve for one five-year term if elected and not contest the following election.  “If you vote for me, I will serve one term and won’t seek re-election a...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/lamin-j-darbo-pledges-to-end-self-perpetuating-rule-in-the-gambia/",
-      "publishedAt": "2026-11-24T11:43:00.000Z",
-      "collectedAt": "2026-11-24T17:27:10.533Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "7df537de5df55004",
       "title": "D170,000 Gone? Man Says He Paid Father for Marriage That Never Happened",
       "summary": "A father in Kololi has denied receiving more than D170,000 from a young man who wanted…\nThe post D170,000 Gone? Man Says He Paid Father for Marriage That Never Happened appeared first on What's On Gambia.",
@@ -337,7 +481,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/d170000-gone-man-says-he-paid-father-for-marriage-that-never-happened/",
       "publishedAt": "2026-11-04T06:20:12.000Z",
-      "collectedAt": "2026-12-02T05:42:06.335Z",
+      "collectedAt": "2026-12-03T06:53:52.976Z",
       "region": "west-coast",
       "categories": [],
       "contentType": "article",
@@ -351,7 +495,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-02T05:42:13.035Z",
-    "count": 15
+    "generatedAt": "2026-12-03T06:54:00.020Z",
+    "count": 21
   }
 }

@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "ddf79ea2352a0a7f",
+      "title": "Trust Bank Donates D200,000 Worth of Equipment to Kanifing General Hospital",
+      "summary": "By Makutu Manneh Trust Bank PLC has donated medical and office equipment valued at D200,000 to Kanifing General Hospital as part of its 2026 corporate social responsibility programme, reinforcing its commitment to strengthening healthcare delivery in The Gambia. The donation, ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/trust-bank-donates-d200000-worth-of-equipment-to-kanifing-general-hospital/",
+      "publishedAt": "2026-12-03T01:18:40.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "kanifing",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "7998718100ac143f",
       "title": "Trust Bank Donates D200,000 Worth of Supplies to Bundung Maternal and Child Health Hospital",
       "summary": "By Makutu Manneh Trust Bank Ltd has donated essential supplies valued at D200,000 to the Bundung Maternal and Child Health Hospital, reinforcing its commitment to improving healthcare delivery for mothers and children across The Gambia. The donation, which includes a water tan...",
@@ -163,7 +186,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-02T05:42:13.035Z",
-    "count": 7
+    "generatedAt": "2026-12-03T06:54:00.020Z",
+    "count": 8
   }
 }

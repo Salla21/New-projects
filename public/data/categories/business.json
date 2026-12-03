@@ -1,6 +1,268 @@
 {
   "items": [
     {
+      "id": "6fdd818b61385ded",
+      "title": "Baluwo and GFF Renew Four-Year Partnership to Support Gambian Domestic Football",
+      "summary": "By Makutu Manneh Baluwo and the Gambia Football Federation (GFF) on Wednesday, December 2, 2026, renewed their partnership for another four years, reaffirming their commitment to the development of domestic football, particularly the men’s First Division League. Speaking at th...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/baluwo-and-gff-renew-four-year-partnership-to-support-gambian-domestic-football/",
+      "publishedAt": "2026-12-03T01:40:49.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "a027cef539780bb2",
+      "title": "UNITE’s Yusupha Sey Pledges D1 Million for Community Development in Old Yundum",
+      "summary": "By Fatou Sillah Yusupha Sey, Deputy Foreign Secretary of UNITE Party, has pledged D1 million to support community development initiatives in Old Yundum, saying the funds will be made available within weeks. In an interview with Kerr Fatou, Sey described the pledge as a persona...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/unites-yusupha-sey-pledges-d1-million-for-community-development-in-old-yundum/",
+      "publishedAt": "2026-12-03T01:36:03.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "a6234d29b9c7f32f",
+      "title": "Trust Bank Concludes 2026 Health Tour With D300,000 Donation to EFSTH Dialysis Unit",
+      "summary": "By Makutu Manneh Trust Bank PLC has concluded its 2026 Corporate Social Responsibility (CSR) Health Tour with a donation of specialised medical equipment worth D300,000 to the Haemodialysis Unit of the Edward Francis Small Teaching Hospital (EFSTH) in Banjul. The donation, whi...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/trust-bank-concludes-2026-health-tour-with-d300000-donation-to-efsth-dialysis-unit/",
+      "publishedAt": "2026-12-03T01:27:46.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "ddf79ea2352a0a7f",
+      "title": "Trust Bank Donates D200,000 Worth of Equipment to Kanifing General Hospital",
+      "summary": "By Makutu Manneh Trust Bank PLC has donated medical and office equipment valued at D200,000 to Kanifing General Hospital as part of its 2026 corporate social responsibility programme, reinforcing its commitment to strengthening healthcare delivery in The Gambia. The donation, ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/trust-bank-donates-d200000-worth-of-equipment-to-kanifing-general-hospital/",
+      "publishedAt": "2026-12-03T01:18:40.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "kanifing",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "0985d47f457dae39",
+      "title": "Gibba Vows to Rid The Gambia of Drugs Within One Year, Alleges Government Officials’ Involvement in Drug Trade",
+      "summary": "By Seedy Jobe Almameh Gibba, the presidential candidate of the No-To Alliance Movement, has pledged to rid The Gambia of illicit drugs within one year if elected, alleging that senior government officials are involved in the drug trade. Speaking at a campaign meeting at Buffer...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gibba-vows-to-rid-the-gambia-of-drugs-within-one-year-alleges-government-officials-involvement-in-drug-trade/",
+      "publishedAt": "2026-12-03T01:14:28.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4f21368af6e98f1a",
+      "title": "Darbo Accuses Barrow Government of Land Grabbing, Urges Sukuta Residents to Back Team Gambia",
+      "summary": "By Makutu Manneh Lamin J. Darbo, the presidential candidate of the Team Gambia Grand Coalition, has urged residents of Sukuta to support his coalition in the December 5 presidential election, accusing the Barrow administration of acquiring community lands for private interests...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darbo-accuses-barrow-government-of-land-grabbing-urges-sukuta-residents-to-back-team-gambia/",
+      "publishedAt": "2026-12-02T13:42:00.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "335ca904c1629c25",
+      "title": "Darboe Urges Lamin Babylon Supporters to Safeguard Votes, Reject Vote Buying and Violence",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has urged supporters in Lamin Babylon to focus on safeguarding their votes, resisting attempts at vote buying and maintaining peace ahead of Saturday’s presidential election. Speaking at ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-lamin-babylon-supporters-to-safeguard-votes-reject-vote-buying-and-violence/",
+      "publishedAt": "2026-12-02T12:47:56.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "6a40b933915280b9",
+      "title": "Four ECOWAS Countries Present Reports to ECOWAS Parliament",
+      "summary": "By Kebba AF Touray, reporting from the ECOWAS Parliament in Abuja Delegations from Sierra Leone, Benin, Cabo Verde and Côte d’Ivoire presented reports on their countries’ economic and social conditions to the ECOWAS Parliament on Tuesday, 1 December. The presentations were mad...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/four-ecowas-countries-present-reports-to-ecowas-parliament/",
+      "publishedAt": "2026-12-02T12:09:00.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "6d14dc3b26ca8ca4",
+      "title": "NPP Calls on IEC to Investigate Alleged Violence at Brikama SSP Involving UDP Supporters",
+      "summary": "By Yankuba Jallow The National People’s Party (NPP) has called on the Independent Electoral Commission (IEC) to investigate what it described as attacks on its supporters and damage to vehicles during an incident at SSP in the early hours of Tuesday, December 1. In a statement...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/npp-calls-on-iec-to-investigate-alleged-violence-at-brikama-ssp-involving-udp-supporters/",
+      "publishedAt": "2026-12-02T12:06:00.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "ab41f34bb6c87b21",
+      "title": "Police Confirm Injuries in Brikama SSP Political Violence",
+      "summary": "Police Say No Fatalities Reported By Nelson Manneh The Gambia Police Force on 1 December announced that some people sustained injuries during clashes near Brikama SSP on the night of November 30, but it has received no reports of fatalities linked to the incident. Police said ...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/police-confirm-injuries-in-brikama-ssp-political-violence/",
+      "publishedAt": "2026-12-02T11:35:00.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "west-coast",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "437d85ba7ceb9d28",
+      "title": "IEC & Partners Urge Restraint After NPP–UDP Violence in Brikama",
+      "summary": "By Nelson Manneh The Independent Electoral Commission (IEC), the Moral Guarantors and International IDEA have urged supporters of the National People’s Party (NPP) and the United Democratic Party (UDP) to remain calm after clashes in Brikama, warning that violence could disrup...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/iec-partners-urge-restraint-after-npp-udp-violence-in-brikama/",
+      "publishedAt": "2026-12-02T10:48:05.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "5c5bae2f87db29b3",
       "title": "Darboe Pledges Security, Markets and Cold Storage Facilities for Women Farmers",
       "summary": "ANM Ousainu Darboe By Seedy Jobe The presidential candidate of the United Democratic Party (UDP)-led Gambia First Coalition (GFC), ANM Ousainu Darboe, has pledged to improve security, expand market access and provide cold storage facilities for women farmers if elected preside...",
@@ -867,102 +1129,6 @@
       "status": "published"
     },
     {
-      "id": "3b7440f6e367f853",
-      "title": "The Robe and the Lens: Balancing Judicial Authority and Press Freedom",
-      "summary": "OPINION/LEGAL ANALYSIS By Sarjo Barrow, Esq. Two freedoms, one courthouse Since 2017, The Gambia has changed in ways many once thought unlikely. Journalists now report, question and criticize with a freedom difficult to imagine a decade ago. Our courts, in my view, have also r...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/the-robe-and-the-lens-balancing-judicial-authority-and-press-freedom/",
-      "publishedAt": "2026-11-24T19:46:08.000Z",
-      "collectedAt": "2026-11-25T02:12:29.091Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "605966e3aa88945e",
-      "title": "Almameh Gibba Promises Salaries for Imams, Priests and Pastors if Elected",
-      "summary": "By Nelson Manneh Independent presidential candidate Almameh Gibba has promised to introduce monthly salaries for imams, priests and pastors if elected on December 5. Speaking to supporters, the APRC No-To-Alliance Movement flagbearer said paying religious leaders would be amon...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/almameh-gibba-promises-salaries-for-imams-priests-and-pastors-if-elected/",
-      "publishedAt": "2026-11-24T12:07:00.000Z",
-      "collectedAt": "2026-11-24T17:27:10.533Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "a0d8034277b9bd92",
-      "title": "APC’s Modou Lamin Sima Pledges to Cut Food Imports & Expand Local Production",
-      "summary": "By Yankuba Jallow APC presidential candidate Modou Lamin Sima has pledged to reduce food imports, expand local production and build factories to process groundnuts into oil if elected. Speaking at campaign rallies in Sabach Sanjal and Kaur, Sima said poverty, high living costs...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/apcs-modou-lamin-sima-pledges-to-cut-food-imports-expand-local-production/",
-      "publishedAt": "2026-11-24T11:55:00.000Z",
-      "collectedAt": "2026-11-24T17:27:10.533Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "db0e27b39592237d",
-      "title": "Talib Bensouda Says Campaign Will Focus on Poverty, Hunger and Jobs",
-      "summary": "By Kebba A.F. Touray UNITE and Coalition 2026 presidential candidate Talib Ahmed Bensouda has said his campaign will focus on poverty, hunger, access to healthcare and unemployment. He spoke at a meeting in Niamina Dankunku, Central River Region, on Monday, November 23, during...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/talib-bensouda-says-campaign-will-focus-on-poverty-hunger-and-jobs/",
-      "publishedAt": "2026-11-24T11:46:00.000Z",
-      "collectedAt": "2026-11-24T17:27:10.533Z",
-      "region": "central-river",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "f24f4bdce172e0a6",
       "title": "DRAMA! 25-Year-Old Man Allegedly Caught in Bed With Stepmother’s 18-Year-Old Daughter",
       "summary": "A family scandal has reportedly erupted in Faji Kunda after a Sierra Leonean-born man, aged between…\nThe post DRAMA! 25-Year-Old Man Allegedly Caught in Bed With Stepmother’s 18-Year-Old Daughter appeared first on What's On Gambia.",
@@ -971,7 +1137,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-02T05:42:06.335Z",
+      "collectedAt": "2026-12-03T06:53:52.976Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -994,7 +1160,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-02T05:42:06.335Z",
+      "collectedAt": "2026-12-03T06:53:52.976Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1010,7 +1176,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-02T05:42:13.035Z",
-    "count": 42
+    "generatedAt": "2026-12-03T06:54:00.020Z",
+    "count": 49
   }
 }

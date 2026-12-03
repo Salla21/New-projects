@@ -119,6 +119,50 @@
       "status": "published"
     },
     {
+      "id": "aa20104fa7fcc1c8",
+      "title": "Judge Sentences Alieu Ceesay’s Killer to Death by Hanging",
+      "summary": "By Mariama Marong The Banjul High Court has sentenced Ebrima Daffeh to death by hanging after finding him guilty of murdering Alieu Ceesay in Tujereng, Kombo South, on June 2, 2024. Alieu Ceesay is a native of Banyaka, who was killed in Tujereng.  Justice S.K. Jobarteh ruled t...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/judge-sentences-alieu-ceesays-killer-to-death-by-hanging/",
+      "publishedAt": "2026-12-01T12:50:22.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "3b2ddc11766f039d",
+      "title": "Bar Association Defends Lawyers’ Supreme Court Visit, Denies Protest Plan",
+      "summary": "By Mariama Marong Gambia Bar Association President Lawyer Neneh Cham has denied allegations that lawyers intended to disrupt or boycott Supreme Court proceedings, saying they attended to observe the opening session and follow established tradition. Speaking to journalists afte...",
+      "sourceId": "foroyaa",
+      "sourceName": "Foroyaa",
+      "sourceUrl": "https://foroyaa.net/feed/",
+      "originalUrl": "https://foroyaa.net/bar-association-defends-lawyers-supreme-court-visit-denies-protest-plan/",
+      "publishedAt": "2026-12-01T12:46:46.000Z",
+      "collectedAt": "2026-12-03T06:53:52.658Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sulayman Bah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "1daaa920f9e948e2",
       "title": "Dr. Isatou Touray Urges Gambian Youth to Shun Irregular Migration, Pledges Better Opportunities",
       "summary": "By Fatou Sillah Independent presidential candidate and former vice president Dr. Isatou Touray has urged young Gambians to abandon irregular migration, commonly known as the “backway,” promising to create better employment and economic opportunities if elected president. Speak...",
@@ -192,7 +236,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-02T05:42:13.035Z",
-    "count": 8
+    "generatedAt": "2026-12-03T06:54:00.020Z",
+    "count": 10
   }
 }

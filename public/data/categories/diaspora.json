@@ -1,6 +1,105 @@
 {
   "items": [
     {
+      "id": "a549acbce2bd8ec9",
+      "title": "SIS Denies Links to Brikama SSP Incident",
+      "summary": "The State Intelligence Service (SIS) has categorically denied allegations by United Democratic Party (UDP) leader Ousainou Darboe linking its officers to an incident at the Brikama Police Station (SSP), describing the claims as unfounded. In a statement issued on Wednesday, th...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/sis-denies-links-to-brikama-ssp-incident/",
+      "publishedAt": "2026-12-02T21:27:22.000Z",
+      "collectedAt": "2026-12-03T06:53:53.103Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "566b41ee42cf2f5c",
+      "title": "Barrow Insists December 5 Election Will Proceed, Says Darboe Will Know His Fate Before Midnight",
+      "summary": "By Makutu Manneh President Adama Barrow has declared that Saturday’s presidential election will proceed as scheduled, predicting that Ousainou Darboe, leader of the opposition United Democratic Party (UDP), will know of his defeat before midnight on election day. Speaking at a...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/barrow-insists-december-5-election-will-proceed-says-darboe-will-know-his-fate-before-midnight/",
+      "publishedAt": "2026-12-02T13:49:27.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4f21368af6e98f1a",
+      "title": "Darbo Accuses Barrow Government of Land Grabbing, Urges Sukuta Residents to Back Team Gambia",
+      "summary": "By Makutu Manneh Lamin J. Darbo, the presidential candidate of the Team Gambia Grand Coalition, has urged residents of Sukuta to support his coalition in the December 5 presidential election, accusing the Barrow administration of acquiring community lands for private interests...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darbo-accuses-barrow-government-of-land-grabbing-urges-sukuta-residents-to-back-team-gambia/",
+      "publishedAt": "2026-12-02T13:42:00.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "335ca904c1629c25",
+      "title": "Darboe Urges Lamin Babylon Supporters to Safeguard Votes, Reject Vote Buying and Violence",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has urged supporters in Lamin Babylon to focus on safeguarding their votes, resisting attempts at vote buying and maintaining peace ahead of Saturday’s presidential election. Speaking at ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-lamin-babylon-supporters-to-safeguard-votes-reject-vote-buying-and-violence/",
+      "publishedAt": "2026-12-02T12:47:56.000Z",
+      "collectedAt": "2026-12-03T06:53:55.947Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "5c5bae2f87db29b3",
       "title": "Darboe Pledges Security, Markets and Cold Storage Facilities for Women Farmers",
       "summary": "ANM Ousainu Darboe By Seedy Jobe The presidential candidate of the United Democratic Party (UDP)-led Gambia First Coalition (GFC), ANM Ousainu Darboe, has pledged to improve security, expand market access and provide cold storage facilities for women farmers if elected preside...",
@@ -343,34 +442,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "9fbc69ead077439d",
-      "title": "UDP’s Ousainou Darboe Says Gambians Must Not Face Discrimination over Ethnicity",
-      "summary": "By Mariama Marong United Democratic Party leader and Gambia First Coalition presidential candidate Ousainou A.N.M. Darboe has criticised political statements threatening to drive people out of The Gambia, saying citizens should not be targeted because of their ethnic backgroun...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/udps-ousainou-darboe-says-gambians-must-not-face-discrimination-over-ethnicity/",
-      "publishedAt": "2026-11-24T11:49:00.000Z",
-      "collectedAt": "2026-11-24T17:27:10.533Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-02T05:42:13.035Z",
-    "count": 15
+    "generatedAt": "2026-12-03T06:54:00.020Z",
+    "count": 18
   }
 }
