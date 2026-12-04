@@ -148,7 +148,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/does-bakau-have-a-nde-beach-mysterious-sign-sparks-curiosity/",
       "publishedAt": "2026-11-25T08:31:56.000Z",
-      "collectedAt": "2026-11-25T14:07:09.578Z",
+      "collectedAt": "2026-12-04T06:53:27.477Z",
       "region": "kanifing",
       "categories": [],
       "contentType": "article",
@@ -159,34 +159,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "afdf5b8c5343b12a",
-      "title": "President Barrow Criticises UNITE Leader, Announces Development Pledges in Galla Mande",
-      "summary": "By Makutu Manneh President Adama Barrow has criticised UNITE presidential candidate and former Mayor of the Kanifing Municipal Council (KMC), Talib Ahmed Bensouda, during a meeting with residents of Galla Mande, where a group of villagers reportedly defected from UNITE to the ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/president-barrow-criticises-unite-leader-announces-development-pledges-in-galla-mande/",
-      "publishedAt": "2026-11-24T21:34:09.000Z",
-      "collectedAt": "2026-11-25T02:12:31.383Z",
-      "region": "kanifing",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-03T06:54:00.020Z",
-    "count": 8
+    "generatedAt": "2026-12-04T06:53:32.691Z",
+    "count": 7
   }
 }

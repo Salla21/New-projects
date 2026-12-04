@@ -46,34 +46,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "df938951a9e410ea",
-      "title": "Touray Vows Constitutional Reform, Accountability at Simoto Tuba Rally",
-      "summary": "By Hatab Nyang  Independent presidential candidate Isatou Touray pledged to overhaul The Gambia’s constitution and enforce strict presidential term limits during a campaign stop in the Upper River Region, sharpening her criticism of President Adama Barrow’s administration ahea...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/touray-vows-constitutional-reform-accountability-at-simoto-tuba-rally/",
-      "publishedAt": "2026-11-25T12:08:00.000Z",
-      "collectedAt": "2026-11-25T14:07:09.382Z",
-      "region": "upper-river",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-03T06:54:00.020Z",
-    "count": 3
+    "generatedAt": "2026-12-04T06:53:32.691Z",
+    "count": 2
   }
 }

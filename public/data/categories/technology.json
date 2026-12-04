@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "f4ea64ece1ed04df",
+      "title": "Team Gambia’s Lamin J. Darboe Dismisses Claims of Wasted Votes, Expresses Confidence in Electoral Victory",
+      "summary": "By Makutu Manneh Lamin J. Darboe, the presidential candidate of Team Gambia Grand Coalition, has dismissed claims that voting for the coalition amounts to wasting votes, expressing confidence that Gambians will elect him in Saturday’s presidential election. Speaking at a campa...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/team-gambias-lamin-j-darboe-dismisses-claims-of-wasted-votes-expresses-confidence-in-electoral-victory/",
+      "publishedAt": "2026-12-04T02:23:04.000Z",
+      "collectedAt": "2026-12-04T06:53:28.626Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "566b41ee42cf2f5c",
       "title": "Barrow Insists December 5 Election Will Proceed, Says Darboe Will Know His Fate Before Midnight",
       "summary": "By Makutu Manneh President Adama Barrow has declared that Saturday’s presidential election will proceed as scheduled, predicting that Ousainou Darboe, leader of the opposition United Democratic Party (UDP), will know of his defeat before midnight on election day. Speaking at a...",
@@ -243,107 +267,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "42f0ba200acd69bd",
-      "title": "Trust Bank Marks Third Year of Support for Essau District Hospital With D200,000 Donation",
-      "summary": "By Makutu Manneh Trust Bank Ltd has reaffirmed its commitment to improving healthcare delivery in The Gambia with the donation of medical equipment and essential supplies worth D200,000 to Essau District Hospital, marking its third consecutive year of support for the facility....",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trust-bank-marks-third-year-of-support-for-essau-district-hospital-with-d200000-donation/",
-      "publishedAt": "2026-11-25T22:28:49.000Z",
-      "collectedAt": "2026-11-26T00:09:06.372Z",
-      "region": "north-bank",
-      "categories": [
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "df938951a9e410ea",
-      "title": "Touray Vows Constitutional Reform, Accountability at Simoto Tuba Rally",
-      "summary": "By Hatab Nyang  Independent presidential candidate Isatou Touray pledged to overhaul The Gambia’s constitution and enforce strict presidential term limits during a campaign stop in the Upper River Region, sharpening her criticism of President Adama Barrow’s administration ahea...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/touray-vows-constitutional-reform-accountability-at-simoto-tuba-rally/",
-      "publishedAt": "2026-11-25T12:08:00.000Z",
-      "collectedAt": "2026-11-25T14:07:09.382Z",
-      "region": "upper-river",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "c7392014232e5e40",
-      "title": "Almameh Gibba Promises to Address Killings & Conflict Along Foni Borderline",
-      "summary": "By Nelson Manneh Independent presidential candidate and Foni Kansala National Assembly Member Almameh Gibba has pledged to address insecurity and recurring violence in communities along The Gambia’s border with Senegal if elected on December 5. Speaking to supporters during hi...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/almameh-gibba-promises-to-address-killings-conflict-along-foni-borderline/",
-      "publishedAt": "2026-11-25T12:04:00.000Z",
-      "collectedAt": "2026-11-25T14:07:09.382Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "e8e6525c1a3bfca4",
-      "title": "Barrow Predicts Victory in Fulladu, Takes Credit for Strengthening Gambia’s Democracy",
-      "summary": "By Makutu Manneh President Adama Barrow has expressed confidence in securing victory in Fulladu in the December 5 presidential election, crediting his administration with strengthening democracy in The Gambia and creating an enabling political environment for his opponents to ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-predicts-victory-in-fulladu-takes-credit-for-strengthening-gambias-democracy/",
-      "publishedAt": "2026-11-24T21:36:56.000Z",
-      "collectedAt": "2026-11-25T02:12:31.383Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-03T06:54:00.020Z",
-    "count": 14
+    "generatedAt": "2026-12-04T06:53:32.691Z",
+    "count": 11
   }
 }
