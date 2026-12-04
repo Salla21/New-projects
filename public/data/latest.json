@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "45f3bde034ffe726",
+      "title": "Election 2026: The FGM fault line running through Gambia’s presidential race",
+      "summary": "By Hadram Hydara As candidates criss-cross The Gambia seeking votes ahead of the 5 December presidential election, they are making familiar promises on jobs, agriculture, healthcare, youth unemployment and corruption. Yet beneath the campaign slogans lies a question many polit...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/election-2026-the-fgm-fault-line-running-through-gambias-presidential-race/",
+      "publishedAt": "2026-12-04T11:10:01.000Z",
+      "collectedAt": "2026-12-04T16:50:18.459Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "d92bc78535edcf6f",
       "title": "Isatou Touray Says Political Clashes Underscore Need for a Woman President",
       "summary": "Dr. Isatou Touray, Presidential Candidate By Fatou Sillah Dr. Isatou Touray, a presidential candidate and former vice president, has urged Gambians to elect a woman in the upcoming presidential election, arguing that growing political tensions among rival candidates underscore...",
@@ -2306,33 +2330,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "2351083d7ac00727",
-      "title": "Kanifing East sign RS Tallinding’s strker Ba Alpha Ceesay",
-      "summary": "By Momodou Jarju The first division league newcomers Kanifing East FC has signed striker Ba Alpha Ceesay from second division league outfit RS Tallinding FC ahead of the new football season which is expected to kick off next month. With a debut season in sight in the domestic ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/kanifing-east-sign-rs-tallindings-strker-ba-alpha-ceesay/",
-      "publishedAt": "2026-11-26T14:35:29.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "kanifing",
-      "categories": [
-        "sports"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-04T06:53:32.691Z",
+    "generatedAt": "2026-12-04T16:50:46.245Z",
     "count": 100
   }
 }

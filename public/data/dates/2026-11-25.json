@@ -1,78 +1,6 @@
 {
   "items": [
     {
-      "id": "5f00f3dc645c1a6b",
-      "title": "Political Analyst Juwara Questions Barrow’s Economic and Security Agenda in Third-Term Campaign",
-      "summary": "By Makutu Manneh Political analyst Lamin Juwara has questioned President Adama Barrow’s failure to articulate clear economic and security policies as he campaigns for a third term in office ahead of The Gambia’s December 5 presidential election. Speaking on Kerr Fatou’s Politi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-questions-barrows-economic-and-security-agenda-in-third-term-campaign/",
-      "publishedAt": "2026-11-25T23:11:47.000Z",
-      "collectedAt": "2026-11-26T00:09:06.372Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "288db7e1ade7198d",
-      "title": "Darboe Urges Dankunku Voters to Scrutinise Presidential Candidates Ahead of December 5 Election",
-      "summary": "ANM Ousainu Darboe By Seedy Jobe The GFC-UDP-led Alliance presidential candidate, ANM Ousainu Darboe, has urged voters in Dankunku to carefully assess the candidates contesting the December 5 presidential election and elect a leader committed to serving the interests of The Ga...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-urges-dankunku-voters-to-scrutinise-presidential-candidates-ahead-of-december-5-election/",
-      "publishedAt": "2026-11-25T22:44:37.000Z",
-      "collectedAt": "2026-11-26T00:09:06.372Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "e2f456a1262e834b",
-      "title": "Political Analyst Juwara Predicts Narrower Victory for Barrow if Re-elected on December 5",
-      "summary": "By Makutu Manneh Political analyst Lamin Juwara has predicted that President Adama Barrow, if re-elected in the December 5 presidential election, will secure a victory with reduced electoral support compared to his performance in the 2021 presidential election. Speaking on Ker...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-predicts-narrower-victory-for-barrow-if-re-elected-on-december-5/",
-      "publishedAt": "2026-11-25T22:37:13.000Z",
-      "collectedAt": "2026-11-26T00:09:06.372Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "846a3899756b1f29",
       "title": "Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb",
       "summary": "Fast-rising Gambian musician Pa Ebou is making waves with his latest music video, Deret, which was…\nThe post Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb appeared first on What's On Gambia.",
@@ -81,7 +9,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-04T06:53:27.477Z",
+      "collectedAt": "2026-12-04T16:50:18.273Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -102,7 +30,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-04T06:53:27.477Z",
+      "collectedAt": "2026-12-04T16:50:18.273Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -125,7 +53,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-04T06:53:27.477Z",
+      "collectedAt": "2026-12-04T16:50:18.273Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -148,7 +76,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/does-bakau-have-a-nde-beach-mysterious-sign-sparks-curiosity/",
       "publishedAt": "2026-11-25T08:31:56.000Z",
-      "collectedAt": "2026-12-04T06:53:27.477Z",
+      "collectedAt": "2026-12-04T16:50:18.273Z",
       "region": "kanifing",
       "categories": [],
       "contentType": "article",
@@ -162,7 +90,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-04T06:53:32.691Z",
-    "count": 7
+    "generatedAt": "2026-12-04T16:50:46.245Z",
+    "count": 4
   }
 }

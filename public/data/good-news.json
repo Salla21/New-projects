@@ -541,29 +541,6 @@
       "status": "published"
     },
     {
-      "id": "713e21efd0d31299",
-      "title": "APC Presidential Candidate Modou Lamin Sima Withdraws from December 5 Election",
-      "summary": "By Nelson Manneh Alliance of Progressive Citizens (APC) presidential candidate Modou Lamin Sima has withdrawn from The Gambia’s December 5, 2026 presidential election. The Independent Electoral Commission (IEC) said Sima submitted his withdrawal on November 24. The commission ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/apc-presidential-candidate-modou-lamin-sima-withdraws-from-december-5-election/",
-      "publishedAt": "2026-11-26T12:25:00.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -572,7 +549,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-04T06:53:27.477Z",
+      "collectedAt": "2026-12-04T16:50:18.273Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -588,7 +565,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-04T06:53:32.691Z",
-    "count": 25
+    "generatedAt": "2026-12-04T16:50:46.245Z",
+    "count": 24
   }
 }

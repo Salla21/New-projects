@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "45f3bde034ffe726",
+      "title": "Election 2026: The FGM fault line running through Gambia’s presidential race",
+      "summary": "By Hadram Hydara As candidates criss-cross The Gambia seeking votes ahead of the 5 December presidential election, they are making familiar promises on jobs, agriculture, healthcare, youth unemployment and corruption. Yet beneath the campaign slogans lies a question many polit...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/election-2026-the-fgm-fault-line-running-through-gambias-presidential-race/",
+      "publishedAt": "2026-12-04T11:10:01.000Z",
+      "collectedAt": "2026-12-04T16:50:18.459Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "27c75f8bc2720005",
       "title": "Bensouda Says Presidential Election Is About Transforming Lives, Not Merely Changing Government",
       "summary": "By Fatou Silla Talib Ahmed Bensouda, the presidential candidate of UNITE Party and Coalition 2026, has urged Gambians to view the December 5 presidential election not merely as an opportunity to change the government, but as a chance to elect a leader capable of improving thei...",
@@ -982,55 +1006,6 @@
       "status": "published"
     },
     {
-      "id": "72d31073d29944ae",
-      "title": "Dr Isatou Touray Pledges Irrigation and Equipment Support for Women Farmers",
-      "summary": "By Hatab Nyang Independent presidential candidate Dr Isatou Touray has pledged to provide boreholes, sprinkler systems and modern farming equipment to women’s gardens if elected in the December 5 presidential election. Touray made the pledge after visiting Fofona Garden in Far...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/dr-isatou-touray-pledges-irrigation-and-equipment-support-for-women-farmers/",
-      "publishedAt": "2026-11-26T11:40:00.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "e2f456a1262e834b",
-      "title": "Political Analyst Juwara Predicts Narrower Victory for Barrow if Re-elected on December 5",
-      "summary": "By Makutu Manneh Political analyst Lamin Juwara has predicted that President Adama Barrow, if re-elected in the December 5 presidential election, will secure a victory with reduced electoral support compared to his performance in the 2021 presidential election. Speaking on Ker...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-predicts-narrower-victory-for-barrow-if-re-elected-on-december-5/",
-      "publishedAt": "2026-11-25T22:37:13.000Z",
-      "collectedAt": "2026-11-26T00:09:06.372Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -1039,7 +1014,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-04T06:53:27.477Z",
+      "collectedAt": "2026-12-04T16:50:18.273Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1062,7 +1037,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-04T06:53:27.477Z",
+      "collectedAt": "2026-12-04T16:50:18.273Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1085,7 +1060,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-04T06:53:27.477Z",
+      "collectedAt": "2026-12-04T16:50:18.273Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1101,7 +1076,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-04T06:53:32.691Z",
-    "count": 46
+    "generatedAt": "2026-12-04T16:50:46.245Z",
+    "count": 45
   }
 }

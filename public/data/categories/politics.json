@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "45f3bde034ffe726",
+      "title": "Election 2026: The FGM fault line running through Gambia’s presidential race",
+      "summary": "By Hadram Hydara As candidates criss-cross The Gambia seeking votes ahead of the 5 December presidential election, they are making familiar promises on jobs, agriculture, healthcare, youth unemployment and corruption. Yet beneath the campaign slogans lies a question many polit...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/election-2026-the-fgm-fault-line-running-through-gambias-presidential-race/",
+      "publishedAt": "2026-12-04T11:10:01.000Z",
+      "collectedAt": "2026-12-04T16:50:18.459Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "d92bc78535edcf6f",
       "title": "Isatou Touray Says Political Clashes Underscore Need for a Woman President",
       "summary": "Dr. Isatou Touray, Presidential Candidate By Fatou Sillah Dr. Isatou Touray, a presidential candidate and former vice president, has urged Gambians to elect a woman in the upcoming presidential election, arguing that growing political tensions among rival candidates underscore...",
@@ -1679,217 +1703,6 @@
       "status": "published"
     },
     {
-      "id": "713e21efd0d31299",
-      "title": "APC Presidential Candidate Modou Lamin Sima Withdraws from December 5 Election",
-      "summary": "By Nelson Manneh Alliance of Progressive Citizens (APC) presidential candidate Modou Lamin Sima has withdrawn from The Gambia’s December 5, 2026 presidential election. The Independent Electoral Commission (IEC) said Sima submitted his withdrawal on November 24. The commission ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/apc-presidential-candidate-modou-lamin-sima-withdraws-from-december-5-election/",
-      "publishedAt": "2026-11-26T12:25:00.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "7a917d21c0fe776c",
-      "title": "Almameh Gibba Promises Comprehensive Security Reform if Elected President",
-      "summary": "By Nelson Manneh Presidential candidate Almameh Gibba has pledged to reform The Gambia’s security sector and give Gambian security personnel greater responsibility if elected in the December 5 presidential election. Gibba, leader of the No-To-Alliance Movement and National Ass...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/almameh-gibba-promises-comprehensive-security-reform-if-elected-president/",
-      "publishedAt": "2026-11-26T12:10:00.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "963714f3a4675312",
-      "title": "Jarra Jappineh Residents Ask Barrow to Construct Road Linking Community to Fishing Stream",
-      "summary": "By Kebba Secka Residents of Jarra Jappineh have asked President Adama Barrow to construct or rehabilitate the road linking their community to the fishing stream, saying many local livelihoods depend on access to the river. Saja Sarr made the request during Barrow’s campaign me...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/jarra-jappineh-residents-ask-barrow-to-construct-road-linking-community-to-fishing-stream/",
-      "publishedAt": "2026-11-26T11:50:00.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "lower-river",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "72d31073d29944ae",
-      "title": "Dr Isatou Touray Pledges Irrigation and Equipment Support for Women Farmers",
-      "summary": "By Hatab Nyang Independent presidential candidate Dr Isatou Touray has pledged to provide boreholes, sprinkler systems and modern farming equipment to women’s gardens if elected in the December 5 presidential election. Touray made the pledge after visiting Fofona Garden in Far...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/dr-isatou-touray-pledges-irrigation-and-equipment-support-for-women-farmers/",
-      "publishedAt": "2026-11-26T11:40:00.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "2266bbb6cd92e652",
-      "title": "WHAT IS THE ROLE OF A POLLING AGENT AT A POLLING STATION?",
-      "summary": "The law empowers a candidate to appoint two polling agents for each polling station. These polling agents are the eyes and ears of the candidate at the polling station. They are supposed to monitor the process taking place at the polling station and its environ and check wheth...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/what-is-the-role-of-a-polling-agent-at-a-polling-station/",
-      "publishedAt": "2026-11-26T09:32:00.000Z",
-      "collectedAt": "2026-11-26T10:43:23.327Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "96ae56a8382472ad",
-      "title": "THE IEC CHAIRMAN IS THE ONE AUTHORISED BY LAW TO ANNOUNCE THE RESULTS OF ELECTIONS",
-      "summary": "The law requires counting of votes cast to be done in the presence of the counting agents of the candidates. The Commission shall display a signed copy of the results of the vote at each polling centre outside the polling centre for public attention. According to section 80 su...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/the-iec-chairman-is-the-one-authorised-by-law-to-announce-the-results-of-elections/",
-      "publishedAt": "2026-11-26T09:30:00.000Z",
-      "collectedAt": "2026-11-26T10:43:23.327Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "5f00f3dc645c1a6b",
-      "title": "Political Analyst Juwara Questions Barrow’s Economic and Security Agenda in Third-Term Campaign",
-      "summary": "By Makutu Manneh Political analyst Lamin Juwara has questioned President Adama Barrow’s failure to articulate clear economic and security policies as he campaigns for a third term in office ahead of The Gambia’s December 5 presidential election. Speaking on Kerr Fatou’s Politi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-questions-barrows-economic-and-security-agenda-in-third-term-campaign/",
-      "publishedAt": "2026-11-25T23:11:47.000Z",
-      "collectedAt": "2026-11-26T00:09:06.372Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "288db7e1ade7198d",
-      "title": "Darboe Urges Dankunku Voters to Scrutinise Presidential Candidates Ahead of December 5 Election",
-      "summary": "ANM Ousainu Darboe By Seedy Jobe The GFC-UDP-led Alliance presidential candidate, ANM Ousainu Darboe, has urged voters in Dankunku to carefully assess the candidates contesting the December 5 presidential election and elect a leader committed to serving the interests of The Ga...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-urges-dankunku-voters-to-scrutinise-presidential-candidates-ahead-of-december-5-election/",
-      "publishedAt": "2026-11-25T22:44:37.000Z",
-      "collectedAt": "2026-11-26T00:09:06.372Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "e2f456a1262e834b",
-      "title": "Political Analyst Juwara Predicts Narrower Victory for Barrow if Re-elected on December 5",
-      "summary": "By Makutu Manneh Political analyst Lamin Juwara has predicted that President Adama Barrow, if re-elected in the December 5 presidential election, will secure a victory with reduced electoral support compared to his performance in the 2021 presidential election. Speaking on Ker...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-predicts-narrower-victory-for-barrow-if-re-elected-on-december-5/",
-      "publishedAt": "2026-11-25T22:37:13.000Z",
-      "collectedAt": "2026-11-26T00:09:06.372Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -1898,7 +1711,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-04T06:53:27.477Z",
+      "collectedAt": "2026-12-04T16:50:18.273Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1914,7 +1727,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-04T06:53:32.691Z",
-    "count": 81
+    "generatedAt": "2026-12-04T16:50:46.245Z",
+    "count": 73
   }
 }

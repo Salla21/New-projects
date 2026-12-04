@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "45f3bde034ffe726",
+      "title": "Election 2026: The FGM fault line running through Gambia’s presidential race",
+      "summary": "By Hadram Hydara As candidates criss-cross The Gambia seeking votes ahead of the 5 December presidential election, they are making familiar promises on jobs, agriculture, healthcare, youth unemployment and corruption. Yet beneath the campaign slogans lies a question many polit...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/election-2026-the-fgm-fault-line-running-through-gambias-presidential-race/",
+      "publishedAt": "2026-12-04T11:10:01.000Z",
+      "collectedAt": "2026-12-04T16:50:18.459Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "9b5e6e210c8b2f64",
       "title": "SOCIAL SECURITY AND HOUSING FINANCE CORPORATION (SSHFC)",
       "summary": "KNOW YOUR STATUS. SECURE YOUR FUTURE! Are you registered with the Social Security and Housing Finance Corporation (SSHFC)? Do you know your current registration status? SSHFC encourages all employers, employees and members of the public to verify their registration details and...",
@@ -295,7 +319,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-04T06:53:32.691Z",
-    "count": 13
+    "generatedAt": "2026-12-04T16:50:46.245Z",
+    "count": 14
   }
 }
