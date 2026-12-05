@@ -49,34 +49,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "bf3154f7d521439d",
-      "title": "CAF to implement CAS’s ruling on Senegal Afcon appeal",
-      "summary": "By Momodou Jarju The Confederation of African Football (CAF) has issued a statement after the Court of Arbitration for Sport (CAS’s) ruling on the dispute between Senegal and Morocco football bodies with respect to the TotalEnergies CAF Africa Cup of Nations Morocco 2025 Final...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/caf-to-implement-cass-ruling-on-senegal-afcon-appeal/",
-      "publishedAt": "2026-11-26T14:39:34.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "banjul",
-      "categories": [
-        "business",
-        "sports"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-05T00:51:08.915Z",
-    "count": 3
+    "generatedAt": "2026-12-05T10:29:24.274Z",
+    "count": 2
   }
 }

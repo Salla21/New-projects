@@ -1055,30 +1055,6 @@
       "status": "published"
     },
     {
-      "id": "bf3154f7d521439d",
-      "title": "CAF to implement CAS’s ruling on Senegal Afcon appeal",
-      "summary": "By Momodou Jarju The Confederation of African Football (CAF) has issued a statement after the Court of Arbitration for Sport (CAS’s) ruling on the dispute between Senegal and Morocco football bodies with respect to the TotalEnergies CAF Africa Cup of Nations Morocco 2025 Final...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/caf-to-implement-cass-ruling-on-senegal-afcon-appeal/",
-      "publishedAt": "2026-11-26T14:39:34.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "banjul",
-      "categories": [
-        "business",
-        "sports"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -1087,7 +1063,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-05T00:49:58.844Z",
+      "collectedAt": "2026-12-05T10:29:17.276Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1110,7 +1086,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-05T00:49:58.844Z",
+      "collectedAt": "2026-12-05T10:29:17.276Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1133,7 +1109,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-05T00:49:58.844Z",
+      "collectedAt": "2026-12-05T10:29:17.276Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1149,7 +1125,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-05T00:51:08.915Z",
-    "count": 48
+    "generatedAt": "2026-12-05T10:29:24.274Z",
+    "count": 47
   }
 }
