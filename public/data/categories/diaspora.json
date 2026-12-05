@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "7b424b2507cd27cc",
+      "title": "Darboe Closes Campaign in Bakau, Urges Voters to Choose Service Over Self-Enrichment",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led alliance, concluded his nationwide campaign in Bakau with an appeal to Gambians to elect a leader committed to public service rather than personal enrichment. Addressing thousands of supporters at ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-closes-campaign-in-bakau-urges-voters-to-choose-service-over-self-enrichment/",
+      "publishedAt": "2026-12-04T22:45:54.000Z",
+      "collectedAt": "2026-12-05T00:51:04.832Z",
+      "region": "kanifing",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "c349b052a2623c89",
       "title": "Barrow Says Presidential Election Is a Two-Horse Race With Darboe, Dismisses Votes for Other Candidates as Wasted",
       "summary": "By Makutu Manneh President Adama Barrow has characterized Saturday’s presidential election as a contest between himself and Ousainou Darboe, leader of the United Democratic Party (UDP), dismissing votes for the remaining candidates as wasted. Speaking at a campaign meeting in ...",
@@ -349,7 +374,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-04T16:50:46.245Z",
-    "count": 14
+    "generatedAt": "2026-12-05T00:51:08.915Z",
+    "count": 15
   }
 }

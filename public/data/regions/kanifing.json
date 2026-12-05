@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "7b424b2507cd27cc",
+      "title": "Darboe Closes Campaign in Bakau, Urges Voters to Choose Service Over Self-Enrichment",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led alliance, concluded his nationwide campaign in Bakau with an appeal to Gambians to elect a leader committed to public service rather than personal enrichment. Addressing thousands of supporters at ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-closes-campaign-in-bakau-urges-voters-to-choose-service-over-self-enrichment/",
+      "publishedAt": "2026-12-04T22:45:54.000Z",
+      "collectedAt": "2026-12-05T00:51:04.832Z",
+      "region": "kanifing",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "ddf79ea2352a0a7f",
       "title": "Trust Bank Donates D200,000 Worth of Equipment to Kanifing General Hospital",
       "summary": "By Makutu Manneh Trust Bank PLC has donated medical and office equipment valued at D200,000 to Kanifing General Hospital as part of its 2026 corporate social responsibility programme, reinforcing its commitment to strengthening healthcare delivery in The Gambia. The donation, ...",
@@ -117,29 +142,6 @@
       "status": "published"
     },
     {
-      "id": "2351083d7ac00727",
-      "title": "Kanifing East sign RS Tallinding’s strker Ba Alpha Ceesay",
-      "summary": "By Momodou Jarju The first division league newcomers Kanifing East FC has signed striker Ba Alpha Ceesay from second division league outfit RS Tallinding FC ahead of the new football season which is expected to kick off next month. With a debut season in sight in the domestic ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/kanifing-east-sign-rs-tallindings-strker-ba-alpha-ceesay/",
-      "publishedAt": "2026-11-26T14:35:29.000Z",
-      "collectedAt": "2026-11-26T21:19:32.313Z",
-      "region": "kanifing",
-      "categories": [
-        "sports"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "5262e807ca0ba51c",
       "title": "Does Bakau Have a N*de Beach? Mysterious Sign Sparks Curiosity",
       "summary": "A mysterious sign spotted in Cape Point, Bakau, has raised eyebrows and sparked speculation over whether…\nThe post Does Bakau Have a N*de Beach? Mysterious Sign Sparks Curiosity appeared first on What's On Gambia.",
@@ -148,7 +150,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/does-bakau-have-a-nde-beach-mysterious-sign-sparks-curiosity/",
       "publishedAt": "2026-11-25T08:31:56.000Z",
-      "collectedAt": "2026-12-04T16:50:18.273Z",
+      "collectedAt": "2026-12-05T00:49:58.844Z",
       "region": "kanifing",
       "categories": [],
       "contentType": "article",
@@ -162,7 +164,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-04T16:50:46.245Z",
+    "generatedAt": "2026-12-05T00:51:08.915Z",
     "count": 7
   }
 }
