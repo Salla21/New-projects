@@ -1,7 +1,31 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "ed75111855e94ac0",
+      "title": "GAMBIA DECIDES 2026: WHAT THE RESULTS FROM 34 CONSTITUENCIES TELL US SO FAR",
+      "summary": "Written by: Seringe S.T. TourayEditor-in-Chief, The Fatu Network With results from 34 of The Gambia’s 53 constituencies published by the Independent Electoral Commission (IEC), President Adama Barrow has established a substantial lead over his closest challenger, United Democr...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambia-decides-2026-what-the-results-from-34-constituencies-tell-us-so-far/",
+      "publishedAt": "2026-12-06T10:25:29.000Z",
+      "collectedAt": "2026-12-06T13:10:19.373Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    }
+  ],
   "meta": {
-    "generatedAt": "2026-12-06T03:08:33.786Z",
-    "count": 0
+    "generatedAt": "2026-12-06T13:10:28.461Z",
+    "count": 1
   }
 }
