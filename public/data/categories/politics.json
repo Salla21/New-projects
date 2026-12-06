@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "f1ad37c7796936bf",
+      "title": "Kemo Bojang Says UNITE’s Third-Place Finish Marks Beginning of Long-Term Political Journey",
+      "summary": "By Fatou Sillah Kemo Bojang, Deputy Party Leader for Political Matters and Media Relations of  UNITE Party, has said the party’s third-place finish in the 2026 presidential election will not diminish its political ambitions, describing the outcome as the beginning of a longer ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/kemo-bojang-says-unites-third-place-finish-marks-beginning-of-long-term-political-journey/",
+      "publishedAt": "2026-12-06T21:30:12.000Z",
+      "collectedAt": "2026-12-06T21:45:20.417Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "ed75111855e94ac0",
       "title": "GAMBIA DECIDES 2026: WHAT THE RESULTS FROM 34 CONSTITUENCIES TELL US SO FAR",
       "summary": "Written by: Seringe S.T. TourayEditor-in-Chief, The Fatu Network With results from 34 of The Gambia’s 53 constituencies published by the Independent Electoral Commission (IEC), President Adama Barrow has established a substantial lead over his closest challenger, United Democr...",
@@ -1784,7 +1807,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-06T13:10:19.262Z",
+      "collectedAt": "2026-12-06T21:45:18.830Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1800,7 +1823,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-06T13:10:28.461Z",
-    "count": 76
+    "generatedAt": "2026-12-06T21:45:24.515Z",
+    "count": 77
   }
 }

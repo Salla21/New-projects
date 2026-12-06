@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "f1ad37c7796936bf",
+      "title": "Kemo Bojang Says UNITE’s Third-Place Finish Marks Beginning of Long-Term Political Journey",
+      "summary": "By Fatou Sillah Kemo Bojang, Deputy Party Leader for Political Matters and Media Relations of  UNITE Party, has said the party’s third-place finish in the 2026 presidential election will not diminish its political ambitions, describing the outcome as the beginning of a longer ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/kemo-bojang-says-unites-third-place-finish-marks-beginning-of-long-term-political-journey/",
+      "publishedAt": "2026-12-06T21:30:12.000Z",
+      "collectedAt": "2026-12-06T21:45:20.417Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "5093e498cbb17e3f",
       "title": "Manneh Closes Campaign With Call for Peace, Says No Politician Is Worth Fighting Over",
       "summary": "By Seedy Jobe Presidential candidate Ebrima Tabora Manneh of the People’s Alliance Party (PAP) concluded his campaign in Banjul with an appeal for peace, national unity and accountable leadership, urging Gambians not to allow political differences to breed hostility. Addressin...",
@@ -1482,33 +1505,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "b771fe2b0841000b",
-      "title": "Trust Bank Donates D250,000 Worth of Medical Supplies to Farafenni General Hospital",
-      "summary": "By Makutu Manneh Trust Bank Ltd has donated medical supplies and other essential materials worth D250,000 to Farafenni General Hospital as part of its annual corporate social responsibility (CSR) programme aimed at strengthening healthcare delivery across The Gambia. The donat...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trust-bank-donates-d250000-worth-of-medical-supplies-to-farafenni-general-hospital/",
-      "publishedAt": "2026-11-26T22:35:51.000Z",
-      "collectedAt": "2026-11-27T04:03:34.514Z",
-      "region": "north-bank",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-06T13:10:28.461Z",
+    "generatedAt": "2026-12-06T21:45:24.515Z",
     "count": 64
   }
 }

@@ -1032,29 +1032,6 @@
       "status": "published"
     },
     {
-      "id": "b771fe2b0841000b",
-      "title": "Trust Bank Donates D250,000 Worth of Medical Supplies to Farafenni General Hospital",
-      "summary": "By Makutu Manneh Trust Bank Ltd has donated medical supplies and other essential materials worth D250,000 to Farafenni General Hospital as part of its annual corporate social responsibility (CSR) programme aimed at strengthening healthcare delivery across The Gambia. The donat...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trust-bank-donates-d250000-worth-of-medical-supplies-to-farafenni-general-hospital/",
-      "publishedAt": "2026-11-26T22:35:51.000Z",
-      "collectedAt": "2026-11-27T04:03:34.514Z",
-      "region": "north-bank",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -1063,7 +1040,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-06T13:10:19.262Z",
+      "collectedAt": "2026-12-06T21:45:18.830Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1086,7 +1063,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-06T13:10:19.262Z",
+      "collectedAt": "2026-12-06T21:45:18.830Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1109,7 +1086,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-06T13:10:19.262Z",
+      "collectedAt": "2026-12-06T21:45:18.830Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1125,7 +1102,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-06T13:10:28.461Z",
-    "count": 47
+    "generatedAt": "2026-12-06T21:45:24.515Z",
+    "count": 46
   }
 }
