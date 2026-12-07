@@ -218,34 +218,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "7136d1f12f45ded7",
-      "title": "Trust Bank Donates D200,000 Worth of Supplies to Basse District Hospital’s Male Medical Ward",
-      "summary": "By Makutu Manneh Trust Bank Limited has donated essential supplies and equipment valued at D200,000 to the Male Medical Ward of Basse District Hospital as part of its ongoing corporate social responsibility initiative aimed at strengthening healthcare delivery across The Gambi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trust-bank-donates-d200000-worth-of-supplies-to-basse-district-hospitals-male-medical-ward/",
-      "publishedAt": "2026-11-26T22:39:10.000Z",
-      "collectedAt": "2026-11-27T04:03:34.514Z",
-      "region": "upper-river",
-      "categories": [
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-06T21:45:24.515Z",
-    "count": 10
+    "generatedAt": "2026-12-07T03:14:37.371Z",
+    "count": 9
   }
 }
