@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "4e08f27b848fb63c",
+      "title": "Darboe Concedes Defeat to Barrow, Says Presidency Does Not Define His Legacy",
+      "summary": "By Seedy Jobe Ousainu Darboe, secretary general and leader of the United Democratic Party (UDP), conceded defeat to President Adama Barrow in the 2026 presidential election on Sunday, urging his supporters to accept the outcome and work towards national peace, unity and develo...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-concedes-defeat-to-barrow-says-presidency-does-not-define-his-legacy/",
+      "publishedAt": "2026-12-07T09:07:09.000Z",
+      "collectedAt": "2026-12-07T14:59:12.824Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f1ad37c7796936bf",
       "title": "Kemo Bojang Says UNITE’s Third-Place Finish Marks Beginning of Long-Term Political Journey",
       "summary": "By Fatou Sillah Kemo Bojang, Deputy Party Leader for Political Matters and Media Relations of  UNITE Party, has said the party’s third-place finish in the 2026 presidential election will not diminish its political ambitions, describing the outcome as the beginning of a longer ...",
@@ -1484,7 +1509,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-07T03:14:37.371Z",
-    "count": 63
+    "generatedAt": "2026-12-07T14:59:16.985Z",
+    "count": 64
   }
 }

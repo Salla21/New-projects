@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "id": "89fe1ee34ed86a97",
+      "title": "Barrow’s Third Term and the Case for National Inclusion",
+      "summary": "By Seringe S.T. TourayEditor-in-ChiefThe Fatu Network As thousands of supporters gathered at McCarthy Square in Banjul last night to celebrate President Adama Barrow’s re-election, the president pledged to be “president for all Gambians”. The results of Saturday’s presidential...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/barrows-third-term-and-the-case-for-national-inclusion/",
+      "publishedAt": "2026-12-07T13:12:42.000Z",
+      "collectedAt": "2026-12-07T14:59:01.487Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4e08f27b848fb63c",
+      "title": "Darboe Concedes Defeat to Barrow, Says Presidency Does Not Define His Legacy",
+      "summary": "By Seedy Jobe Ousainu Darboe, secretary general and leader of the United Democratic Party (UDP), conceded defeat to President Adama Barrow in the 2026 presidential election on Sunday, urging his supporters to accept the outcome and work towards national peace, unity and develo...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-concedes-defeat-to-barrow-says-presidency-does-not-define-his-legacy/",
+      "publishedAt": "2026-12-07T09:07:09.000Z",
+      "collectedAt": "2026-12-07T14:59:12.824Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f1ad37c7796936bf",
       "title": "Kemo Bojang Says UNITE’s Third-Place Finish Marks Beginning of Long-Term Political Journey",
       "summary": "By Fatou Sillah Kemo Bojang, Deputy Party Leader for Political Matters and Media Relations of  UNITE Party, has said the party’s third-place finish in the 2026 presidential election will not diminish its political ambitions, describing the outcome as the beginning of a longer ...",
@@ -2287,57 +2337,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "2ed1bfd020d969f6",
-      "title": "Finance Minister Claims Gambia Is Only West African Country With Falling Rice Prices, Urges Barrow’s Re-election",
-      "summary": "Seedy Keita, Minister of Finance By Makutu Manneh The Minister of Finance and Economic Affairs, Seedy Keita, has claimed that The Gambia is the only country in West Africa where rice prices have declined, attributing the development to the government’s fiscal policies aimed at...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/finance-minister-claims-gambia-is-only-west-african-country-with-falling-rice-prices-urges-barrows-re-election/",
-      "publishedAt": "2026-11-26T22:46:45.000Z",
-      "collectedAt": "2026-11-27T04:03:34.514Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "f11e38901c473151",
-      "title": "President Barrow Pledges Factories, 200MW Solar Project for Jarra Soma if Re-elected",
-      "summary": "By Makutu Manneh President Adama Barrow has pledged to establish factories and implement a 200-megawatt solar energy project in Jarra Soma, Lower River Region (LRR), if re-elected in the December 5 presidential election. Speaking at a campaign rally in Jarra Soma, President Ba...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/president-barrow-pledges-factories-200mw-solar-project-for-jarra-soma-if-re-elected/",
-      "publishedAt": "2026-11-26T22:41:20.000Z",
-      "collectedAt": "2026-11-27T04:03:34.514Z",
-      "region": "lower-river",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-07T03:14:37.371Z",
+    "generatedAt": "2026-12-07T14:59:16.985Z",
     "count": 100
   }
 }
