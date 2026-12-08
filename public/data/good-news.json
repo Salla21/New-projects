@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "ad1f02f2d8c3bff7",
+      "title": "Is the Sahel showing Africa the way to true sovereignty?",
+      "summary": "Written by: Seringe S.T. Touray For decades, African countries have celebrated political independence while remaining heavily dependent on foreign governments, international financial institutions and multinational corporations. But recent developments in Mali, Burkina Faso an...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/is-the-sahel-showing-africa-the-way-to-true-sovereignty/",
+      "publishedAt": "2026-12-08T13:19:26.000Z",
+      "collectedAt": "2026-12-08T18:01:30.786Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "99c2e3bd5cd27357",
       "title": "EU Election Mission Praises Women and Youth Participation, Flags Leadership Barriers and High Nomination Fees",
       "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has commended the active participation of women and young people in The Gambia’s 2026 presidential election while raising concerns over persistent barriers to political leadership, costly nomination require...",
@@ -543,53 +564,6 @@
       "status": "published"
     },
     {
-      "id": "a79d2a50df8697b9",
-      "title": "APC Joins UDP-Led Coalition after Modou Lamin Sima Withdraws from Presidential Election",
-      "summary": "By Yankuba Jallow Alliance for Progressive Citizens (APC) leader Modou Lamin Sima has announced that his party is joining the United Democratic Party (UDP)-led coalition after signing a Memorandum of Understanding. Speaking at the signing ceremony, Sima said the decision was m...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/apc-joins-udp-led-coalition-after-modou-lamin-sima-withdraws-from-presidential-election/",
-      "publishedAt": "2026-11-27T12:09:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "180b2da250036c44",
-      "title": "Darboe Pledges Agricultural Revival, Says Economic Growth Must Begin With Food Self-Sufficiency",
-      "summary": "ANM Ousainu Darboe By Seedy Jobe The presidential candidate of the Gambia First Coalition-UDP-led Alliance, ANM Ousainu Darboe, has pledged to revitalise The Gambia’s agricultural sector if elected, emphasising that the country’s economic transformation must begin with achievi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-pledges-agricultural-revival-says-economic-growth-must-begin-with-food-self-sufficiency/",
-      "publishedAt": "2026-11-27T06:55:36.000Z",
-      "collectedAt": "2026-11-27T16:33:20.733Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -598,7 +572,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-08T04:55:29.766Z",
+      "collectedAt": "2026-12-08T18:01:30.635Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -614,7 +588,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-08T04:55:49.480Z",
-    "count": 26
+    "generatedAt": "2026-12-08T18:01:36.845Z",
+    "count": 25
   }
 }

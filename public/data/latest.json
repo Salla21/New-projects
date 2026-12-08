@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "69084185386ebacf",
+      "title": "Darboe Urges Gen Z to Safeguard Voter Cards, Says Ballot Is Key to Holding Executive Accountable",
+      "summary": "By Seedy Jobe Ousainu Darboe, secretary general and leader of the United Democratic Party (UDP), has urged young Gambians to safeguard their voter cards ahead of the 2027 elections, describing the ballot as a powerful instrument for holding the executive accountable. In a vide...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-gen-z-to-safeguard-voter-cards-says-ballot-is-key-to-holding-executive-accountable/",
+      "publishedAt": "2026-12-08T14:36:05.000Z",
+      "collectedAt": "2026-12-08T18:01:32.673Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "ad1f02f2d8c3bff7",
+      "title": "Is the Sahel showing Africa the way to true sovereignty?",
+      "summary": "Written by: Seringe S.T. Touray For decades, African countries have celebrated political independence while remaining heavily dependent on foreign governments, international financial institutions and multinational corporations. But recent developments in Mali, Burkina Faso an...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/is-the-sahel-showing-africa-the-way-to-true-sovereignty/",
+      "publishedAt": "2026-12-08T13:19:26.000Z",
+      "collectedAt": "2026-12-08T18:01:30.786Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "51fe9554946f512a",
       "title": "Gambia Participates Urges Political Parties to Unite Behind a New Constitution",
       "summary": "By Fatou Sillah Marr Nyang, Executive Director of Gambia Participates, has called on political parties to set aside their differences and work collectively toward the adoption of a new constitution, underscoring the importance of constitutional reform in strengthening the coun...",
@@ -2296,55 +2341,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "ec8469d0b9864041",
-      "title": "KMC Rejects LG Service Commission Appointment of Director of Finance & Acting CEO",
-      "summary": "By Yankuba Jallow Mrs Joanna Hall’s attempt to return to her former position as Director of Finance at the Kanifing Municipal Council (KMC) has met fresh resistance after the KMC General Council formally rejected her proposed reinstatement. The Local Government Service Commiss...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/kmc-rejects-lg-service-commission-appointment-of-director-of-finance-acting-ceo/",
-      "publishedAt": "2026-11-27T12:38:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "kanifing",
-      "categories": [],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "d64eb0b594ac4d4e",
-      "title": "PAP Candidate Pledges Better Farm Inputs, Increased Groundnut Price",
-      "summary": "People’s Alliance Party presidential candidate Ebrima Manneh has pledged to expand support for farmers, including by providing quality seeds, fertiliser and improved gardening facilities, saying groundnuts should sell for at least 50 dalasis per kilogram if he is elected. Mann...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/pap-candidate-pledges-better-farm-inputs-increased-groundnut-price/",
-      "publishedAt": "2026-11-27T12:34:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-08T04:55:49.480Z",
+    "generatedAt": "2026-12-08T18:01:36.845Z",
     "count": 100
   }
 }

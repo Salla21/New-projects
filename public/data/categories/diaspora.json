@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "69084185386ebacf",
+      "title": "Darboe Urges Gen Z to Safeguard Voter Cards, Says Ballot Is Key to Holding Executive Accountable",
+      "summary": "By Seedy Jobe Ousainu Darboe, secretary general and leader of the United Democratic Party (UDP), has urged young Gambians to safeguard their voter cards ahead of the 2027 elections, describing the ballot as a powerful instrument for holding the executive accountable. In a vide...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-gen-z-to-safeguard-voter-cards-says-ballot-is-key-to-holding-executive-accountable/",
+      "publishedAt": "2026-12-08T14:36:05.000Z",
+      "collectedAt": "2026-12-08T18:01:32.673Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "99c2e3bd5cd27357",
       "title": "EU Election Mission Praises Women and Youth Participation, Flags Leadership Barriers and High Nomination Fees",
       "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has commended the active participation of women and young people in The Gambia’s 2026 presidential election while raising concerns over persistent barriers to political leadership, costly nomination require...",
@@ -419,60 +443,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "4bda6608794c12a3",
-      "title": "Bensouda Pledges Premier League-Style Football Model for The Gambia",
-      "summary": "Mayor Talib Ahmed Bensouda By Fatou Sillah Talib Ahmed Bensouda, presidential candidate of UNITE Party and Coalition 2026, has pledged to transform sports development in The Gambia by introducing a sustainable football model inspired by some of Europe’s leading professional le...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/bensouda-pledges-premier-league-style-football-model-for-the-gambia/",
-      "publishedAt": "2026-11-27T07:00:12.000Z",
-      "collectedAt": "2026-11-27T16:33:20.733Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "sports",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "180b2da250036c44",
-      "title": "Darboe Pledges Agricultural Revival, Says Economic Growth Must Begin With Food Self-Sufficiency",
-      "summary": "ANM Ousainu Darboe By Seedy Jobe The presidential candidate of the Gambia First Coalition-UDP-led Alliance, ANM Ousainu Darboe, has pledged to revitalise The Gambia’s agricultural sector if elected, emphasising that the country’s economic transformation must begin with achievi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-pledges-agricultural-revival-says-economic-growth-must-begin-with-food-self-sufficiency/",
-      "publishedAt": "2026-11-27T06:55:36.000Z",
-      "collectedAt": "2026-11-27T16:33:20.733Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-08T04:55:49.480Z",
-    "count": 19
+    "generatedAt": "2026-12-08T18:01:36.845Z",
+    "count": 18
   }
 }

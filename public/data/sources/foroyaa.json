@@ -486,103 +486,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "4871e162c2efd447",
-      "title": "Dr Lamin J. Darbo Pledges One Term & New Gambia",
-      "summary": "By Louise Jobe and Hatab Nyang Team Gambia Grand Coalition presidential candidate Dr Lamin J. Darbo has pledged to serve for one five-year term if elected on December 5, saying he would not contest or support a candidate in the 2031 presidential election. Speaking during the c...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/dr-lamin-j-darbo-pledges-one-term-new-gambia/",
-      "publishedAt": "2026-11-27T12:20:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "e9227ee3ef1f21d8",
-      "title": "Almameh Gibba Pledges to Restore Security and Protect Foni Border Communities",
-      "summary": "By Nelson Manneh Almameh Gibba has pledged to address insecurity and hardship in communities along The Gambia’s border with Senegal if elected president, saying residents should be able to live safely and access their farmlands. Speaking at a political meeting in Foni Bwiam, t...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/almameh-gibba-pledges-to-restore-security-and-protect-foni-border-communities/",
-      "publishedAt": "2026-11-27T12:17:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "29aa978082585466",
-      "title": "Halifa Sallah Says Presidency Is a Public Trust as He Calls for System Change",
-      "summary": "By Louise Jobe and Hatab Nyang Honourable Halifa Sallah, one of the coordinators of the Team Gambia Grand Coalition 2026, has called for a political system in which elected leaders serve the people and protect the country’s sovereignty. Addressing a campaign gathering in Foni ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/halifa-sallah-says-presidency-is-a-public-trust-as-he-calls-for-system-change/",
-      "publishedAt": "2026-11-27T12:14:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "a79d2a50df8697b9",
-      "title": "APC Joins UDP-Led Coalition after Modou Lamin Sima Withdraws from Presidential Election",
-      "summary": "By Yankuba Jallow Alliance for Progressive Citizens (APC) leader Modou Lamin Sima has announced that his party is joining the United Democratic Party (UDP)-led coalition after signing a Memorandum of Understanding. Speaking at the signing ceremony, Sima said the decision was m...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/apc-joins-udp-led-coalition-after-modou-lamin-sima-withdraws-from-presidential-election/",
-      "publishedAt": "2026-11-27T12:09:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-08T04:55:49.480Z",
-    "count": 25
+    "generatedAt": "2026-12-08T18:01:36.845Z",
+    "count": 21
   }
 }

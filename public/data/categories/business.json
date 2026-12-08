@@ -1057,56 +1057,6 @@
       "status": "published"
     },
     {
-      "id": "4871e162c2efd447",
-      "title": "Dr Lamin J. Darbo Pledges One Term & New Gambia",
-      "summary": "By Louise Jobe and Hatab Nyang Team Gambia Grand Coalition presidential candidate Dr Lamin J. Darbo has pledged to serve for one five-year term if elected on December 5, saying he would not contest or support a candidate in the 2031 presidential election. Speaking during the c...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/dr-lamin-j-darbo-pledges-one-term-new-gambia/",
-      "publishedAt": "2026-11-27T12:20:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4bda6608794c12a3",
-      "title": "Bensouda Pledges Premier League-Style Football Model for The Gambia",
-      "summary": "Mayor Talib Ahmed Bensouda By Fatou Sillah Talib Ahmed Bensouda, presidential candidate of UNITE Party and Coalition 2026, has pledged to transform sports development in The Gambia by introducing a sustainable football model inspired by some of Europe’s leading professional le...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/bensouda-pledges-premier-league-style-football-model-for-the-gambia/",
-      "publishedAt": "2026-11-27T07:00:12.000Z",
-      "collectedAt": "2026-11-27T16:33:20.733Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "sports",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -1115,7 +1065,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-08T04:55:29.766Z",
+      "collectedAt": "2026-12-08T18:01:30.635Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1138,7 +1088,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-08T04:55:29.766Z",
+      "collectedAt": "2026-12-08T18:01:30.635Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1161,7 +1111,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-08T04:55:29.766Z",
+      "collectedAt": "2026-12-08T18:01:30.635Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1177,7 +1127,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-08T04:55:49.480Z",
-    "count": 49
+    "generatedAt": "2026-12-08T18:01:36.845Z",
+    "count": 47
   }
 }
