@@ -1,6 +1,55 @@
 {
   "items": [
     {
+      "id": "3423aefc8635534d",
+      "title": "Ghetto Pen Congratulates Barrow, Says ‘It Can’t Be Business as Usual’",
+      "summary": "By Ebrima Jallow (The Ghetto Pen) | Opinion Congratulations to President-elect Adama Barrow on your victory. I will never go against the will of the Gambian people; The Gambia has decided, and I respect that outcome. However, the ghetto youths are deeply disappointed with thes...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/ghetto-pen-congratulates-barrow-says-it-cannot-be-business-as-usual/",
+      "publishedAt": "2026-12-07T17:48:21.000Z",
+      "collectedAt": "2026-12-08T04:55:29.867Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "8460cdc6807ed419",
+      "title": "Barrow Pledges to Transform The Gambia Into a City-State in Victory Speech",
+      "summary": "By Makutu Manneh President Adama Barrow, in his first public address after securing a third term in office, pledged to transform The Gambia into a city-state, promising ambitious infrastructure projects, including a new seaport, a new airport, and the construction of 1,600 kil...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/barrow-pledges-to-transform-the-gambia-into-a-city-state-in-victory-speech/",
+      "publishedAt": "2026-12-07T16:13:30.000Z",
+      "collectedAt": "2026-12-08T04:55:45.404Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f4ea64ece1ed04df",
       "title": "Team Gambia’s Lamin J. Darboe Dismisses Claims of Wasted Votes, Expresses Confidence in Electoral Victory",
       "summary": "By Makutu Manneh Lamin J. Darboe, the presidential candidate of Team Gambia Grand Coalition, has dismissed claims that voting for the coalition amounts to wasting votes, expressing confidence that Gambians will elect him in Saturday’s presidential election. Speaking at a campa...",
@@ -221,7 +270,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-07T14:59:16.985Z",
-    "count": 9
+    "generatedAt": "2026-12-08T04:55:49.480Z",
+    "count": 11
   }
 }

@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "3423aefc8635534d",
+      "title": "Ghetto Pen Congratulates Barrow, Says ‘It Can’t Be Business as Usual’",
+      "summary": "By Ebrima Jallow (The Ghetto Pen) | Opinion Congratulations to President-elect Adama Barrow on your victory. I will never go against the will of the Gambian people; The Gambia has decided, and I respect that outcome. However, the ghetto youths are deeply disappointed with thes...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/ghetto-pen-congratulates-barrow-says-it-cannot-be-business-as-usual/",
+      "publishedAt": "2026-12-07T17:48:21.000Z",
+      "collectedAt": "2026-12-08T04:55:29.867Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "0bb18c9e1bc75cc1",
+      "title": "A Credible Election, and the Voters It Left Behind",
+      "summary": "OPINION By Sarjo Barrow, Esq. A job well done In my view, Saturday’s presidential election was one of the most credible this country has held. To Chairman Joseph Colley of the Independent Electoral Commission, and to every election officer who stood at a polling station from m...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/a-credible-election-and-the-voters-it-left-behind/",
+      "publishedAt": "2026-12-07T17:15:34.000Z",
+      "collectedAt": "2026-12-08T04:55:29.867Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "89fe1ee34ed86a97",
       "title": "Barrow’s Third Term and the Case for National Inclusion",
       "summary": "By Seringe S.T. TourayEditor-in-ChiefThe Fatu Network As thousands of supporters gathered at McCarthy Square in Banjul last night to celebrate President Adama Barrow’s re-election, the president pledged to be “president for all Gambians”. The results of Saturday’s presidential...",
@@ -300,7 +347,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-07T14:59:16.985Z",
-    "count": 13
+    "generatedAt": "2026-12-08T04:55:49.480Z",
+    "count": 15
   }
 }

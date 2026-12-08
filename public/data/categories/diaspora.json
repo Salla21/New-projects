@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "99c2e3bd5cd27357",
+      "title": "EU Election Mission Praises Women and Youth Participation, Flags Leadership Barriers and High Nomination Fees",
+      "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has commended the active participation of women and young people in The Gambia’s 2026 presidential election while raising concerns over persistent barriers to political leadership, costly nomination require...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/eu-election-mission-praises-women-and-youth-participation-flags-leadership-barriers-and-high-nomination-fees/",
+      "publishedAt": "2026-12-07T19:05:09.000Z",
+      "collectedAt": "2026-12-08T04:55:45.404Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "44d72306b23b429b",
+      "title": "EU Observers Say Gambia’s Election Was Peaceful but Favored Incumbent",
+      "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has described The Gambia’s 2026 presidential election as peaceful and competitive but said the electoral process was undermined by an uneven playing field that favored incumbent President Adama Barrow. Pres...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/eu-observers-say-gambias-election-was-peaceful-but-favored-incumbent/",
+      "publishedAt": "2026-12-07T18:54:03.000Z",
+      "collectedAt": "2026-12-08T04:55:45.404Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "89fe1ee34ed86a97",
       "title": "Barrow’s Third Term and the Case for National Inclusion",
       "summary": "By Seringe S.T. TourayEditor-in-ChiefThe Fatu Network As thousands of supporters gathered at McCarthy Square in Banjul last night to celebrate President Adama Barrow’s re-election, the president pledged to be “president for all Gambians”. The results of Saturday’s presidential...",
@@ -424,7 +472,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-07T14:59:16.985Z",
-    "count": 17
+    "generatedAt": "2026-12-08T04:55:49.480Z",
+    "count": 19
   }
 }

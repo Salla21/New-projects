@@ -1,6 +1,150 @@
 {
   "items": [
     {
+      "id": "51fe9554946f512a",
+      "title": "Gambia Participates Urges Political Parties to Unite Behind a New Constitution",
+      "summary": "By Fatou Sillah Marr Nyang, Executive Director of Gambia Participates, has called on political parties to set aside their differences and work collectively toward the adoption of a new constitution, underscoring the importance of constitutional reform in strengthening the coun...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/see-belowgambia-participates-urges-political-parties-to-unite-behind-a-new-constitution/",
+      "publishedAt": "2026-12-07T19:16:11.000Z",
+      "collectedAt": "2026-12-08T04:55:45.404Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "99c2e3bd5cd27357",
+      "title": "EU Election Mission Praises Women and Youth Participation, Flags Leadership Barriers and High Nomination Fees",
+      "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has commended the active participation of women and young people in The Gambia’s 2026 presidential election while raising concerns over persistent barriers to political leadership, costly nomination require...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/eu-election-mission-praises-women-and-youth-participation-flags-leadership-barriers-and-high-nomination-fees/",
+      "publishedAt": "2026-12-07T19:05:09.000Z",
+      "collectedAt": "2026-12-08T04:55:45.404Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "44d72306b23b429b",
+      "title": "EU Observers Say Gambia’s Election Was Peaceful but Favored Incumbent",
+      "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has described The Gambia’s 2026 presidential election as peaceful and competitive but said the electoral process was undermined by an uneven playing field that favored incumbent President Adama Barrow. Pres...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/eu-observers-say-gambias-election-was-peaceful-but-favored-incumbent/",
+      "publishedAt": "2026-12-07T18:54:03.000Z",
+      "collectedAt": "2026-12-08T04:55:45.404Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "3423aefc8635534d",
+      "title": "Ghetto Pen Congratulates Barrow, Says ‘It Can’t Be Business as Usual’",
+      "summary": "By Ebrima Jallow (The Ghetto Pen) | Opinion Congratulations to President-elect Adama Barrow on your victory. I will never go against the will of the Gambian people; The Gambia has decided, and I respect that outcome. However, the ghetto youths are deeply disappointed with thes...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/ghetto-pen-congratulates-barrow-says-it-cannot-be-business-as-usual/",
+      "publishedAt": "2026-12-07T17:48:21.000Z",
+      "collectedAt": "2026-12-08T04:55:29.867Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "0bb18c9e1bc75cc1",
+      "title": "A Credible Election, and the Voters It Left Behind",
+      "summary": "OPINION By Sarjo Barrow, Esq. A job well done In my view, Saturday’s presidential election was one of the most credible this country has held. To Chairman Joseph Colley of the Independent Electoral Commission, and to every election officer who stood at a polling station from m...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/a-credible-election-and-the-voters-it-left-behind/",
+      "publishedAt": "2026-12-07T17:15:34.000Z",
+      "collectedAt": "2026-12-08T04:55:29.867Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "8460cdc6807ed419",
+      "title": "Barrow Pledges to Transform The Gambia Into a City-State in Victory Speech",
+      "summary": "By Makutu Manneh President Adama Barrow, in his first public address after securing a third term in office, pledged to transform The Gambia into a city-state, promising ambitious infrastructure projects, including a new seaport, a new airport, and the construction of 1,600 kil...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/barrow-pledges-to-transform-the-gambia-into-a-city-state-in-victory-speech/",
+      "publishedAt": "2026-12-07T16:13:30.000Z",
+      "collectedAt": "2026-12-08T04:55:45.404Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "89fe1ee34ed86a97",
       "title": "Barrow’s Third Term and the Case for National Inclusion",
       "summary": "By Seringe S.T. TourayEditor-in-ChiefThe Fatu Network As thousands of supporters gathered at McCarthy Square in Banjul last night to celebrate President Adama Barrow’s re-election, the president pledged to be “president for all Gambians”. The results of Saturday’s presidential...",
@@ -1793,30 +1937,6 @@
       "status": "published"
     },
     {
-      "id": "2ed1bfd020d969f6",
-      "title": "Finance Minister Claims Gambia Is Only West African Country With Falling Rice Prices, Urges Barrow’s Re-election",
-      "summary": "Seedy Keita, Minister of Finance By Makutu Manneh The Minister of Finance and Economic Affairs, Seedy Keita, has claimed that The Gambia is the only country in West Africa where rice prices have declined, attributing the development to the government’s fiscal policies aimed at...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/finance-minister-claims-gambia-is-only-west-african-country-with-falling-rice-prices-urges-barrows-re-election/",
-      "publishedAt": "2026-11-26T22:46:45.000Z",
-      "collectedAt": "2026-11-27T04:03:34.514Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "846a3899756b1f29",
       "title": "Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb",
       "summary": "Fast-rising Gambian musician Pa Ebou is making waves with his latest music video, Deret, which was…\nThe post Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb appeared first on What's On Gambia.",
@@ -1825,7 +1945,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-07T14:59:01.312Z",
+      "collectedAt": "2026-12-08T04:55:29.766Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1846,7 +1966,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-07T14:59:01.312Z",
+      "collectedAt": "2026-12-08T04:55:29.766Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1869,7 +1989,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-07T14:59:01.312Z",
+      "collectedAt": "2026-12-08T04:55:29.766Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1892,7 +2012,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/bedrooms-no-longer-need-nawec-as-glowing-waist-beads-take-over/",
       "publishedAt": "2026-11-18T07:27:50.000Z",
-      "collectedAt": "2026-12-07T14:59:01.312Z",
+      "collectedAt": "2026-12-08T04:55:29.766Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1913,7 +2033,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-07T14:59:01.312Z",
+      "collectedAt": "2026-12-08T04:55:29.766Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1936,7 +2056,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/gambians-snub-chella-nigerian-stars-debut-concert-suffers-poor-turnout/",
       "publishedAt": "2026-11-18T07:23:29.000Z",
-      "collectedAt": "2026-12-07T14:59:01.312Z",
+      "collectedAt": "2026-12-08T04:55:29.766Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1957,7 +2077,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/from-studio-partners-to-rivals-what-really-happened-between-an2-and-attack/",
       "publishedAt": "2026-11-18T07:21:17.000Z",
-      "collectedAt": "2026-12-07T14:59:01.312Z",
+      "collectedAt": "2026-12-08T04:55:29.766Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -1978,7 +2098,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-07T14:59:01.312Z",
+      "collectedAt": "2026-12-08T04:55:29.766Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1994,7 +2114,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-07T14:59:16.985Z",
-    "count": 86
+    "generatedAt": "2026-12-08T04:55:49.480Z",
+    "count": 91
   }
 }

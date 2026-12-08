@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "f1921ca29b2e8b69",
+      "title": "Team Gambia’s Lamin J. Darboe Urges Barrow to Recognize That 61% of Voters Did Not Support His Re-election",
+      "summary": "By Makutu Manneh Lamin J. Darboe, presidential flagbearer of the Team Gambia Grand Coalition, has called on President Adama Barrow to acknowledge that he secured re-election without the support of a majority of voters in the December 5 presidential election. Speaking at a post...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/team-gambias-lamin-j-darboe-urges-barrow-to-recognize-that-61-of-voters-did-not-support-his-re-election/",
+      "publishedAt": "2026-12-07T17:11:27.000Z",
+      "collectedAt": "2026-12-08T04:55:45.404Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f4ea64ece1ed04df",
       "title": "Team Gambia’s Lamin J. Darboe Dismisses Claims of Wasted Votes, Expresses Confidence in Electoral Victory",
       "summary": "By Makutu Manneh Lamin J. Darboe, the presidential candidate of Team Gambia Grand Coalition, has dismissed claims that voting for the coalition amounts to wasting votes, expressing confidence that Gambians will elect him in Saturday’s presidential election. Speaking at a campa...",
@@ -367,7 +391,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/d170000-gone-man-says-he-paid-father-for-marriage-that-never-happened/",
       "publishedAt": "2026-11-04T06:20:12.000Z",
-      "collectedAt": "2026-12-07T14:59:01.312Z",
+      "collectedAt": "2026-12-08T04:55:29.766Z",
       "region": "west-coast",
       "categories": [],
       "contentType": "article",
@@ -381,7 +405,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-07T14:59:16.985Z",
-    "count": 16
+    "generatedAt": "2026-12-08T04:55:49.480Z",
+    "count": 17
   }
 }
