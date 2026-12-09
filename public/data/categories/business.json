@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "1bb770749592aba6",
+      "title": "AU-Certified Observer Urges IEC to Address Voter Register Gaps Ahead of April Elections",
+      "summary": "By Seedy Jobe Anna Johns, an African Union-certified election observer, has called on the Independent Electoral Commission (IEC) to urgently address shortcomings in The Gambia’s voter register, warning that denying even a handful of eligible citizens the opportunity to vote co...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/au-certified-observer-urges-iec-to-address-voter-register-gaps-ahead-of-april-elections/",
+      "publishedAt": "2026-12-08T23:45:01.000Z",
+      "collectedAt": "2026-12-09T04:39:39.400Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "51fe9554946f512a",
       "title": "Gambia Participates Urges Political Parties to Unite Behind a New Constitution",
       "summary": "By Fatou Sillah Marr Nyang, Executive Director of Gambia Participates, has called on political parties to set aside their differences and work collectively toward the adoption of a new constitution, underscoring the importance of constitutional reform in strengthening the coun...",
@@ -1033,30 +1057,6 @@
       "status": "published"
     },
     {
-      "id": "d64eb0b594ac4d4e",
-      "title": "PAP Candidate Pledges Better Farm Inputs, Increased Groundnut Price",
-      "summary": "People’s Alliance Party presidential candidate Ebrima Manneh has pledged to expand support for farmers, including by providing quality seeds, fertiliser and improved gardening facilities, saying groundnuts should sell for at least 50 dalasis per kilogram if he is elected. Mann...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/pap-candidate-pledges-better-farm-inputs-increased-groundnut-price/",
-      "publishedAt": "2026-11-27T12:34:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -1065,7 +1065,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-08T18:01:30.635Z",
+      "collectedAt": "2026-12-09T04:39:37.263Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1088,7 +1088,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-08T18:01:30.635Z",
+      "collectedAt": "2026-12-09T04:39:37.263Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1111,7 +1111,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-08T18:01:30.635Z",
+      "collectedAt": "2026-12-09T04:39:37.263Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1127,7 +1127,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-08T18:01:36.845Z",
+    "generatedAt": "2026-12-09T04:39:43.531Z",
     "count": 47
   }
 }

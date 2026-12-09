@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "e07328cce95fe6a2",
+      "title": "Darboe Says 2026 Election Is First in Which He Has Truly Conceded Defeat, Rules Out Another Presidential Bid",
+      "summary": "By Seedy Jobe Ousainu Darboe, secretary-general and leader of the United Democratic Party (UDP), said on Tuesday that the just-concluded presidential election was the first since he entered electoral politics in 1996 in which he genuinely felt he had conceded defeat, announcin...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-says-2026-election-is-first-in-which-he-has-truly-conceded-defeat-rules-out-another-presidential-bid/",
+      "publishedAt": "2026-12-08T23:29:03.000Z",
+      "collectedAt": "2026-12-09T04:39:39.400Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "457fc5e0daa8ae96",
+      "title": "Darboe Hails Diaspora Pioneers and Women for Sustaining UDP, Warns Against Division",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, Secretary General and leader of the United Democratic Party (UDP), has paid tribute to the party’s diaspora pioneers and women for their enduring commitment to sustaining the party through difficult periods, while cautioning members against in...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-hails-diaspora-pioneers-and-women-for-sustaining-udp-warns-against-division/",
+      "publishedAt": "2026-12-08T19:30:37.000Z",
+      "collectedAt": "2026-12-09T04:39:39.400Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "69084185386ebacf",
       "title": "Darboe Urges Gen Z to Safeguard Voter Cards, Says Ballot Is Key to Holding Executive Accountable",
       "summary": "By Seedy Jobe Ousainu Darboe, secretary general and leader of the United Democratic Party (UDP), has urged young Gambians to safeguard their voter cards ahead of the 2027 elections, describing the ballot as a powerful instrument for holding the executive accountable. In a vide...",
@@ -446,7 +494,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-08T18:01:36.845Z",
-    "count": 18
+    "generatedAt": "2026-12-09T04:39:43.531Z",
+    "count": 20
   }
 }

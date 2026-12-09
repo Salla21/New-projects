@@ -540,30 +540,6 @@
       "status": "published"
     },
     {
-      "id": "d64eb0b594ac4d4e",
-      "title": "PAP Candidate Pledges Better Farm Inputs, Increased Groundnut Price",
-      "summary": "People’s Alliance Party presidential candidate Ebrima Manneh has pledged to expand support for farmers, including by providing quality seeds, fertiliser and improved gardening facilities, saying groundnuts should sell for at least 50 dalasis per kilogram if he is elected. Mann...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/pap-candidate-pledges-better-farm-inputs-increased-groundnut-price/",
-      "publishedAt": "2026-11-27T12:34:00.000Z",
-      "collectedAt": "2026-11-28T01:19:28.741Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -572,7 +548,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-08T18:01:30.635Z",
+      "collectedAt": "2026-12-09T04:39:37.263Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -588,7 +564,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-08T18:01:36.845Z",
-    "count": 25
+    "generatedAt": "2026-12-09T04:39:43.531Z",
+    "count": 24
   }
 }
