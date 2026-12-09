@@ -1921,76 +1921,6 @@
       "status": "published"
     },
     {
-      "id": "ef394d5612589f5f",
-      "title": "Ebrima Dibba Claims Barrow’s Wealth Rose From D3 Million to D1.6 Billion in a Decade",
-      "summary": "By Fatou Sillah Ebrima Dibba, National President of the UNITE Party, has alleged that President Adama Barrow’s declared wealth increased from D3 million in 2016 to D1.6 billion in 2026, accusing the president of using public funds for personal enrichment. Speaking at UNITE’s c...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/ebrima-dibba-claims-barrows-wealth-rose-from-d3-million-to-d1-6-billion-in-a-decade/",
-      "publishedAt": "2026-11-27T14:39:04.000Z",
-      "collectedAt": "2026-11-27T16:33:20.733Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "ab613791468c0caa",
-      "title": "Essa Bokar Sey Says Bensouda’s Victory Would Transform Taibatu and West Coast Region",
-      "summary": "By Fatou Sillah Essa Bokar Sey, leader of FORGAM and a member of Coalition 2026, has said that a victory for the coalition’s presidential candidate, Talib Ahmed Bensouda, in the December 5 presidential election would usher in significant development in Taibatu and other commun...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/essa-bokar-sey-says-bensoudas-victory-would-transform-taibatu-and-west-coast-region/",
-      "publishedAt": "2026-11-27T14:14:56.000Z",
-      "collectedAt": "2026-11-27T16:33:20.733Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4e60eba59e741f1f",
-      "title": "Gibba Credits Jammeh for Basori Road, Pledges Free Healthcare for Elderly, and Resolution of Border Dispute",
-      "summary": "By Seedy Jobe The No-To Alliance presidential candidate, Hon. Almameh Gibba, has credited former President Yahya Jammeh with the construction of the road leading to Basori, while pledging to introduce free healthcare for elderly citizens and resolve the longstanding border dis...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gibba-credits-jammeh-for-basori-road-pledges-free-healthcare-for-elderly-and-resolution-of-border-dispute/",
-      "publishedAt": "2026-11-27T12:59:38.000Z",
-      "collectedAt": "2026-11-27T16:33:20.733Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -1999,7 +1929,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-09T04:39:37.263Z",
+      "collectedAt": "2026-12-09T20:30:55.363Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2015,7 +1945,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-09T04:39:43.531Z",
-    "count": 85
+    "generatedAt": "2026-12-09T20:31:05.673Z",
+    "count": 82
   }
 }

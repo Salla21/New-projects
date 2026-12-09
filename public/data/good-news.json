@@ -470,76 +470,6 @@
       "status": "published"
     },
     {
-      "id": "41fd6ef99bd6d98b",
-      "title": "Five Years On, Trust Bank Deepens Partnership With Bwiam General Hospital With D200,000 Donation",
-      "summary": "By Makutu Manneh Trust Bank Ltd. has marked five years of partnership with Bwiam General Hospital by donating essential cleaning supplies and other materials valued at D200,000 to the hospital’s maternity ward as part of its 2026 corporate social responsibility (CSR) initiativ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/five-years-on-trust-bank-deepens-partnership-with-bwiam-general-hospital-with-d200000-donation/",
-      "publishedAt": "2026-11-27T23:46:01.000Z",
-      "collectedAt": "2026-11-28T01:19:31.314Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "64d2b79800c5031b",
-      "title": "Trust Bank Boosts Healthcare Delivery at Soma District Hospital With D150,000 Donation",
-      "summary": "By Makutu Manneh Trust Bank PLC has donated equipment and office supplies worth D150,000 to Soma District Hospital as part of its ongoing corporate social responsibility (CSR) programme aimed at strengthening healthcare delivery across The Gambia. The donation, which includes ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trust-bank-boosts-healthcare-delivery-at-soma-district-hospital-with-d150000-donation/",
-      "publishedAt": "2026-11-27T23:28:52.000Z",
-      "collectedAt": "2026-11-28T01:19:31.314Z",
-      "region": "lower-river",
-      "categories": [
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "a24115db73309bc6",
-      "title": "Central Bank Holds Policy Rate at 14% as Growth Forecast Is Cut to 5.5%",
-      "summary": "By Makutu Manneh The Central Bank of The Gambia (CBG) has maintained its monetary policy rate at 14 percent while revising downward its economic growth forecast for 2026, citing moderating domestic demand and persistent global economic uncertainties. The decision was announced...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/central-bank-holds-policy-rate-at-14-as-growth-forecast-is-cut-to-5-5/",
-      "publishedAt": "2026-11-27T23:22:03.000Z",
-      "collectedAt": "2026-11-28T01:19:31.314Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -548,7 +478,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-09T04:39:37.263Z",
+      "collectedAt": "2026-12-09T20:30:55.363Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -564,7 +494,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-09T04:39:43.531Z",
-    "count": 24
+    "generatedAt": "2026-12-09T20:31:05.673Z",
+    "count": 21
   }
 }
