@@ -1,6 +1,123 @@
 {
   "items": [
     {
+      "id": "92966e6c4e25f7e3",
+      "title": "Barrow Has Constitutional Mandate but Not People’s Mandate, UDP’s Camara Says",
+      "summary": "By Makutu Manneh Saikou Camara, the United Democratic Party’s (UDP) Administrative Secretary for Media and Communications, has argued that President Adama Barrow’s re-election grants him a constitutional mandate but not a popular mandate, citing his failure to secure a majorit...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/barrow-has-constitutional-mandate-but-not-peoples-mandate-udps-camara-says/",
+      "publishedAt": "2026-12-09T23:45:31.000Z",
+      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "3cdd1b6824b980cc",
+      "title": "IEC’s Demba Jallow Defends Election Credibility Despite Low Voter Turnout",
+      "summary": "By Seedy Jobe Demba Jallow, a voter education officer at the Independent Electoral Commission (IEC), said the commission achieved its primary objective in Saturday’s presidential election, describing the exercise as free, fair, transparent, inclusive and peaceful despite a sig...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/iecs-demba-jallow-defends-election-credibility-despite-low-voter-turnout/",
+      "publishedAt": "2026-12-09T23:05:15.000Z",
+      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "2a416e5b3ae3e375",
+      "title": "Seedy Njie Rejects EU Findings on Incumbency Advantage in 2026 Presidential Election",
+      "summary": "By Makutu Manneh Seedy Njie, deputy spokesperson of the ruling National People’s Party (NPP), has disputed the European Union Election Observation Mission’s assessment that The Gambia’s 2026 presidential election was undermined by an uneven playing field that favoured incumben...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/seedy-njie-rejects-eu-findings-on-incumbency-advantage-in-2026-presidential-election/",
+      "publishedAt": "2026-12-09T22:52:50.000Z",
+      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "06cf4932717b5ddb",
+      "title": "UDP’s Lamin Manneh Warns Parliamentary Defeat Could Threaten Multiparty Democracy",
+      "summary": "By Seedy Jobe Lamin Manneh, the United Democratic Party’s (UDP) Deputy Administrative Secretary for External Affairs, has warned that the upcoming parliamentary elections could determine the future of democracy in The Gambia, arguing that an opposition defeat would enable Pres...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/udps-lamin-manneh-warns-parliamentary-defeat-could-threaten-multiparty-democracy/",
+      "publishedAt": "2026-12-09T22:47:47.000Z",
+      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "fb423395f6c5ea65",
+      "title": "Presidential Adviser Mballow Says Gambia Will Become ‘Supermarket of West Africa’ Under Barrow",
+      "summary": "By Makutu Manneh Presidential Adviser Saikou Mballow has expressed confidence that The Gambia will emerge as a major regional commercial and investment hub over the next five years under President Adama Barrow’s leadership, describing his vision for the country as the “superma...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/presidential-adviser-mballow-says-gambia-will-become-supermarket-of-west-africa-under-barrow/",
+      "publishedAt": "2026-12-09T22:27:32.000Z",
+      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "1bb770749592aba6",
       "title": "AU-Certified Observer Urges IEC to Address Voter Register Gaps Ahead of April Elections",
       "summary": "By Seedy Jobe Anna Johns, an African Union-certified election observer, has called on the Independent Electoral Commission (IEC) to urgently address shortcomings in The Gambia’s voter register, warning that denying even a handful of eligible citizens the opportunity to vote co...",
@@ -2226,126 +2343,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "45eaa7f4d78f22b8",
-      "title": "President Barrow Urges Kiang West Voters to Re-Elect Him, Promises Further Development",
-      "summary": "By Makutu Manneh President Adama Barrow has urged voters in Kiang West to support his re-election bid in the December 5 presidential election, citing his administration’s development record and pledging to expand access to essential services if granted another five-year mandat...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/president-barrow-urges-kiang-west-voters-to-re-elect-him-promises-further-development/",
-      "publishedAt": "2026-11-28T17:07:18.000Z",
-      "collectedAt": "2026-11-28T19:52:34.770Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "71d4dc5640bdccd4",
-      "title": "Team Gambia’s Lamin J. Darboe Warns Against Electing Barrow to a Third Term",
-      "summary": "By Makutu Manneh Lamin J. Darboe, the presidential candidate of the Team Gambia Grand Coalition, has urged Gambians to reject President Adama Barrow’s bid for a third term, warning that his re-election could pave the way for him to remain in power for as long as 20 years. Spea...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/team-gambias-lamin-j-darboe-warns-against-electing-barrow-to-a-third-term/",
-      "publishedAt": "2026-11-28T17:03:57.000Z",
-      "collectedAt": "2026-11-28T19:52:34.770Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "50b38e1586f330e8",
-      "title": "Dr. Isatou Touray Says She Has What It Takes to Become The Gambia’s Fourth President",
-      "summary": "By Fatou Sillah Independent presidential candidate and former Vice President Dr. Isatou Touray has expressed confidence in her ability to become The Gambia’s fourth president, arguing that the time has come for the country to entrust its leadership to a woman. Speaking at the ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/dr-isatou-touray-says-she-has-what-it-takes-to-become-the-gambias-fourth-president/",
-      "publishedAt": "2026-11-28T16:56:01.000Z",
-      "collectedAt": "2026-11-28T19:52:34.770Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "ca6844891007308d",
-      "title": "Gibba Accuses Barrow of Sacking Auditor General to Conceal Alleged Corruption, Says Taxpayers Now Paying Two Salaries",
-      "summary": "By Seedy Jobe Almammeh Gibba, presidential candidate of the No-To Alliance, has accused President Adama Barrow of dismissing the former Auditor General to shield his administration from scrutiny, alleging that the decision has left Gambian taxpayers bearing the cost of paying ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gibba-accuses-barrow-of-sacking-auditor-general-to-conceal-alleged-corruption-says-taxpayers-now-paying-two-salaries/",
-      "publishedAt": "2026-11-28T12:42:39.000Z",
-      "collectedAt": "2026-11-28T19:52:34.770Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "cc0207408f996e6c",
-      "title": "Bensouda Vows to End Six-Month and One-Year Advance Rent Payments If Elected",
-      "summary": "By Fatou Sillah Talib Ahmed Bensouda, leader of UNITE Party and presidential candidate of Coalition 2026, has pledged to end the practice of requiring tenants to pay six months or a year’s rent in advance if elected president in the December 5 presidential election. Speaking a...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/bensouda-vows-to-end-six-month-and-one-year-advance-rent-payments-if-elected/",
-      "publishedAt": "2026-11-28T08:17:26.000Z",
-      "collectedAt": "2026-11-28T10:09:42.792Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Admin",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-09T20:31:05.673Z",
+    "generatedAt": "2026-12-10T10:17:46.219Z",
     "count": 100
   }
 }

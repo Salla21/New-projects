@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "2a416e5b3ae3e375",
+      "title": "Seedy Njie Rejects EU Findings on Incumbency Advantage in 2026 Presidential Election",
+      "summary": "By Makutu Manneh Seedy Njie, deputy spokesperson of the ruling National People’s Party (NPP), has disputed the European Union Election Observation Mission’s assessment that The Gambia’s 2026 presidential election was undermined by an uneven playing field that favoured incumben...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/seedy-njie-rejects-eu-findings-on-incumbency-advantage-in-2026-presidential-election/",
+      "publishedAt": "2026-12-09T22:52:50.000Z",
+      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e07328cce95fe6a2",
       "title": "Darboe Says 2026 Election Is First in Which He Has Truly Conceded Defeat, Rules Out Another Presidential Bid",
       "summary": "By Seedy Jobe Ousainu Darboe, secretary-general and leader of the United Democratic Party (UDP), said on Tuesday that the just-concluded presidential election was the first since he entered electoral politics in 1996 in which he genuinely felt he had conceded defeat, announcin...",
@@ -494,7 +518,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-09T20:31:05.673Z",
-    "count": 20
+    "generatedAt": "2026-12-10T10:17:46.219Z",
+    "count": 21
   }
 }

@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "fb423395f6c5ea65",
+      "title": "Presidential Adviser Mballow Says Gambia Will Become ‘Supermarket of West Africa’ Under Barrow",
+      "summary": "By Makutu Manneh Presidential Adviser Saikou Mballow has expressed confidence that The Gambia will emerge as a major regional commercial and investment hub over the next five years under President Adama Barrow’s leadership, describing his vision for the country as the “superma...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/presidential-adviser-mballow-says-gambia-will-become-supermarket-of-west-africa-under-barrow/",
+      "publishedAt": "2026-12-09T22:27:32.000Z",
+      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "1bb770749592aba6",
       "title": "AU-Certified Observer Urges IEC to Address Voter Register Gaps Ahead of April Elections",
       "summary": "By Seedy Jobe Anna Johns, an African Union-certified election observer, has called on the Independent Electoral Commission (IEC) to urgently address shortcomings in The Gambia’s voter register, warning that denying even a handful of eligible citizens the opportunity to vote co...",
@@ -972,7 +996,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-09T20:30:55.363Z",
+      "collectedAt": "2026-12-10T10:17:24.795Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -995,7 +1019,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-09T20:30:55.363Z",
+      "collectedAt": "2026-12-10T10:17:24.795Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1018,7 +1042,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-09T20:30:55.363Z",
+      "collectedAt": "2026-12-10T10:17:24.795Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1034,7 +1058,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-09T20:31:05.673Z",
-    "count": 43
+    "generatedAt": "2026-12-10T10:17:46.219Z",
+    "count": 44
   }
 }

@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "06cf4932717b5ddb",
+      "title": "UDP’s Lamin Manneh Warns Parliamentary Defeat Could Threaten Multiparty Democracy",
+      "summary": "By Seedy Jobe Lamin Manneh, the United Democratic Party’s (UDP) Deputy Administrative Secretary for External Affairs, has warned that the upcoming parliamentary elections could determine the future of democracy in The Gambia, arguing that an opposition defeat would enable Pres...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/udps-lamin-manneh-warns-parliamentary-defeat-could-threaten-multiparty-democracy/",
+      "publishedAt": "2026-12-09T22:47:47.000Z",
+      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f1921ca29b2e8b69",
       "title": "Team Gambia’s Lamin J. Darboe Urges Barrow to Recognize That 61% of Voters Did Not Support His Re-election",
       "summary": "By Makutu Manneh Lamin J. Darboe, presidential flagbearer of the Team Gambia Grand Coalition, has called on President Adama Barrow to acknowledge that he secured re-election without the support of a majority of voters in the December 5 presidential election. Speaking at a post...",
@@ -344,7 +367,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/d170000-gone-man-says-he-paid-father-for-marriage-that-never-happened/",
       "publishedAt": "2026-11-04T06:20:12.000Z",
-      "collectedAt": "2026-12-09T20:30:55.363Z",
+      "collectedAt": "2026-12-10T10:17:24.795Z",
       "region": "west-coast",
       "categories": [],
       "contentType": "article",
@@ -358,7 +381,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-09T20:31:05.673Z",
-    "count": 15
+    "generatedAt": "2026-12-10T10:17:46.219Z",
+    "count": 16
   }
 }

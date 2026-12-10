@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "fb423395f6c5ea65",
+      "title": "Presidential Adviser Mballow Says Gambia Will Become ‘Supermarket of West Africa’ Under Barrow",
+      "summary": "By Makutu Manneh Presidential Adviser Saikou Mballow has expressed confidence that The Gambia will emerge as a major regional commercial and investment hub over the next five years under President Adama Barrow’s leadership, describing his vision for the country as the “superma...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/presidential-adviser-mballow-says-gambia-will-become-supermarket-of-west-africa-under-barrow/",
+      "publishedAt": "2026-12-09T22:27:32.000Z",
+      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "ad1f02f2d8c3bff7",
       "title": "Is the Sahel showing Africa the way to true sovereignty?",
       "summary": "Written by: Seringe S.T. Touray For decades, African countries have celebrated political independence while remaining heavily dependent on foreign governments, international financial institutions and multinational corporations. But recent developments in Mali, Burkina Faso an...",
@@ -478,7 +502,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-09T20:30:55.363Z",
+      "collectedAt": "2026-12-10T10:17:24.795Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -494,7 +518,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-09T20:31:05.673Z",
-    "count": 21
+    "generatedAt": "2026-12-10T10:17:46.219Z",
+    "count": 22
   }
 }
