@@ -1,15 +1,39 @@
 {
   "items": [
     {
-      "id": "92966e6c4e25f7e3",
-      "title": "Barrow Has Constitutional Mandate but Not People’s Mandate, UDP’s Camara Says",
-      "summary": "By Makutu Manneh Saikou Camara, the United Democratic Party’s (UDP) Administrative Secretary for Media and Communications, has argued that President Adama Barrow’s re-election grants him a constitutional mandate but not a popular mandate, citing his failure to secure a majorit...",
+      "id": "06d788d489b377ee",
+      "title": "Nominated NAM Accuses Opposition Commentators of Double Standards Over Barrow’s 39.3% Victory",
+      "summary": "By Fatou Sillah Nominated National Assembly Member Kebba Lang Fofana has accused opposition commentators of applying double standards in their criticism of President Adama Barrow’s victory in the December 5 presidential election, arguing that some of the same voices celebrated...",
       "sourceId": "kerr-fatou",
       "sourceName": "Kerr Fatou",
       "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-has-constitutional-mandate-but-not-peoples-mandate-udps-camara-says/",
-      "publishedAt": "2026-12-09T23:45:31.000Z",
-      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "originalUrl": "https://www.kerrfatou.com/nominated-nam-accuses-opposition-commentators-of-double-standards-over-barrows-39-3-victory/",
+      "publishedAt": "2026-12-10T15:34:45.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "fdef62370621c5ef",
+      "title": "Minister Ceesay Says Barrow Needs Parliamentary Majority to Deliver New Constitution",
+      "summary": "By Makutu Manneh Dr. Ismaila Ceesay, Minister of Information, Media, and Broadcasting Services, has said that President Adama Barrow needs a parliamentary majority to fulfill his promise of delivering a new constitution during his next five years in office. Speaking on West Co...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/minister-ceesay-says-barrow-needs-parliamentary-majority-to-deliver-new-constitution/",
+      "publishedAt": "2026-12-10T15:25:39.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -24,18 +48,20 @@
       "status": "published"
     },
     {
-      "id": "3cdd1b6824b980cc",
-      "title": "IEC’s Demba Jallow Defends Election Credibility Despite Low Voter Turnout",
-      "summary": "By Seedy Jobe Demba Jallow, a voter education officer at the Independent Electoral Commission (IEC), said the commission achieved its primary objective in Saturday’s presidential election, describing the exercise as free, fair, transparent, inclusive and peaceful despite a sig...",
+      "id": "94e413107f78697c",
+      "title": "Cham Jr. Says UNITE Eroded Barrow’s Support Base, but Alliance With UDP Would Not Have Secured Victory",
+      "summary": "By Seedy Jobe MC Cham Jr., campaign manager of UNITE, has said that his party’s participation in the presidential election significantly eroded President Adama Barrow’s traditional support base, dismissing suggestions that an alliance with the United Democratic Party (UDP) wou...",
       "sourceId": "kerr-fatou",
       "sourceName": "Kerr Fatou",
       "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/iecs-demba-jallow-defends-election-credibility-despite-low-voter-turnout/",
-      "publishedAt": "2026-12-09T23:05:15.000Z",
-      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "originalUrl": "https://www.kerrfatou.com/cham-jr-says-unite-eroded-barrows-support-base-but-alliance-with-udp-would-not-have-secured-victory/",
+      "publishedAt": "2026-12-10T15:18:24.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
       "region": "banjul",
       "categories": [
-        "politics"
+        "politics",
+        "business",
+        "technology"
       ],
       "contentType": "article",
       "thumbnailUrl": null,
@@ -47,70 +73,23 @@
       "status": "published"
     },
     {
-      "id": "2a416e5b3ae3e375",
-      "title": "Seedy Njie Rejects EU Findings on Incumbency Advantage in 2026 Presidential Election",
-      "summary": "By Makutu Manneh Seedy Njie, deputy spokesperson of the ruling National People’s Party (NPP), has disputed the European Union Election Observation Mission’s assessment that The Gambia’s 2026 presidential election was undermined by an uneven playing field that favoured incumben...",
+      "id": "f059c0bc7bd0b81f",
+      "title": "NPP Deputy Campaign Manager Cham Credits Barrow’s Development Record for Election Victory",
+      "summary": "By Seedy Jobe Abdoulie Cham, deputy campaign manager of the National People’s Party (NPP), has attributed President Adama Barrow’s re-election largely to his development record, arguing that the president’s performance in office was the decisive factor in securing his victory....",
       "sourceId": "kerr-fatou",
       "sourceName": "Kerr Fatou",
       "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/seedy-njie-rejects-eu-findings-on-incumbency-advantage-in-2026-presidential-election/",
-      "publishedAt": "2026-12-09T22:52:50.000Z",
-      "collectedAt": "2026-12-10T10:17:42.141Z",
+      "originalUrl": "https://www.kerrfatou.com/npp-deputy-campaign-manager-cham-credits-barrows-development-record-for-election-victory/",
+      "publishedAt": "2026-12-10T11:59:28.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
       "region": "banjul",
       "categories": [
         "politics",
-        "diaspora"
+        "technology"
       ],
       "contentType": "article",
       "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "06cf4932717b5ddb",
-      "title": "UDP’s Lamin Manneh Warns Parliamentary Defeat Could Threaten Multiparty Democracy",
-      "summary": "By Seedy Jobe Lamin Manneh, the United Democratic Party’s (UDP) Deputy Administrative Secretary for External Affairs, has warned that the upcoming parliamentary elections could determine the future of democracy in The Gambia, arguing that an opposition defeat would enable Pres...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/udps-lamin-manneh-warns-parliamentary-defeat-could-threaten-multiparty-democracy/",
-      "publishedAt": "2026-12-09T22:47:47.000Z",
-      "collectedAt": "2026-12-10T10:17:42.141Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "fb423395f6c5ea65",
-      "title": "Presidential Adviser Mballow Says Gambia Will Become ‘Supermarket of West Africa’ Under Barrow",
-      "summary": "By Makutu Manneh Presidential Adviser Saikou Mballow has expressed confidence that The Gambia will emerge as a major regional commercial and investment hub over the next five years under President Adama Barrow’s leadership, describing his vision for the country as the “superma...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/presidential-adviser-mballow-says-gambia-will-become-supermarket-of-west-africa-under-barrow/",
-      "publishedAt": "2026-12-09T22:27:32.000Z",
-      "collectedAt": "2026-12-10T10:17:42.141Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
+      "author": "Admin",
       "language": "en",
       "isGoodNews": true,
       "isOfficialSource": false,
@@ -119,7 +98,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-10T10:17:46.219Z",
-    "count": 5
+    "generatedAt": "2026-12-11T05:43:03.367Z",
+    "count": 4
   }
 }

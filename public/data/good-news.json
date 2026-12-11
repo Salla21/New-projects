@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "06d788d489b377ee",
+      "title": "Nominated NAM Accuses Opposition Commentators of Double Standards Over Barrow’s 39.3% Victory",
+      "summary": "By Fatou Sillah Nominated National Assembly Member Kebba Lang Fofana has accused opposition commentators of applying double standards in their criticism of President Adama Barrow’s victory in the December 5 presidential election, arguing that some of the same voices celebrated...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/nominated-nam-accuses-opposition-commentators-of-double-standards-over-barrows-39-3-victory/",
+      "publishedAt": "2026-12-10T15:34:45.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "f059c0bc7bd0b81f",
+      "title": "NPP Deputy Campaign Manager Cham Credits Barrow’s Development Record for Election Victory",
+      "summary": "By Seedy Jobe Abdoulie Cham, deputy campaign manager of the National People’s Party (NPP), has attributed President Adama Barrow’s re-election largely to his development record, arguing that the president’s performance in office was the decisive factor in securing his victory....",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/npp-deputy-campaign-manager-cham-credits-barrows-development-record-for-election-victory/",
+      "publishedAt": "2026-12-10T11:59:28.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "fb423395f6c5ea65",
       "title": "Presidential Adviser Mballow Says Gambia Will Become ‘Supermarket of West Africa’ Under Barrow",
       "summary": "By Makutu Manneh Presidential Adviser Saikou Mballow has expressed confidence that The Gambia will emerge as a major regional commercial and investment hub over the next five years under President Adama Barrow’s leadership, describing his vision for the country as the “superma...",
@@ -470,30 +518,6 @@
       "status": "published"
     },
     {
-      "id": "45eaa7f4d78f22b8",
-      "title": "President Barrow Urges Kiang West Voters to Re-Elect Him, Promises Further Development",
-      "summary": "By Makutu Manneh President Adama Barrow has urged voters in Kiang West to support his re-election bid in the December 5 presidential election, citing his administration’s development record and pledging to expand access to essential services if granted another five-year mandat...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/president-barrow-urges-kiang-west-voters-to-re-elect-him-promises-further-development/",
-      "publishedAt": "2026-11-28T17:07:18.000Z",
-      "collectedAt": "2026-11-28T19:52:34.770Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -502,7 +526,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-10T10:17:24.795Z",
+      "collectedAt": "2026-12-11T05:42:53.678Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -518,7 +542,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-10T10:17:46.219Z",
-    "count": 22
+    "generatedAt": "2026-12-11T05:43:03.367Z",
+    "count": 23
   }
 }

@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "94e413107f78697c",
+      "title": "Cham Jr. Says UNITE Eroded Barrow’s Support Base, but Alliance With UDP Would Not Have Secured Victory",
+      "summary": "By Seedy Jobe MC Cham Jr., campaign manager of UNITE, has said that his party’s participation in the presidential election significantly eroded President Adama Barrow’s traditional support base, dismissing suggestions that an alliance with the United Democratic Party (UDP) wou...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/cham-jr-says-unite-eroded-barrows-support-base-but-alliance-with-udp-would-not-have-secured-victory/",
+      "publishedAt": "2026-12-10T15:18:24.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "fb423395f6c5ea65",
       "title": "Presidential Adviser Mballow Says Gambia Will Become ‘Supermarket of West Africa’ Under Barrow",
       "summary": "By Makutu Manneh Presidential Adviser Saikou Mballow has expressed confidence that The Gambia will emerge as a major regional commercial and investment hub over the next five years under President Adama Barrow’s leadership, describing his vision for the country as the “superma...",
@@ -964,30 +989,6 @@
       "status": "published"
     },
     {
-      "id": "45eaa7f4d78f22b8",
-      "title": "President Barrow Urges Kiang West Voters to Re-Elect Him, Promises Further Development",
-      "summary": "By Makutu Manneh President Adama Barrow has urged voters in Kiang West to support his re-election bid in the December 5 presidential election, citing his administration’s development record and pledging to expand access to essential services if granted another five-year mandat...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/president-barrow-urges-kiang-west-voters-to-re-elect-him-promises-further-development/",
-      "publishedAt": "2026-11-28T17:07:18.000Z",
-      "collectedAt": "2026-11-28T19:52:34.770Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -996,7 +997,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-10T10:17:24.795Z",
+      "collectedAt": "2026-12-11T05:42:53.678Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1019,7 +1020,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-10T10:17:24.795Z",
+      "collectedAt": "2026-12-11T05:42:53.678Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1042,7 +1043,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-10T10:17:24.795Z",
+      "collectedAt": "2026-12-11T05:42:53.678Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1058,7 +1059,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-10T10:17:46.219Z",
+    "generatedAt": "2026-12-11T05:43:03.367Z",
     "count": 44
   }
 }

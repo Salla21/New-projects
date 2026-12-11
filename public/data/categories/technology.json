@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "id": "06d788d489b377ee",
+      "title": "Nominated NAM Accuses Opposition Commentators of Double Standards Over Barrow’s 39.3% Victory",
+      "summary": "By Fatou Sillah Nominated National Assembly Member Kebba Lang Fofana has accused opposition commentators of applying double standards in their criticism of President Adama Barrow’s victory in the December 5 presidential election, arguing that some of the same voices celebrated...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/nominated-nam-accuses-opposition-commentators-of-double-standards-over-barrows-39-3-victory/",
+      "publishedAt": "2026-12-10T15:34:45.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "94e413107f78697c",
+      "title": "Cham Jr. Says UNITE Eroded Barrow’s Support Base, but Alliance With UDP Would Not Have Secured Victory",
+      "summary": "By Seedy Jobe MC Cham Jr., campaign manager of UNITE, has said that his party’s participation in the presidential election significantly eroded President Adama Barrow’s traditional support base, dismissing suggestions that an alliance with the United Democratic Party (UDP) wou...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/cham-jr-says-unite-eroded-barrows-support-base-but-alliance-with-udp-would-not-have-secured-victory/",
+      "publishedAt": "2026-12-10T15:18:24.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "f059c0bc7bd0b81f",
+      "title": "NPP Deputy Campaign Manager Cham Credits Barrow’s Development Record for Election Victory",
+      "summary": "By Seedy Jobe Abdoulie Cham, deputy campaign manager of the National People’s Party (NPP), has attributed President Adama Barrow’s re-election largely to his development record, arguing that the president’s performance in office was the decisive factor in securing his victory....",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/npp-deputy-campaign-manager-cham-credits-barrows-development-record-for-election-victory/",
+      "publishedAt": "2026-12-10T11:59:28.000Z",
+      "collectedAt": "2026-12-11T05:42:59.289Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "3423aefc8635534d",
       "title": "Ghetto Pen Congratulates Barrow, Says ‘It Can’t Be Business as Usual’",
       "summary": "By Ebrima Jallow (The Ghetto Pen) | Opinion Congratulations to President-elect Adama Barrow on your victory. I will never go against the will of the Gambian people; The Gambia has decided, and I respect that outcome. However, the ghetto youths are deeply disappointed with thes...",
@@ -222,7 +295,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-10T10:17:46.219Z",
-    "count": 9
+    "generatedAt": "2026-12-11T05:43:03.367Z",
+    "count": 12
   }
 }
