@@ -466,59 +466,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "76f97f038b9d77e3",
-      "title": "Darboe Urges Supporters to Turn Enthusiasm Into Votes as Thousands Welcome Him Home",
-      "summary": "By Seedy Jobe Thousands of supporters welcomed ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, to his residence in Pipeline on Sunday following his return from a campaign tour, as the opposition leader urged supporters to translate their enthusiasm ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-urges-supporters-to-turn-enthusiasm-into-votes-as-thousands-welcome-him-home/",
-      "publishedAt": "2026-11-29T18:22:17.000Z",
-      "collectedAt": "2026-11-29T20:20:06.810Z",
-      "region": "kanifing",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "07317623cc71fe9c",
-      "title": "Darboe Urges Peaceful Change Through Ballot Box, Pledges New Constitution Within 18 Months",
-      "summary": "ANM Ousainu Darboe By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the Gambia First Coalition, a UDP-led alliance, has urged Gambians to pursue political change through peaceful and democratic means, pledging to deliver a new constitution within the first 18 mo...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-urges-peaceful-change-through-ballot-box-pledges-new-constitution-within-18-months-2/",
-      "publishedAt": "2026-11-29T12:32:58.000Z",
-      "collectedAt": "2026-11-29T20:20:06.810Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-11T05:43:03.367Z",
-    "count": 21
+    "generatedAt": "2026-12-11T23:13:33.127Z",
+    "count": 19
   }
 }

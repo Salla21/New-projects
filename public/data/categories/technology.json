@@ -1,6 +1,104 @@
 {
   "items": [
     {
+      "id": "b11e552a1ea21a76",
+      "title": "Gitteh Credits Bensouda’s Early Concession With Helping Avert Post-Election Tensions",
+      "summary": "By Fatou Sillah Ahmad Gitteh, Special Adviser to the Minister of Digital Economy and a senior member of the National People’s Party (NPP), has credited Unite leader Talib Ahmed Bensouda’s early concession with helping to preserve peace following The Gambia’s December 5 preside...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gitteh-credits-bensoudas-early-concession-with-helping-avert-post-election-tensions/",
+      "publishedAt": "2026-12-11T22:59:28.000Z",
+      "collectedAt": "2026-12-11T23:13:28.929Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "5e488dfe60e80b64",
+      "title": "SONATEL CEO OUTLINES GAMBIA AMBITIONS, SAYS GROUP PLANS TO INVEST IN DIGITAL SKILLS AND CONNECTIVITY",
+      "summary": "Groupe Sonatel CEO Brelotte Ba has outlined the group’s ambitions for The Gambia, highlighting plans to strengthen digital connectivity, develop local technology talent and support the country’s growing digital economy. Speaking on CNBC Africa’s Closing Bell, Ba said Sonatel’s...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/sonatel-ceo-outlines-gambia-ambitions-says-group-plans-to-invest-in-digital-skills-and-connectivity/",
+      "publishedAt": "2026-12-11T18:12:20.000Z",
+      "collectedAt": "2026-12-11T23:12:34.103Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "e40db238d3767a3d",
+      "title": "Suwaneh Urges UDP Supporters to Remain Resolute, Says 61% of Voters Rejected Barrow",
+      "summary": "By Seedy Jobe Hagi Suwaneh, the National Youth President of the United Democratic Party (UDP), has urged party supporters to remain resolute following the presidential election, arguing that President Adama Barrow’s victory does not reflect the support of the majority of Gambi...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/suwaneh-urges-udp-supporters-to-remain-resolute-says-61-of-voters-rejected-barrow/",
+      "publishedAt": "2026-12-11T08:15:28.000Z",
+      "collectedAt": "2026-12-11T23:13:28.929Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "9bf139844c715a5e",
+      "title": "UNITE Youth President Says Barrow Is a Plurality President, Not a Minority President",
+      "summary": "By Fatou Sillah Tobaski Sibi, the National Youth President of UNITE, has defended the legitimacy of President Adama Barrow’s victory in the December 5 presidential election, arguing that he should be described as a plurality president rather than a minority president. Sibi sai...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/unite-youth-president-says-barrow-is-a-plurality-president-not-a-minority-president/",
+      "publishedAt": "2026-12-11T08:12:31.000Z",
+      "collectedAt": "2026-12-11T23:13:28.929Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "06d788d489b377ee",
       "title": "Nominated NAM Accuses Opposition Commentators of Double Standards Over Barrow’s 39.3% Victory",
       "summary": "By Fatou Sillah Nominated National Assembly Member Kebba Lang Fofana has accused opposition commentators of applying double standards in their criticism of President Adama Barrow’s victory in the December 5 presidential election, arguing that some of the same voices celebrated...",
@@ -295,7 +393,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-11T05:43:03.367Z",
-    "count": 12
+    "generatedAt": "2026-12-11T23:13:33.127Z",
+    "count": 16
   }
 }

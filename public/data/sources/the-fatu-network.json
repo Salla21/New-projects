@@ -1,6 +1,74 @@
 {
   "items": [
     {
+      "id": "01df3fc0d8234048",
+      "title": "SPECIAL REPORT | Nearly Five Decades of Partnership: How Saudi Funding Is Shaping Development in The Gambia",
+      "summary": "From roads and airports to universities, electricity and clean water, Saudi development financing has become a significant pillar of The Gambia’s infrastructure expansion, with more than $261 million invested across the country over the past 49 years. The Saudi Fund for Develo...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/special-report-nearly-five-decades-of-partnership-how-saudi-funding-is-shaping-development-in-the-gambia/",
+      "publishedAt": "2026-12-11T19:13:28.000Z",
+      "collectedAt": "2026-12-11T23:12:34.103Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "3372ab397972c885",
+      "title": "The doctor challenging global health’s old rules",
+      "summary": "By Hadram Hydara The child waiting for chemotherapy in a rural hospital. The clinic with empty medicine shelves. The patient whose treatment depends not on science but on geography. These are not the places where campaigns for leadership of the World Health Organisation usuall...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/the-doctor-challenging-global-healths-old-rules/",
+      "publishedAt": "2026-12-11T18:51:49.000Z",
+      "collectedAt": "2026-12-11T23:12:34.103Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "5e488dfe60e80b64",
+      "title": "SONATEL CEO OUTLINES GAMBIA AMBITIONS, SAYS GROUP PLANS TO INVEST IN DIGITAL SKILLS AND CONNECTIVITY",
+      "summary": "Groupe Sonatel CEO Brelotte Ba has outlined the group’s ambitions for The Gambia, highlighting plans to strengthen digital connectivity, develop local technology talent and support the country’s growing digital economy. Speaking on CNBC Africa’s Closing Bell, Ba said Sonatel’s...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/sonatel-ceo-outlines-gambia-ambitions-says-group-plans-to-invest-in-digital-skills-and-connectivity/",
+      "publishedAt": "2026-12-11T18:12:20.000Z",
+      "collectedAt": "2026-12-11T23:12:34.103Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "ad1f02f2d8c3bff7",
       "title": "Is the Sahel showing Africa the way to true sovereignty?",
       "summary": "Written by: Seringe S.T. Touray For decades, African countries have celebrated political independence while remaining heavily dependent on foreign governments, international financial institutions and multinational corporations. But recent developments in Mali, Burkina Faso an...",
@@ -347,7 +415,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-11T05:43:03.367Z",
-    "count": 15
+    "generatedAt": "2026-12-11T23:13:33.127Z",
+    "count": 18
   }
 }
