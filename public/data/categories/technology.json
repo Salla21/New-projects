@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "41aee8d11324aca8",
+      "title": "Mballow Attributes Barrow’s Narrow Victory to Low Voter Turnout, Not Rejection",
+      "summary": "By Seedy Jobe Presidential Adviser Saikou Mballow has attributed President Adama Barrow’s narrow victory in the December 5 presidential election to low voter turnout, rejecting suggestions that the results reflected a decline in public support for the incumbent. Speaking on Ke...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/mballow-attributes-barrows-narrow-victory-to-low-voter-turnout-not-rejection/",
+      "publishedAt": "2026-12-12T13:37:06.000Z",
+      "collectedAt": "2026-12-12T14:32:07.680Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "b11e552a1ea21a76",
       "title": "Gitteh Credits Bensouda’s Early Concession With Helping Avert Post-Election Tensions",
       "summary": "By Fatou Sillah Ahmad Gitteh, Special Adviser to the Minister of Digital Economy and a senior member of the National People’s Party (NPP), has credited Unite leader Talib Ahmed Bensouda’s early concession with helping to preserve peace following The Gambia’s December 5 preside...",
@@ -340,60 +365,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "e18205120946cde8",
-      "title": "Lawyer Ousainou Darboe Pledges Stronger Security and Justice for Victims of Foreign Exchange Bureau Killings",
-      "summary": "By Mariama Marong United Democratic Party leader and Gambia First Coalition head Lawyer Ousainou Darboe has pledged to strengthen security and ensure justice for victims of violent crimes, including reported killings of foreign exchange bureau workers. Darboe made the remarks ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/lawyer-ousainou-darboe-pledges-stronger-security-and-justice-for-victims-of-foreign-exchange-bureau-killings/",
-      "publishedAt": "2026-11-30T12:22:40.000Z",
-      "collectedAt": "2026-11-30T15:08:50.465Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "bc075e021ee8a778",
-      "title": "Gajigo Accuses Barrow Government of Fomenting Ethnic Division to Win Election",
-      "summary": "By Makutu Manneh Dr. Ousman Gajigo, a prominent politician and economist, has accused President Adama Barrow’s administration of deliberately sowing ethnic division and discord to secure electoral victory, arguing that the government lacks a credible record of accomplishments ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gajigo-accuses-barrow-government-of-fomenting-ethnic-division-to-win-election/",
-      "publishedAt": "2026-11-29T20:26:21.000Z",
-      "collectedAt": "2026-11-30T03:17:15.214Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-11T23:13:33.127Z",
-    "count": 16
+    "generatedAt": "2026-12-12T14:32:11.762Z",
+    "count": 15
   }
 }

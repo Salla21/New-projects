@@ -440,36 +440,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "e18205120946cde8",
-      "title": "Lawyer Ousainou Darboe Pledges Stronger Security and Justice for Victims of Foreign Exchange Bureau Killings",
-      "summary": "By Mariama Marong United Democratic Party leader and Gambia First Coalition head Lawyer Ousainou Darboe has pledged to strengthen security and ensure justice for victims of violent crimes, including reported killings of foreign exchange bureau workers. Darboe made the remarks ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/lawyer-ousainou-darboe-pledges-stronger-security-and-justice-for-victims-of-foreign-exchange-bureau-killings/",
-      "publishedAt": "2026-11-30T12:22:40.000Z",
-      "collectedAt": "2026-11-30T15:08:50.465Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-11T23:13:33.127Z",
-    "count": 19
+    "generatedAt": "2026-12-12T14:32:11.762Z",
+    "count": 18
   }
 }

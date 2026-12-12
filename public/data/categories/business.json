@@ -1,6 +1,55 @@
 {
   "items": [
     {
+      "id": "41aee8d11324aca8",
+      "title": "Mballow Attributes Barrow’s Narrow Victory to Low Voter Turnout, Not Rejection",
+      "summary": "By Seedy Jobe Presidential Adviser Saikou Mballow has attributed President Adama Barrow’s narrow victory in the December 5 presidential election to low voter turnout, rejecting suggestions that the results reflected a decline in public support for the incumbent. Speaking on Ke...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/mballow-attributes-barrows-narrow-victory-to-low-voter-turnout-not-rejection/",
+      "publishedAt": "2026-12-12T13:37:06.000Z",
+      "collectedAt": "2026-12-12T14:32:07.680Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "923e7599d763a6ae",
+      "title": "Farmers’ Union Welcomes D40 Groundnut Price, Calls for Smooth 2026–2027 Trade Season",
+      "summary": "By Seedy Jobe The National Farmers Union (NFU) of The Gambia has commended President Adama Barrow and his administration for setting the groundnut producer price at D40 per kilogram, equivalent to D40,000 per tonne, for the 2026–2027 groundnut trade season. In a statement sign...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/farmers-union-welcomes-d40-groundnut-price-calls-for-smooth-2026-2027-trade-season/",
+      "publishedAt": "2026-12-12T01:09:11.000Z",
+      "collectedAt": "2026-12-12T14:32:07.680Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sally Tizzy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "b11e552a1ea21a76",
       "title": "Gitteh Credits Bensouda’s Early Concession With Helping Avert Post-Election Tensions",
       "summary": "By Fatou Sillah Ahmad Gitteh, Special Adviser to the Minister of Digital Economy and a senior member of the National People’s Party (NPP), has credited Unite leader Talib Ahmed Bensouda’s early concession with helping to preserve peace following The Gambia’s December 5 preside...",
@@ -1034,79 +1083,6 @@
       "status": "published"
     },
     {
-      "id": "e18205120946cde8",
-      "title": "Lawyer Ousainou Darboe Pledges Stronger Security and Justice for Victims of Foreign Exchange Bureau Killings",
-      "summary": "By Mariama Marong United Democratic Party leader and Gambia First Coalition head Lawyer Ousainou Darboe has pledged to strengthen security and ensure justice for victims of violent crimes, including reported killings of foreign exchange bureau workers. Darboe made the remarks ...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/lawyer-ousainou-darboe-pledges-stronger-security-and-justice-for-victims-of-foreign-exchange-bureau-killings/",
-      "publishedAt": "2026-11-30T12:22:40.000Z",
-      "collectedAt": "2026-11-30T15:08:50.465Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "933368bf63c260d4",
-      "title": "THE GROUNDNUT TRADE SEASON IS YET TO COMMENCE",
-      "summary": "Last year the groundnut trade season commenced on 1st December. Traditionally, the date for the commencement of the groundnut trade season is announced in November. Tomorrow is 1st December, but a date is yet to be announced. There is no indication that the seccos have been gi...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/the-groundnut-trade-season-is-yet-to-commence/",
-      "publishedAt": "2026-11-30T11:19:07.000Z",
-      "collectedAt": "2026-11-30T15:08:50.465Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "e1c4997fb0c6e375",
-      "title": "Barrow Accuses Almameh Gibba of Receiving UDP Funds to Undermine His Support in Foni",
-      "summary": "President Adama Barrow has accused Almameh Gibba, the presidential candidate of the No-To Alliance, of receiving financial backing from the United Democratic Party (UDP) to undermine his electoral support in Foni. The president made the allegation while addressing supporters a...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-accuses-almameh-gibba-of-receiving-udp-funds-to-undermine-his-support-in-foni/",
-      "publishedAt": "2026-11-29T22:23:17.000Z",
-      "collectedAt": "2026-11-30T03:17:15.214Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -1115,7 +1091,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-11T23:12:33.927Z",
+      "collectedAt": "2026-12-12T14:32:06.175Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1138,7 +1114,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-11T23:12:33.927Z",
+      "collectedAt": "2026-12-12T14:32:06.175Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1161,7 +1137,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/brusubi-turntable-afra-seller-allegedly-dumps-assistant-after-impregnating-her/",
       "publishedAt": "2026-11-04T06:26:19.000Z",
-      "collectedAt": "2026-12-11T23:12:33.927Z",
+      "collectedAt": "2026-12-12T14:32:06.175Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1177,7 +1153,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-11T23:13:33.127Z",
-    "count": 49
+    "generatedAt": "2026-12-12T14:32:11.762Z",
+    "count": 48
   }
 }

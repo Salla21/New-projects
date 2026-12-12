@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "923e7599d763a6ae",
+      "title": "Farmers’ Union Welcomes D40 Groundnut Price, Calls for Smooth 2026–2027 Trade Season",
+      "summary": "By Seedy Jobe The National Farmers Union (NFU) of The Gambia has commended President Adama Barrow and his administration for setting the groundnut producer price at D40 per kilogram, equivalent to D40,000 per tonne, for the 2026–2027 groundnut trade season. In a statement sign...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/farmers-union-welcomes-d40-groundnut-price-calls-for-smooth-2026-2027-trade-season/",
+      "publishedAt": "2026-12-12T01:09:11.000Z",
+      "collectedAt": "2026-12-12T14:32:07.680Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Sally Tizzy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "01df3fc0d8234048",
       "title": "SPECIAL REPORT | Nearly Five Decades of Partnership: How Saudi Funding Is Shaping Development in The Gambia",
       "summary": "From roads and airports to universities, electricity and clean water, Saudi development financing has become a significant pillar of The Gambia’s infrastructure expansion, with more than $261 million invested across the country over the past 49 years. The Saudi Fund for Develo...",
@@ -587,30 +611,6 @@
       "status": "published"
     },
     {
-      "id": "bc075e021ee8a778",
-      "title": "Gajigo Accuses Barrow Government of Fomenting Ethnic Division to Win Election",
-      "summary": "By Makutu Manneh Dr. Ousman Gajigo, a prominent politician and economist, has accused President Adama Barrow’s administration of deliberately sowing ethnic division and discord to secure electoral victory, arguing that the government lacks a credible record of accomplishments ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gajigo-accuses-barrow-government-of-fomenting-ethnic-division-to-win-election/",
-      "publishedAt": "2026-11-29T20:26:21.000Z",
-      "collectedAt": "2026-11-30T03:17:15.214Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -619,7 +619,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-11T23:12:33.927Z",
+      "collectedAt": "2026-12-12T14:32:06.175Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -635,7 +635,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-11T23:13:33.127Z",
+    "generatedAt": "2026-12-12T14:32:11.762Z",
     "count": 27
   }
 }
