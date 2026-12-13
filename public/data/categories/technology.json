@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "6a75cb373f411009",
+      "title": "Gitteh Says Emergence of Bensouda and Gibba Is a Wake-Up Call for NPP",
+      "summary": "By Fatou Sillah Ahmad Gitteh, Special Adviser to the Minister of Digital Economy and a senior member of the National People’s Party (NPP), has described the emergence of Talib Ahmed Bensouda and Almameh Gibba as a wake-up call for the governing party, urging it to pay closer a...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gitteh-says-emergence-of-bensouda-and-gibba-is-a-wake-up-call-for-npp/",
+      "publishedAt": "2026-12-12T17:55:22.000Z",
+      "collectedAt": "2026-12-13T06:20:52.243Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "41aee8d11324aca8",
       "title": "Mballow Attributes Barrow’s Narrow Victory to Low Voter Turnout, Not Rejection",
       "summary": "By Seedy Jobe Presidential Adviser Saikou Mballow has attributed President Adama Barrow’s narrow victory in the December 5 presidential election to low voter turnout, rejecting suggestions that the results reflected a decline in public support for the incumbent. Speaking on Ke...",
@@ -368,7 +393,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-12T14:32:11.762Z",
-    "count": 15
+    "generatedAt": "2026-12-13T06:20:56.287Z",
+    "count": 16
   }
 }
