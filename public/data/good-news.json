@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "175eb3ca4a6d8444",
+      "title": "Gambian Actor Musa Darboe Junior Launches Film Promoting National Unity",
+      "summary": "By Dawda Baldeh Award-winning Gambian Nollywood actor Musa Darboe Junior has premiered a new film aimed at challenging tribal divisions and promoting national unity, in a production being seen as a landmark moment for Gambian storytelling. The film, Kano Sifatangfanso, was rel...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambian-actor-musa-darboe-junior-launches-film-promoting-national-unity/",
+      "publishedAt": "2026-12-13T11:53:05.000Z",
+      "collectedAt": "2026-12-13T23:40:13.252Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "923e7599d763a6ae",
       "title": "Farmers’ Union Welcomes D40 Groundnut Price, Calls for Smooth 2026–2027 Trade Season",
       "summary": "By Seedy Jobe The National Farmers Union (NFU) of The Gambia has commended President Adama Barrow and his administration for setting the groundnut producer price at D40 per kilogram, equivalent to D40,000 per tonne, for the 2026–2027 groundnut trade season. In a statement sign...",
@@ -525,7 +549,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-13T06:20:42.822Z",
+      "collectedAt": "2026-12-13T23:40:13.094Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -541,7 +565,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-13T06:20:56.287Z",
-    "count": 23
+    "generatedAt": "2026-12-13T23:40:19.468Z",
+    "count": 24
   }
 }

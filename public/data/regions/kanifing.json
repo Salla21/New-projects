@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "aa630481f0da871b",
+      "title": "“Gambia, Hope Is Alive”: Darboe Tells Young Supporters at Pipeline Gathering",
+      "summary": "ANM Ousainu Darboe, UDP Leader By Seedy Jobe One week after the United Democratic Party’s (UDP) electoral defeat to President Adama Barrow, thousands of young supporters gathered at the Pipeline residence of party leader ANM Ousainu Darboe on Saturday for a Gen Z-led appreciat...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gambia-hope-is-alive-darboe-tells-young-supporters-at-pipeline-gathering/",
+      "publishedAt": "2026-12-13T19:48:56.000Z",
+      "collectedAt": "2026-12-13T23:40:15.335Z",
+      "region": "kanifing",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "7b424b2507cd27cc",
       "title": "Darboe Closes Campaign in Bakau, Urges Voters to Choose Service Over Self-Enrichment",
       "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led alliance, concluded his nationwide campaign in Bakau with an appeal to Gambians to elect a leader committed to public service rather than personal enrichment. Addressing thousands of supporters at ...",
@@ -104,7 +129,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/does-bakau-have-a-nde-beach-mysterious-sign-sparks-curiosity/",
       "publishedAt": "2026-11-25T08:31:56.000Z",
-      "collectedAt": "2026-12-13T06:20:42.822Z",
+      "collectedAt": "2026-12-13T23:40:13.094Z",
       "region": "kanifing",
       "categories": [],
       "contentType": "article",
@@ -118,7 +143,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-13T06:20:56.287Z",
-    "count": 5
+    "generatedAt": "2026-12-13T23:40:19.468Z",
+    "count": 6
   }
 }
