@@ -1,6 +1,75 @@
 {
   "items": [
     {
+      "id": "aa330ddfa17e7105",
+      "title": "Made in The Gambia Initiative Generates D29 Million in Sales for Local Entrepreneurs",
+      "summary": "By Dawda Baldeh The dream of building a successful business often begins with a good idea, but for many young Gambian entrepreneurs, finding a market for their products remains one of the biggest challenges. Through its Made in The Gambia Initiative, Njie Charakh World Market ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/made-in-the-gambia-initiative-generates-d29-million-in-sales-for-local-entrepreneurs/",
+      "publishedAt": "2026-12-14T13:23:35.000Z",
+      "collectedAt": "2026-12-14T13:39:37.771Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "829b92b70192318b",
+      "title": "President Barrow Participates in 70th ECOWAS Summit as Leaders Push for Cohesion, Collective Security and ECO Launch in 2027",
+      "summary": "His Excellency President Adama Barrow participated in the 70th Ordinary Session of the ECOWAS Authority of Heads of State and Government in Abuja over the weekend. The Summit, chaired by His Excellency President Bassirou Diomaye Faye of Senegal, Chair of the ECOWAS Authority, ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/president-barrow-participates-in-70th-ecowas-summit-as-leaders-push-for-cohesion-collective-security-and-eco-launch-in-2027/",
+      "publishedAt": "2026-12-14T11:54:09.000Z",
+      "collectedAt": "2026-12-14T13:39:37.771Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4d6ba396bf9d58dc",
+      "title": "Gambia’s Turnout Mystery… Why voter participation rises after general registration but falls after supplementary registration",
+      "summary": "By Marr Nyang, Founder & Executive Director, Gambia Participates The Gambia has a history of strong voter participation, particularly in presidential elections. The country recorded 90 per cent turnout in 2001, 83 per cent in 2011 and 89 per cent in 2021. However, an emerging ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambias-turnout-mystery-why-voter-participation-rises-after-general-registration-but-falls-after-supplementary-registration/",
+      "publishedAt": "2026-12-14T10:31:52.000Z",
+      "collectedAt": "2026-12-14T13:39:37.771Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8a36cd9f8c560669",
       "title": "‘To Be Silent Is a Disaster’: Imam Fatty Urges Barrow Government to Listen to Majority Who Did Not Vote for Him",
       "summary": "Imam Abdoulie Fatty By Seedy Jobe Prominent Islamic scholar Sheikh Abdoulie Fatty has urged President Adama Barrow and his administration to address the grievances of the more than 60 percent of voters who did not support him in the recent presidential election, warning that i...",
@@ -2281,81 +2350,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "a0bdec4fa5322f6d",
-      "title": "Barrow Pledges Road Construction in Faraba Banta If Re-Elected",
-      "summary": "By Makutu Manneh President Adama Barrow has pledged to construct roads in Faraba Banta and improve connectivity between communities in Kombo East if he secures a third term in the December 5 presidential election. Speaking at a campaign rally in Faraba Banta, in the West Coast...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-pledges-road-construction-in-faraba-banta-if-re-elected/",
-      "publishedAt": "2026-12-01T19:06:51.000Z",
-      "collectedAt": "2026-12-02T05:42:08.964Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "644f22c6140ca8b5",
-      "title": "Dr. Ismaila Ceesay Accuses UDP of Attempting to Disrupt Presidential Election",
-      "summary": "By Fatou Sillah The Minister of Information, Media and Broadcasting Services, Dr. Ismaila Ceesay, has accused the United Democratic Party (UDP) of deliberately attempting to create chaos and instability to prevent the 2026 presidential election from taking place. Speaking on W...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/dr-ismaila-ceesay-accuses-udp-of-attempting-to-disrupt-presidential-election/",
-      "publishedAt": "2026-12-01T15:51:34.000Z",
-      "collectedAt": "2026-12-02T05:42:08.964Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "d3d5bad315cac142",
-      "title": "Darboe Holds IGP Responsible for Police Conduct During Brikama Clashes",
-      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has held the Inspector General of Police (IGP) responsible for the violence that erupted in Brikama following clashes between supporters of the National People’s Party (NPP) and the UDP-l...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-holds-igp-responsible-for-police-conduct-during-brikama-clashes/",
-      "publishedAt": "2026-12-01T15:06:10.000Z",
-      "collectedAt": "2026-12-02T05:42:08.964Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-13T23:40:19.468Z",
+    "generatedAt": "2026-12-14T13:39:45.944Z",
     "count": 100
   }
 }

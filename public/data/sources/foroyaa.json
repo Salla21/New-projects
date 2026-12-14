@@ -185,54 +185,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "aa20104fa7fcc1c8",
-      "title": "Judge Sentences Alieu Ceesay’s Killer to Death by Hanging",
-      "summary": "By Mariama Marong The Banjul High Court has sentenced Ebrima Daffeh to death by hanging after finding him guilty of murdering Alieu Ceesay in Tujereng, Kombo South, on June 2, 2024. Alieu Ceesay is a native of Banyaka, who was killed in Tujereng.  Justice S.K. Jobarteh ruled t...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/judge-sentences-alieu-ceesays-killer-to-death-by-hanging/",
-      "publishedAt": "2026-12-01T12:50:22.000Z",
-      "collectedAt": "2026-12-03T06:53:52.658Z",
-      "region": "banjul",
-      "categories": [],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "3b2ddc11766f039d",
-      "title": "Bar Association Defends Lawyers’ Supreme Court Visit, Denies Protest Plan",
-      "summary": "By Mariama Marong Gambia Bar Association President Lawyer Neneh Cham has denied allegations that lawyers intended to disrupt or boycott Supreme Court proceedings, saying they attended to observe the opening session and follow established tradition. Speaking to journalists afte...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/bar-association-defends-lawyers-supreme-court-visit-denies-protest-plan/",
-      "publishedAt": "2026-12-01T12:46:46.000Z",
-      "collectedAt": "2026-12-03T06:53:52.658Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-13T23:40:19.468Z",
-    "count": 10
+    "generatedAt": "2026-12-14T13:39:45.944Z",
+    "count": 8
   }
 }

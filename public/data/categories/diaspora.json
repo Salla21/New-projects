@@ -489,35 +489,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "1daaa920f9e948e2",
-      "title": "Dr. Isatou Touray Urges Gambian Youth to Shun Irregular Migration, Pledges Better Opportunities",
-      "summary": "By Fatou Sillah Independent presidential candidate and former vice president Dr. Isatou Touray has urged young Gambians to abandon irregular migration, commonly known as the “backway,” promising to create better employment and economic opportunities if elected president. Speak...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/dr-isatou-touray-urges-gambian-youth-to-shun-irregular-migration-pledges-better-opportunities/",
-      "publishedAt": "2026-12-01T10:13:42.000Z",
-      "collectedAt": "2026-12-02T05:42:08.964Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-13T23:40:19.468Z",
-    "count": 21
+    "generatedAt": "2026-12-14T13:39:45.944Z",
+    "count": 20
   }
 }

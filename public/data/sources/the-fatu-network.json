@@ -1,6 +1,75 @@
 {
   "items": [
     {
+      "id": "aa330ddfa17e7105",
+      "title": "Made in The Gambia Initiative Generates D29 Million in Sales for Local Entrepreneurs",
+      "summary": "By Dawda Baldeh The dream of building a successful business often begins with a good idea, but for many young Gambian entrepreneurs, finding a market for their products remains one of the biggest challenges. Through its Made in The Gambia Initiative, Njie Charakh World Market ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/made-in-the-gambia-initiative-generates-d29-million-in-sales-for-local-entrepreneurs/",
+      "publishedAt": "2026-12-14T13:23:35.000Z",
+      "collectedAt": "2026-12-14T13:39:37.771Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "829b92b70192318b",
+      "title": "President Barrow Participates in 70th ECOWAS Summit as Leaders Push for Cohesion, Collective Security and ECO Launch in 2027",
+      "summary": "His Excellency President Adama Barrow participated in the 70th Ordinary Session of the ECOWAS Authority of Heads of State and Government in Abuja over the weekend. The Summit, chaired by His Excellency President Bassirou Diomaye Faye of Senegal, Chair of the ECOWAS Authority, ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/president-barrow-participates-in-70th-ecowas-summit-as-leaders-push-for-cohesion-collective-security-and-eco-launch-in-2027/",
+      "publishedAt": "2026-12-14T11:54:09.000Z",
+      "collectedAt": "2026-12-14T13:39:37.771Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4d6ba396bf9d58dc",
+      "title": "Gambia’s Turnout Mystery… Why voter participation rises after general registration but falls after supplementary registration",
+      "summary": "By Marr Nyang, Founder & Executive Director, Gambia Participates The Gambia has a history of strong voter participation, particularly in presidential elections. The country recorded 90 per cent turnout in 2001, 83 per cent in 2011 and 89 per cent in 2021. However, an emerging ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambias-turnout-mystery-why-voter-participation-rises-after-general-registration-but-falls-after-supplementary-registration/",
+      "publishedAt": "2026-12-14T10:31:52.000Z",
+      "collectedAt": "2026-12-14T13:39:37.771Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "175eb3ca4a6d8444",
       "title": "Gambian Actor Musa Darboe Junior Launches Film Promoting National Unity",
       "summary": "By Dawda Baldeh Award-winning Gambian Nollywood actor Musa Darboe Junior has premiered a new film aimed at challenging tribal divisions and promoting national unity, in a production being seen as a landmark moment for Gambian storytelling. The film, Kano Sifatangfanso, was rel...",
@@ -343,58 +412,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "1b8863c6c37ae2a2",
-      "title": "IEC, Moral Guarantors describe Brikama violence as breach of Peace Pact",
-      "summary": "Published by: The Fatu Network The Independent Electoral Commission (IEC), Moral Guarantors and International IDEA have described the violent confrontation between supporters of the National People’s Party (NPP) and the United Democratic Party (UDP) in Brikama as a breach of t...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/iec-moral-guarantors-describe-brikama-violence-as-breach-of-peace-pact/",
-      "publishedAt": "2026-12-01T13:54:01.000Z",
-      "collectedAt": "2026-12-02T05:42:06.398Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "502c90934249ce65",
-      "title": "UNITE pledges affordable housing and vows to “restore trust in governance” as Bensouda tours Kombo",
-      "summary": "Written by: Dawda Baldeh The UNITE party, operating under the Coalition 2026 banner and led by presidential flagbearer Talib Ahmed Bensouda, has intensified its grassroots campaign across the Kombo districts of the West Coast Region and the Kanifing Municipality. Following his...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/unite-pledges-affordable-housing-and-vows-to-restore-trust-in-governance-as-bensouda-tours-kombo/",
-      "publishedAt": "2026-12-01T09:41:16.000Z",
-      "collectedAt": "2026-12-02T05:42:06.398Z",
-      "region": "kanifing",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-13T23:40:19.468Z",
-    "count": 17
+    "generatedAt": "2026-12-14T13:39:45.944Z",
+    "count": 18
   }
 }
