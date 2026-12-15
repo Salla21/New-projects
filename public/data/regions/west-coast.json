@@ -286,31 +286,6 @@
       "status": "published"
     },
     {
-      "id": "d3d5bad315cac142",
-      "title": "Darboe Holds IGP Responsible for Police Conduct During Brikama Clashes",
-      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has held the Inspector General of Police (IGP) responsible for the violence that erupted in Brikama following clashes between supporters of the National People’s Party (NPP) and the UDP-l...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-holds-igp-responsible-for-police-conduct-during-brikama-clashes/",
-      "publishedAt": "2026-12-01T15:06:10.000Z",
-      "collectedAt": "2026-12-02T05:42:08.964Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "7df537de5df55004",
       "title": "D170,000 Gone? Man Says He Paid Father for Marriage That Never Happened",
       "summary": "A father in Kololi has denied receiving more than D170,000 from a young man who wanted…\nThe post D170,000 Gone? Man Says He Paid Father for Marriage That Never Happened appeared first on What's On Gambia.",
@@ -319,7 +294,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/d170000-gone-man-says-he-paid-father-for-marriage-that-never-happened/",
       "publishedAt": "2026-11-04T06:20:12.000Z",
-      "collectedAt": "2026-12-14T13:39:37.670Z",
+      "collectedAt": "2026-12-15T11:19:06.595Z",
       "region": "west-coast",
       "categories": [],
       "contentType": "article",
@@ -333,7 +308,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-14T13:39:45.944Z",
-    "count": 14
+    "generatedAt": "2026-12-15T11:19:15.224Z",
+    "count": 13
   }
 }

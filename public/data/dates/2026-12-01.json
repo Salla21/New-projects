@@ -22,81 +22,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "a0bdec4fa5322f6d",
-      "title": "Barrow Pledges Road Construction in Faraba Banta If Re-Elected",
-      "summary": "By Makutu Manneh President Adama Barrow has pledged to construct roads in Faraba Banta and improve connectivity between communities in Kombo East if he secures a third term in the December 5 presidential election. Speaking at a campaign rally in Faraba Banta, in the West Coast...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-pledges-road-construction-in-faraba-banta-if-re-elected/",
-      "publishedAt": "2026-12-01T19:06:51.000Z",
-      "collectedAt": "2026-12-02T05:42:08.964Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "644f22c6140ca8b5",
-      "title": "Dr. Ismaila Ceesay Accuses UDP of Attempting to Disrupt Presidential Election",
-      "summary": "By Fatou Sillah The Minister of Information, Media and Broadcasting Services, Dr. Ismaila Ceesay, has accused the United Democratic Party (UDP) of deliberately attempting to create chaos and instability to prevent the 2026 presidential election from taking place. Speaking on W...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/dr-ismaila-ceesay-accuses-udp-of-attempting-to-disrupt-presidential-election/",
-      "publishedAt": "2026-12-01T15:51:34.000Z",
-      "collectedAt": "2026-12-02T05:42:08.964Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "d3d5bad315cac142",
-      "title": "Darboe Holds IGP Responsible for Police Conduct During Brikama Clashes",
-      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has held the Inspector General of Police (IGP) responsible for the violence that erupted in Brikama following clashes between supporters of the National People’s Party (NPP) and the UDP-l...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-holds-igp-responsible-for-police-conduct-during-brikama-clashes/",
-      "publishedAt": "2026-12-01T15:06:10.000Z",
-      "collectedAt": "2026-12-02T05:42:08.964Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-14T13:39:45.944Z",
-    "count": 4
+    "generatedAt": "2026-12-15T11:19:15.224Z",
+    "count": 1
   }
 }

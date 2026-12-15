@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "d08d943aa453a58b",
+      "title": "Diomaye bypasses Sonko-led Parliament again, forces through 2027 budget",
+      "summary": "Published by: The Fatu Network Senegalese President Bassirou Diomaye Faye on Monday enacted the country’s 2027 national budget by decree, bypassing the National Assembly led by his former ally, Ousmane Sonko, after lawmakers from Sonko’s PASTEF party rejected the budget last m...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/diomaye-bypasses-sonko-led-parliament-again-forces-through-2027-budget/",
+      "publishedAt": "2026-12-15T10:47:09.000Z",
+      "collectedAt": "2026-12-15T11:19:06.721Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "b4ad215099a7f309",
+      "title": "Illegal timber concealed beneath groundnuts, Forestry Department reveals",
+      "summary": "Published by: The Fatu Network The Department of Forestry has revealed that some truck drivers are exploiting the ongoing groundnut trade season to illegally transport logs and timber from the provinces to the Kombos, concealing them beneath loads of groundnuts. According to t...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/illegal-timber-concealed-beneath-groundnuts-forestry-department-reveals/",
+      "publishedAt": "2026-12-14T18:29:29.000Z",
+      "collectedAt": "2026-12-15T11:19:06.721Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "d995422741cc498d",
+      "title": "We are not moving at the same place: A call for healing, unity and responsible leadership",
+      "summary": "OPINION By Mariame Cisse Many people are saying, “The election has passed. Let’s move forward.” And I agree. We must find a way to move forward together. But I wish moving forward were that simple for everyone. The truth is, we are not all in the same place emotionally. Some p...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/we-are-not-moving-at-the-same-place-a-call-for-healing-unity-and-responsible-leadership/",
+      "publishedAt": "2026-12-14T14:44:39.000Z",
+      "collectedAt": "2026-12-15T11:19:06.721Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "aa330ddfa17e7105",
       "title": "Made in The Gambia Initiative Generates D29 Million in Sales for Local Entrepreneurs",
       "summary": "By Dawda Baldeh The dream of building a successful business often begins with a good idea, but for many young Gambian entrepreneurs, finding a market for their products remains one of the biggest challenges. Through its Made in The Gambia Initiative, Njie Charakh World Market ...",
@@ -415,7 +485,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-14T13:39:45.944Z",
-    "count": 18
+    "generatedAt": "2026-12-15T11:19:15.224Z",
+    "count": 21
   }
 }
