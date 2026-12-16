@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "b3b9b0f4e3cf728b",
+      "title": "Gambian-born Ebrima Tunkara named among FIFA’s 10 standout stars of the U-17 World Cup",
+      "summary": "Published by: The Fatu Network FIFA on Monday named 16-year-old Gambian-born Barcelona wonderkid Ebrima Tunkara among ten players who impressed at the 2026 FIFA U-17 World Cup in Qatar. The attacking midfielder registered six goals and one assist in seven matches for Spain, fi...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambian-born-ebrima-tunkara-named-among-fifas-10-standout-stars-of-the-u-17-world-cup/",
+      "publishedAt": "2026-12-15T13:06:23.000Z",
+      "collectedAt": "2026-12-16T05:50:43.450Z",
+      "region": "banjul",
+      "categories": [
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "6fdd818b61385ded",
       "title": "Baluwo and GFF Renew Four-Year Partnership to Support Gambian Domestic Football",
       "summary": "By Makutu Manneh Baluwo and the Gambia Football Federation (GFF) on Wednesday, December 2, 2026, renewed their partnership for another four years, reaffirming their commitment to the development of domestic football, particularly the men’s First Division League. Speaking at th...",
@@ -26,7 +49,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-15T11:19:15.224Z",
-    "count": 1
+    "generatedAt": "2026-12-16T05:50:51.925Z",
+    "count": 2
   }
 }

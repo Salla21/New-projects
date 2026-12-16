@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "76644b0c8e139206",
+      "title": "Musa Darboe Junior Makes History with Latest Movie, “Kano Sifatang Fanso”",
+      "summary": "Award-winning Gambian Nollywood actor Musa Darboe Junior has released his latest movie, KANO SIFATANGFANSO, on his…\nThe post Musa Darboe Junior Makes History with Latest Movie, “Kano Sifatang Fanso” appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/musa-darboe-junior-makes-history-with-latest-movie-kano-sifatang-fanso/",
+      "publishedAt": "2026-12-16T04:46:28.000Z",
+      "collectedAt": "2026-12-16T05:50:43.313Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Eddy Jatta",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "aa630481f0da871b",
       "title": "“Gambia, Hope Is Alive”: Darboe Tells Young Supporters at Pipeline Gathering",
       "summary": "ANM Ousainu Darboe, UDP Leader By Seedy Jobe One week after the United Democratic Party’s (UDP) electoral defeat to President Adama Barrow, thousands of young supporters gathered at the Pipeline residence of party leader ANM Ousainu Darboe on Saturday for a Gen Z-led appreciat...",
@@ -439,35 +463,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "5c5bae2f87db29b3",
-      "title": "Darboe Pledges Security, Markets and Cold Storage Facilities for Women Farmers",
-      "summary": "ANM Ousainu Darboe By Seedy Jobe The presidential candidate of the United Democratic Party (UDP)-led Gambia First Coalition (GFC), ANM Ousainu Darboe, has pledged to improve security, expand market access and provide cold storage facilities for women farmers if elected preside...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-pledges-security-markets-and-cold-storage-facilities-for-women-farmers/",
-      "publishedAt": "2026-12-02T00:32:41.000Z",
-      "collectedAt": "2026-12-02T05:42:08.964Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-15T11:19:15.224Z",
+    "generatedAt": "2026-12-16T05:50:51.925Z",
     "count": 19
   }
 }
