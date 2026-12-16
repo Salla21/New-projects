@@ -72,29 +72,6 @@
       "status": "published"
     },
     {
-      "id": "ddf79ea2352a0a7f",
-      "title": "Trust Bank Donates D200,000 Worth of Equipment to Kanifing General Hospital",
-      "summary": "By Makutu Manneh Trust Bank PLC has donated medical and office equipment valued at D200,000 to Kanifing General Hospital as part of its 2026 corporate social responsibility programme, reinforcing its commitment to strengthening healthcare delivery in The Gambia. The donation, ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trust-bank-donates-d200000-worth-of-equipment-to-kanifing-general-hospital/",
-      "publishedAt": "2026-12-03T01:18:40.000Z",
-      "collectedAt": "2026-12-03T06:53:55.947Z",
-      "region": "kanifing",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "5262e807ca0ba51c",
       "title": "Does Bakau Have a N*de Beach? Mysterious Sign Sparks Curiosity",
       "summary": "A mysterious sign spotted in Cape Point, Bakau, has raised eyebrows and sparked speculation over whether…\nThe post Does Bakau Have a N*de Beach? Mysterious Sign Sparks Curiosity appeared first on What's On Gambia.",
@@ -103,7 +80,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/does-bakau-have-a-nde-beach-mysterious-sign-sparks-curiosity/",
       "publishedAt": "2026-11-25T08:31:56.000Z",
-      "collectedAt": "2026-12-16T05:50:43.313Z",
+      "collectedAt": "2026-12-16T17:00:07.798Z",
       "region": "kanifing",
       "categories": [],
       "contentType": "article",
@@ -117,7 +94,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-16T05:50:51.925Z",
-    "count": 5
+    "generatedAt": "2026-12-16T17:00:25.030Z",
+    "count": 4
   }
 }

@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "22aca8bd1926d41d",
+      "title": "ECOWAS calls for implementation of ECOMIG withdrawal following Barrow’s appeal",
+      "summary": "Published by: The Fatu Network ECOWAS leaders have called for the implementation of the exit strategy of the ECOWAS Mission in The Gambia (ECOMIG), following President Adama Barrow’s call for a “carefully coordinated, gradual, and conditions-based transition” of the mission at...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/ecowas-calls-for-implementation-of-ecomig-withdrawal-following-barrows-appeal/",
+      "publishedAt": "2026-12-16T12:35:00.000Z",
+      "collectedAt": "2026-12-16T17:00:07.908Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e4f5b80365a6e8e7",
       "title": "KMC Holds General Council Meeting – Confirms Acting Mayor and Elects New Deputy Mayor",
       "summary": "The General Council of the Kanifing Municipal Council (KMC) convened a meeting today, Tuesday, 15 December 2026, at the Council Chambers to deliberate on the following agenda items: In accordance with the provisions of the Local Government Act, members formally confirmed Madam...",
@@ -552,99 +575,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "9b5e6e210c8b2f64",
-      "title": "SOCIAL SECURITY AND HOUSING FINANCE CORPORATION (SSHFC)",
-      "summary": "KNOW YOUR STATUS. SECURE YOUR FUTURE! Are you registered with the Social Security and Housing Finance Corporation (SSHFC)? Do you know your current registration status? SSHFC encourages all employers, employees and members of the public to verify their registration details and...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/social-security-and-housing-finance-corporation-sshfc-2/",
-      "publishedAt": "2026-12-03T12:28:04.000Z",
-      "collectedAt": "2026-12-04T06:53:27.568Z",
-      "region": "banjul",
-      "categories": [],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "90090b56696e67d5",
-      "title": "SSHFC: Invitation to Quote for the Printing and Supply of Branded Promotional Items",
-      "summary": "The Social Security and Housing Finance Corporation (SSHFC) invites eligible and qualified suppliers to submit quotations for the printing and supply of branded wall calendars, table calendars, notepads, ballpoint pens, diary books and polo T-shirts. 1. Request for Quotations ...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/sshfc-invitation-to-quote-for-the-printing-and-supply-of-branded-promotional-items/",
-      "publishedAt": "2026-12-03T12:26:57.000Z",
-      "collectedAt": "2026-12-04T06:53:27.568Z",
-      "region": "banjul",
-      "categories": [],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "a549acbce2bd8ec9",
-      "title": "SIS Denies Links to Brikama SSP Incident",
-      "summary": "The State Intelligence Service (SIS) has categorically denied allegations by United Democratic Party (UDP) leader Ousainou Darboe linking its officers to an incident at the Brikama Police Station (SSP), describing the claims as unfounded. In a statement issued on Wednesday, th...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/sis-denies-links-to-brikama-ssp-incident/",
-      "publishedAt": "2026-12-02T21:27:22.000Z",
-      "collectedAt": "2026-12-03T06:53:53.103Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "83ea275713c2f825",
-      "title": "Information Minister accuses BAC chairman of masterminding Brikama SSP incident",
-      "summary": "Written by: Mama A. Touray The Minister of Information, Media and Broadcasting Services, Dr Ismaila Ceesay, has accused the chairman of the Brikama Area Council (BAC), Yankuba Darboe, of masterminding the incident at SSP in Brikama on Monday night. Dr Ceesay made the allegatio...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/information-minister-accuses-bac-chairman-of-masterminding-brikama-ssp-incident/",
-      "publishedAt": "2026-12-02T15:05:18.000Z",
-      "collectedAt": "2026-12-03T06:53:53.103Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-16T05:50:51.925Z",
-    "count": 28
+    "generatedAt": "2026-12-16T17:00:25.030Z",
+    "count": 25
   }
 }

@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "184b0c91a75b2d06",
+      "title": "Gambia Police Raise Alarm Over Minors’ Involvement in Gang-Related Crime",
+      "summary": "By Makutu Manneh The Gambia Police Force (GPF) has expressed concern over the reported involvement of minors in gang-related criminal activities, urging parents and guardians to exercise greater supervision over their children, particularly at night. The warning follows the ar...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gambia-police-raise-alarm-over-minors-involvement-in-gang-related-crime/",
+      "publishedAt": "2026-12-16T16:33:31.000Z",
+      "collectedAt": "2026-12-16T17:00:20.898Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "48c24b33d6fa9df2",
       "title": "Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party",
       "summary": "Semesters currently spending their holidays in the country are reportedly set to get an opportunity to…\nThe post Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party appeared first on What's On Gambia.",
@@ -985,197 +1008,6 @@
       "status": "published"
     },
     {
-      "id": "6fdd818b61385ded",
-      "title": "Baluwo and GFF Renew Four-Year Partnership to Support Gambian Domestic Football",
-      "summary": "By Makutu Manneh Baluwo and the Gambia Football Federation (GFF) on Wednesday, December 2, 2026, renewed their partnership for another four years, reaffirming their commitment to the development of domestic football, particularly the men’s First Division League. Speaking at th...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/baluwo-and-gff-renew-four-year-partnership-to-support-gambian-domestic-football/",
-      "publishedAt": "2026-12-03T01:40:49.000Z",
-      "collectedAt": "2026-12-03T06:53:55.947Z",
-      "region": "banjul",
-      "categories": [
-        "business",
-        "sports"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "a027cef539780bb2",
-      "title": "UNITE’s Yusupha Sey Pledges D1 Million for Community Development in Old Yundum",
-      "summary": "By Fatou Sillah Yusupha Sey, Deputy Foreign Secretary of UNITE Party, has pledged D1 million to support community development initiatives in Old Yundum, saying the funds will be made available within weeks. In an interview with Kerr Fatou, Sey described the pledge as a persona...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/unites-yusupha-sey-pledges-d1-million-for-community-development-in-old-yundum/",
-      "publishedAt": "2026-12-03T01:36:03.000Z",
-      "collectedAt": "2026-12-03T06:53:55.947Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "a6234d29b9c7f32f",
-      "title": "Trust Bank Concludes 2026 Health Tour With D300,000 Donation to EFSTH Dialysis Unit",
-      "summary": "By Makutu Manneh Trust Bank PLC has concluded its 2026 Corporate Social Responsibility (CSR) Health Tour with a donation of specialised medical equipment worth D300,000 to the Haemodialysis Unit of the Edward Francis Small Teaching Hospital (EFSTH) in Banjul. The donation, whi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trust-bank-concludes-2026-health-tour-with-d300000-donation-to-efsth-dialysis-unit/",
-      "publishedAt": "2026-12-03T01:27:46.000Z",
-      "collectedAt": "2026-12-03T06:53:55.947Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "ddf79ea2352a0a7f",
-      "title": "Trust Bank Donates D200,000 Worth of Equipment to Kanifing General Hospital",
-      "summary": "By Makutu Manneh Trust Bank PLC has donated medical and office equipment valued at D200,000 to Kanifing General Hospital as part of its 2026 corporate social responsibility programme, reinforcing its commitment to strengthening healthcare delivery in The Gambia. The donation, ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trust-bank-donates-d200000-worth-of-equipment-to-kanifing-general-hospital/",
-      "publishedAt": "2026-12-03T01:18:40.000Z",
-      "collectedAt": "2026-12-03T06:53:55.947Z",
-      "region": "kanifing",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "0985d47f457dae39",
-      "title": "Gibba Vows to Rid The Gambia of Drugs Within One Year, Alleges Government Officials’ Involvement in Drug Trade",
-      "summary": "By Seedy Jobe Almameh Gibba, the presidential candidate of the No-To Alliance Movement, has pledged to rid The Gambia of illicit drugs within one year if elected, alleging that senior government officials are involved in the drug trade. Speaking at a campaign meeting at Buffer...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gibba-vows-to-rid-the-gambia-of-drugs-within-one-year-alleges-government-officials-involvement-in-drug-trade/",
-      "publishedAt": "2026-12-03T01:14:28.000Z",
-      "collectedAt": "2026-12-03T06:53:55.947Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4f21368af6e98f1a",
-      "title": "Darbo Accuses Barrow Government of Land Grabbing, Urges Sukuta Residents to Back Team Gambia",
-      "summary": "By Makutu Manneh Lamin J. Darbo, the presidential candidate of the Team Gambia Grand Coalition, has urged residents of Sukuta to support his coalition in the December 5 presidential election, accusing the Barrow administration of acquiring community lands for private interests...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darbo-accuses-barrow-government-of-land-grabbing-urges-sukuta-residents-to-back-team-gambia/",
-      "publishedAt": "2026-12-02T13:42:00.000Z",
-      "collectedAt": "2026-12-03T06:53:55.947Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "335ca904c1629c25",
-      "title": "Darboe Urges Lamin Babylon Supporters to Safeguard Votes, Reject Vote Buying and Violence",
-      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led Alliance, has urged supporters in Lamin Babylon to focus on safeguarding their votes, resisting attempts at vote buying and maintaining peace ahead of Saturday’s presidential election. Speaking at ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-urges-lamin-babylon-supporters-to-safeguard-votes-reject-vote-buying-and-violence/",
-      "publishedAt": "2026-12-02T12:47:56.000Z",
-      "collectedAt": "2026-12-03T06:53:55.947Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "6a40b933915280b9",
-      "title": "Four ECOWAS Countries Present Reports to ECOWAS Parliament",
-      "summary": "By Kebba AF Touray, reporting from the ECOWAS Parliament in Abuja Delegations from Sierra Leone, Benin, Cabo Verde and Côte d’Ivoire presented reports on their countries’ economic and social conditions to the ECOWAS Parliament on Tuesday, 1 December. The presentations were mad...",
-      "sourceId": "foroyaa",
-      "sourceName": "Foroyaa",
-      "sourceUrl": "https://foroyaa.net/feed/",
-      "originalUrl": "https://foroyaa.net/four-ecowas-countries-present-reports-to-ecowas-parliament/",
-      "publishedAt": "2026-12-02T12:09:00.000Z",
-      "collectedAt": "2026-12-03T06:53:52.658Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sulayman Bah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -1184,7 +1016,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-16T05:50:43.313Z",
+      "collectedAt": "2026-12-16T17:00:07.798Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1207,7 +1039,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-16T05:50:43.313Z",
+      "collectedAt": "2026-12-16T17:00:07.798Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1223,7 +1055,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-16T05:50:51.925Z",
-    "count": 51
+    "generatedAt": "2026-12-16T17:00:25.030Z",
+    "count": 44
   }
 }

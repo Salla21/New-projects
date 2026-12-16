@@ -1,6 +1,75 @@
 {
   "items": [
     {
+      "id": "4c0321e2df2d22dd",
+      "title": "Sanyang Highlights Achievements, Invites Latrikunda Sabiji Residents to Assess His Record",
+      "summary": "By Seedy Jobe Yaya Menteng Sanyang, the National Assembly Member for Latrikunda Sabiji, has outlined his achievements since leaving his civil engineering career at the Organisation of Islamic Cooperation (OIC) to serve the constituency, inviting residents to assess his perform...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/sanyang-highlights-achievements-invites-latrikunda-sabiji-residents-to-assess-his-record/",
+      "publishedAt": "2026-12-16T16:48:43.000Z",
+      "collectedAt": "2026-12-16T17:00:20.898Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "184b0c91a75b2d06",
+      "title": "Gambia Police Raise Alarm Over Minors’ Involvement in Gang-Related Crime",
+      "summary": "By Makutu Manneh The Gambia Police Force (GPF) has expressed concern over the reported involvement of minors in gang-related criminal activities, urging parents and guardians to exercise greater supervision over their children, particularly at night. The warning follows the ar...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gambia-police-raise-alarm-over-minors-involvement-in-gang-related-crime/",
+      "publishedAt": "2026-12-16T16:33:31.000Z",
+      "collectedAt": "2026-12-16T17:00:20.898Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "22aca8bd1926d41d",
+      "title": "ECOWAS calls for implementation of ECOMIG withdrawal following Barrow’s appeal",
+      "summary": "Published by: The Fatu Network ECOWAS leaders have called for the implementation of the exit strategy of the ECOWAS Mission in The Gambia (ECOMIG), following President Adama Barrow’s call for a “carefully coordinated, gradual, and conditions-based transition” of the mission at...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/ecowas-calls-for-implementation-of-ecomig-withdrawal-following-barrows-appeal/",
+      "publishedAt": "2026-12-16T12:35:00.000Z",
+      "collectedAt": "2026-12-16T17:00:07.908Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "48c24b33d6fa9df2",
       "title": "Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party",
       "summary": "Semesters currently spending their holidays in the country are reportedly set to get an opportunity to…\nThe post Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party appeared first on What's On Gambia.",
@@ -95,7 +164,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-16T05:50:51.925Z",
-    "count": 4
+    "generatedAt": "2026-12-16T17:00:25.030Z",
+    "count": 7
   }
 }
