@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "8ce5efcc19cd1f33",
+      "title": "SENEGAL INVESTIGATES 37 BILLION CFA FRANC SCANDAL OVER RURAL ELECTRICITY PROJECT",
+      "summary": "Written by: Seringe S.T. Touray Senegalese authorities have expanded investigations into the suspected misuse of 37 billion CFA francs (approximately US$60 million or D4.4 billion) intended to provide electricity to rural communities across the country. The money was paid in a...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/senegal-investigates-37-billion-cfa-franc-scandal-over-rural-electricity-project/",
+      "publishedAt": "2026-12-16T21:32:03.000Z",
+      "collectedAt": "2026-12-16T23:56:44.526Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "22aca8bd1926d41d",
       "title": "ECOWAS calls for implementation of ECOMIG withdrawal following Barrow’s appeal",
       "summary": "Published by: The Fatu Network ECOWAS leaders have called for the implementation of the exit strategy of the ECOWAS Mission in The Gambia (ECOMIG), following President Adama Barrow’s call for a “carefully coordinated, gradual, and conditions-based transition” of the mission at...",
@@ -578,7 +601,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-16T17:00:25.030Z",
-    "count": 25
+    "generatedAt": "2026-12-16T23:56:53.634Z",
+    "count": 26
   }
 }

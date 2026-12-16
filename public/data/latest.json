@@ -1,6 +1,101 @@
 {
   "items": [
     {
+      "id": "8ce5efcc19cd1f33",
+      "title": "SENEGAL INVESTIGATES 37 BILLION CFA FRANC SCANDAL OVER RURAL ELECTRICITY PROJECT",
+      "summary": "Written by: Seringe S.T. Touray Senegalese authorities have expanded investigations into the suspected misuse of 37 billion CFA francs (approximately US$60 million or D4.4 billion) intended to provide electricity to rural communities across the country. The money was paid in a...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/senegal-investigates-37-billion-cfa-franc-scandal-over-rural-electricity-project/",
+      "publishedAt": "2026-12-16T21:32:03.000Z",
+      "collectedAt": "2026-12-16T23:56:44.526Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1d56eefd68dd4e44",
+      "title": "GDC to Contest Parliamentary and Local Government Elections Despite Alliance With NPP",
+      "summary": "By Fatou Sillah The Gambia Democratic Congress (GDC) will contest the upcoming parliamentary and local government elections despite its alliance with the governing National People’s Party (NPP), the party’s press secretary, Sheikhna Faal, has said, underscoring its intention t...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gdc-to-contest-parliamentary-and-local-government-elections-despite-alliance-with-npp/",
+      "publishedAt": "2026-12-16T21:01:50.000Z",
+      "collectedAt": "2026-12-16T23:56:49.528Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "8f88e505a6e9bbcb",
+      "title": "Trade Ministry Warns Against Unlicensed Recruitment Agency Over D85,000 Job Fees",
+      "summary": "By Makutu Manneh The Ministry of Trade, Industry, Regional Integration, and Employment has warned the public against dealing with TODÉ Recruitment Agency Company Ltd. Gambia, accusing the company of operating without a license, unlawfully demanding money from job seekers and u...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/trade-ministry-warns-against-unlicensed-recruitment-agency-over-d85000-job-fees/",
+      "publishedAt": "2026-12-16T18:45:31.000Z",
+      "collectedAt": "2026-12-16T23:56:49.528Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "e4e9737e598e9d5a",
+      "title": "Darboe Praises Si-Kunda’s Political Resilience, Urges Jarra West to Support Change in Jarra Central",
+      "summary": "By Seedy Jobe The Secretary General and leader of the United Democratic Party (UDP), ANM Ousainu Darboe, has commended the people of Si-Kunda for their longstanding loyalty to the party, urging supporters in Jarra West to extend their political mobilization efforts to neighbor...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-praises-si-kundas-political-resilience-urges-jarra-west-to-support-change-in-jarra-central/",
+      "publishedAt": "2026-12-16T17:00:53.000Z",
+      "collectedAt": "2026-12-16T23:56:49.528Z",
+      "region": "lower-river",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4c0321e2df2d22dd",
       "title": "Sanyang Highlights Achievements, Invites Latrikunda Sabiji Residents to Assess His Record",
       "summary": "By Seedy Jobe Yaya Menteng Sanyang, the National Assembly Member for Latrikunda Sabiji, has outlined his achievements since leaving his civil engineering career at the Organisation of Islamic Cooperation (OIC) to serve the constituency, inviting residents to assess his perform...",
@@ -2248,105 +2343,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "f4ea64ece1ed04df",
-      "title": "Team Gambia’s Lamin J. Darboe Dismisses Claims of Wasted Votes, Expresses Confidence in Electoral Victory",
-      "summary": "By Makutu Manneh Lamin J. Darboe, the presidential candidate of Team Gambia Grand Coalition, has dismissed claims that voting for the coalition amounts to wasting votes, expressing confidence that Gambians will elect him in Saturday’s presidential election. Speaking at a campa...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/team-gambias-lamin-j-darboe-dismisses-claims-of-wasted-votes-expresses-confidence-in-electoral-victory/",
-      "publishedAt": "2026-12-04T02:23:04.000Z",
-      "collectedAt": "2026-12-04T06:53:28.626Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "df27479fc3aa605b",
-      "title": "Bensouda Urges Voters Seeking Change to Reject Other Opposition Parties, Back UNITE",
-      "summary": "By Fatou Sillah Talib Ahmed Bensouda, the presidential candidate of UNITE Party and Coalition 2026, has urged Gambians seeking a change of government in Saturday’s presidential election to rally behind his candidacy rather than support other opposition parties, arguing that UN...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/bensouda-urges-voters-seeking-change-to-reject-other-opposition-parties-back-unite/",
-      "publishedAt": "2026-12-04T02:21:05.000Z",
-      "collectedAt": "2026-12-04T06:53:28.626Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "94fa248f45b52283",
-      "title": "Dr. Isatou Touray Says Barrow Must Leave Office for The Gambia to Achieve Peace",
-      "summary": "By Fatou Sillah Independent presidential candidate and former Vice President Dr. Isatou Touray has called for President Adama Barrow to leave office, arguing that The Gambia needs a change in leadership to achieve lasting peace and advance its development. Speaking on the fina...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/dr-isatou-touray-says-barrow-must-leave-office-for-the-gambia-to-achieve-peace/",
-      "publishedAt": "2026-12-04T02:19:05.000Z",
-      "collectedAt": "2026-12-04T06:53:28.626Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "c349b052a2623c89",
-      "title": "Barrow Says Presidential Election Is a Two-Horse Race With Darboe, Dismisses Votes for Other Candidates as Wasted",
-      "summary": "By Makutu Manneh President Adama Barrow has characterized Saturday’s presidential election as a contest between himself and Ousainou Darboe, leader of the United Democratic Party (UDP), dismissing votes for the remaining candidates as wasted. Speaking at a campaign meeting in ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-says-presidential-election-is-a-two-horse-race-with-darboe-dismisses-votes-for-other-candidates-as-wasted/",
-      "publishedAt": "2026-12-03T16:56:52.000Z",
-      "collectedAt": "2026-12-04T06:53:28.626Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-16T17:00:25.030Z",
+    "generatedAt": "2026-12-16T23:56:53.634Z",
     "count": 100
   }
 }
