@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "38f961560ccb108b",
+      "title": "NHRC Chair Urges Firm Action Against Hate Speech Following Presidential Election",
+      "summary": "By Fatou Sillah Emmanuel Daniel Joof, chairman of the National Human Rights Commission (NHRC), has called on the government and political leaders to take a firm stand against hate speech and inflammatory rhetoric following The Gambia’s 2026 presidential election, urging greate...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/nhrc-chair-urges-firm-action-against-hate-speech-following-presidential-election/",
+      "publishedAt": "2026-12-17T18:55:12.000Z",
+      "collectedAt": "2026-12-17T18:55:38.400Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "6d10ddb23a02aea0",
+      "title": "Darboe Pays Tribute to Supporters After 30 Years, Says Their Patriotism Surpasses His Own",
+      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), paid tribute on Wednesday to those who have stood by him throughout his three decades in politics, saying their patriotism and aspirations for The Gambia surpass his own. Speak...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-pays-tribute-to-supporters-after-30-years-says-their-patriotism-surpasses-his-own/",
+      "publishedAt": "2026-12-17T18:26:01.000Z",
+      "collectedAt": "2026-12-17T18:55:38.400Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8779f2514c45a4ce",
       "title": "US AIR FORCE OFFICER QUITS MILITARY OVER BOMBING OF IRANIAN SCHOOL",
       "summary": "Published by: The Fatu Network A US Air Force officer has become the first known American service member to receive an honourable discharge on moral grounds after applying to leave the military following the outbreak of the US-Israeli war on Iran. “I’m not gonna participate in...",
@@ -89,105 +137,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "8f88e505a6e9bbcb",
-      "title": "Trade Ministry Warns Against Unlicensed Recruitment Agency Over D85,000 Job Fees",
-      "summary": "By Makutu Manneh The Ministry of Trade, Industry, Regional Integration, and Employment has warned the public against dealing with TODÉ Recruitment Agency Company Ltd. Gambia, accusing the company of operating without a license, unlawfully demanding money from job seekers and u...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trade-ministry-warns-against-unlicensed-recruitment-agency-over-d85000-job-fees/",
-      "publishedAt": "2026-12-16T18:45:31.000Z",
-      "collectedAt": "2026-12-16T23:56:49.528Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "e4e9737e598e9d5a",
-      "title": "Darboe Praises Si-Kunda’s Political Resilience, Urges Jarra West to Support Change in Jarra Central",
-      "summary": "By Seedy Jobe The Secretary General and leader of the United Democratic Party (UDP), ANM Ousainu Darboe, has commended the people of Si-Kunda for their longstanding loyalty to the party, urging supporters in Jarra West to extend their political mobilization efforts to neighbor...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-praises-si-kundas-political-resilience-urges-jarra-west-to-support-change-in-jarra-central/",
-      "publishedAt": "2026-12-16T17:00:53.000Z",
-      "collectedAt": "2026-12-16T23:56:49.528Z",
-      "region": "lower-river",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4c0321e2df2d22dd",
-      "title": "Sanyang Highlights Achievements, Invites Latrikunda Sabiji Residents to Assess His Record",
-      "summary": "By Seedy Jobe Yaya Menteng Sanyang, the National Assembly Member for Latrikunda Sabiji, has outlined his achievements since leaving his civil engineering career at the Organisation of Islamic Cooperation (OIC) to serve the constituency, inviting residents to assess his perform...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/sanyang-highlights-achievements-invites-latrikunda-sabiji-residents-to-assess-his-record/",
-      "publishedAt": "2026-12-16T16:48:43.000Z",
-      "collectedAt": "2026-12-16T17:00:20.898Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "184b0c91a75b2d06",
-      "title": "Gambia Police Raise Alarm Over Minors’ Involvement in Gang-Related Crime",
-      "summary": "By Makutu Manneh The Gambia Police Force (GPF) has expressed concern over the reported involvement of minors in gang-related criminal activities, urging parents and guardians to exercise greater supervision over their children, particularly at night. The warning follows the ar...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gambia-police-raise-alarm-over-minors-involvement-in-gang-related-crime/",
-      "publishedAt": "2026-12-16T16:33:31.000Z",
-      "collectedAt": "2026-12-16T17:00:20.898Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T12:47:30.467Z",
-    "count": 8
+    "generatedAt": "2026-12-17T18:55:42.553Z",
+    "count": 6
   }
 }

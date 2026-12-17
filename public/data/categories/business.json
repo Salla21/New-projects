@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "6d10ddb23a02aea0",
+      "title": "Darboe Pays Tribute to Supporters After 30 Years, Says Their Patriotism Surpasses His Own",
+      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), paid tribute on Wednesday to those who have stood by him throughout his three decades in politics, saying their patriotism and aspirations for The Gambia surpass his own. Speak...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-pays-tribute-to-supporters-after-30-years-says-their-patriotism-surpasses-his-own/",
+      "publishedAt": "2026-12-17T18:26:01.000Z",
+      "collectedAt": "2026-12-17T18:55:38.400Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "6b95a15a64fb0d02",
       "title": "GAMBIANS TO TRAVEL ACROSS ECOWAS COUNTRIES WITHOUT PASSPORTS FROM JANUARY 1ST",
       "summary": "Published by: The Fatu Network Gambians holding a valid ECOWAS National Biometric Identity Card will be able to travel across all 12 ECOWAS member states without a passport from January 1st, 2027. The decision was reaffirmed by West African leaders during the 70th Ordinary Ses...",
@@ -1009,30 +1034,6 @@
       "status": "published"
     },
     {
-      "id": "27c75f8bc2720005",
-      "title": "Bensouda Says Presidential Election Is About Transforming Lives, Not Merely Changing Government",
-      "summary": "By Fatou Silla Talib Ahmed Bensouda, the presidential candidate of UNITE Party and Coalition 2026, has urged Gambians to view the December 5 presidential election not merely as an opportunity to change the government, but as a chance to elect a leader capable of improving thei...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/bensouda-says-presidential-election-is-about-transforming-lives-not-merely-changing-government/",
-      "publishedAt": "2026-12-04T02:27:38.000Z",
-      "collectedAt": "2026-12-04T06:53:28.626Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -1041,7 +1042,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-17T12:47:23.064Z",
+      "collectedAt": "2026-12-17T18:55:32.775Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1064,7 +1065,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-17T12:47:23.064Z",
+      "collectedAt": "2026-12-17T18:55:32.775Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1080,7 +1081,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T12:47:30.467Z",
+    "generatedAt": "2026-12-17T18:55:42.553Z",
     "count": 45
   }
 }

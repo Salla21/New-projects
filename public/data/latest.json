@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "38f961560ccb108b",
+      "title": "NHRC Chair Urges Firm Action Against Hate Speech Following Presidential Election",
+      "summary": "By Fatou Sillah Emmanuel Daniel Joof, chairman of the National Human Rights Commission (NHRC), has called on the government and political leaders to take a firm stand against hate speech and inflammatory rhetoric following The Gambia’s 2026 presidential election, urging greate...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/nhrc-chair-urges-firm-action-against-hate-speech-following-presidential-election/",
+      "publishedAt": "2026-12-17T18:55:12.000Z",
+      "collectedAt": "2026-12-17T18:55:38.400Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "6d10ddb23a02aea0",
+      "title": "Darboe Pays Tribute to Supporters After 30 Years, Says Their Patriotism Surpasses His Own",
+      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), paid tribute on Wednesday to those who have stood by him throughout his three decades in politics, saying their patriotism and aspirations for The Gambia surpass his own. Speak...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-pays-tribute-to-supporters-after-30-years-says-their-patriotism-surpasses-his-own/",
+      "publishedAt": "2026-12-17T18:26:01.000Z",
+      "collectedAt": "2026-12-17T18:55:38.400Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8779f2514c45a4ce",
       "title": "US AIR FORCE OFFICER QUITS MILITARY OVER BOMBING OF IRANIAN SCHOOL",
       "summary": "Published by: The Fatu Network A US Air Force officer has become the first known American service member to receive an honourable discharge on moral grounds after applying to leave the military following the outbreak of the US-Israeli war on Iran. “I’m not gonna participate in...",
@@ -2292,58 +2340,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "b7d0754c6577fd9f",
-      "title": "President Barrow Pledges to Modernise Agriculture, End Rice Imports If Re-Elected",
-      "summary": "By Makutu Manneh President Adama Barrow has pledged to modernise The Gambia’s agricultural sector, strengthen food security, and transform farming into a commercially viable enterprise, with the ultimate goal of ending the country’s dependence on rice imports, if re-elected in...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/president-barrow-pledges-to-modernise-agriculture-end-rice-imports-if-re-elected/",
-      "publishedAt": "2026-12-04T17:27:04.000Z",
-      "collectedAt": "2026-12-05T00:51:04.832Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "45f3bde034ffe726",
-      "title": "Election 2026: The FGM fault line running through Gambia’s presidential race",
-      "summary": "By Hadram Hydara As candidates criss-cross The Gambia seeking votes ahead of the 5 December presidential election, they are making familiar promises on jobs, agriculture, healthcare, youth unemployment and corruption. Yet beneath the campaign slogans lies a question many polit...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/election-2026-the-fgm-fault-line-running-through-gambias-presidential-race/",
-      "publishedAt": "2026-12-04T11:10:01.000Z",
-      "collectedAt": "2026-12-04T16:50:18.459Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T12:47:30.467Z",
+    "generatedAt": "2026-12-17T18:55:42.553Z",
     "count": 100
   }
 }
