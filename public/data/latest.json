@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "1cc917fbbf013edc",
+      "title": "GFC alleges widespread election irregularities, vote alteration",
+      "summary": "By Dawda Baldeh ​The Gambia First Coalition (GFC), led by the United Democratic Party (UDP), has alleged widespread irregularities in the December 5 presidential election, citing altered result forms covering more than 151,000 votes, voter inducement and disenfranchisement. Ad...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gfc-alleges-widespread-election-irregularities-vote-alteration/",
+      "publishedAt": "2026-12-17T21:04:27.000Z",
+      "collectedAt": "2026-12-17T23:30:18.359Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "d715ed3cd28d8224",
+      "title": "UNITE’s Abdoulie Bojang Says Some Voters Admire UDP but Fear Entrusting It With Power",
+      "summary": "By Fatou Sillah Abdoulie Bojang, a senior member of the UNITE Party, said some Gambian voters sympathize with the United Democratic Party (UDP) but remain reluctant to entrust it with political power, citing concerns about how the party would exercise authority if elected. Ref...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/unites-abdoulie-bojang-says-some-voters-admire-udp-but-fear-entrusting-it-with-power/",
+      "publishedAt": "2026-12-17T19:10:17.000Z",
+      "collectedAt": "2026-12-17T23:30:38.356Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4ad52f175cd8c6fb",
+      "title": "Darboe Seeks National Assembly Majority to Check Barrow’s Power, Questions Kanyi’s Arrest",
+      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), has outlined a strategy to secure a parliamentary majority in the upcoming National Assembly elections, saying the party intends to position itself as a political force that Pr...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-seeks-national-assembly-majority-to-check-barrows-power-questions-kanyis-arrest/",
+      "publishedAt": "2026-12-17T19:02:39.000Z",
+      "collectedAt": "2026-12-17T23:30:38.356Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "38f961560ccb108b",
       "title": "NHRC Chair Urges Firm Action Against Hate Speech Following Presidential Election",
       "summary": "By Fatou Sillah Emmanuel Daniel Joof, chairman of the National Human Rights Commission (NHRC), has called on the government and political leaders to take a firm stand against hate speech and inflammatory rhetoric following The Gambia’s 2026 presidential election, urging greate...",
@@ -2268,82 +2338,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "5093e498cbb17e3f",
-      "title": "Manneh Closes Campaign With Call for Peace, Says No Politician Is Worth Fighting Over",
-      "summary": "By Seedy Jobe Presidential candidate Ebrima Tabora Manneh of the People’s Alliance Party (PAP) concluded his campaign in Banjul with an appeal for peace, national unity and accountable leadership, urging Gambians not to allow political differences to breed hostility. Addressin...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/manneh-closes-campaign-with-call-for-peace-says-no-politician-is-worth-fighting-over/",
-      "publishedAt": "2026-12-04T23:19:57.000Z",
-      "collectedAt": "2026-12-05T00:51:04.832Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Admin",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "7b424b2507cd27cc",
-      "title": "Darboe Closes Campaign in Bakau, Urges Voters to Choose Service Over Self-Enrichment",
-      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led alliance, concluded his nationwide campaign in Bakau with an appeal to Gambians to elect a leader committed to public service rather than personal enrichment. Addressing thousands of supporters at ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-closes-campaign-in-bakau-urges-voters-to-choose-service-over-self-enrichment/",
-      "publishedAt": "2026-12-04T22:45:54.000Z",
-      "collectedAt": "2026-12-05T00:51:04.832Z",
-      "region": "kanifing",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "5ab3e06888a9e783",
-      "title": "Barrow Urges Supporters to Remain Vigilant Amid Alleged Plans to Disrupt Voting",
-      "summary": "By Makutu Manneh President Adama Barrow has urged supporters of the National People’s Party (NPP) to remain vigilant during Saturday’s presidential election, alleging that some individuals are plotting to disrupt voting at polling stations. Addressing supporters at his final c...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-urges-supporters-to-remain-vigilant-amid-alleged-plans-to-disrupt-voting/",
-      "publishedAt": "2026-12-04T22:41:49.000Z",
-      "collectedAt": "2026-12-05T00:51:04.832Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T18:55:42.553Z",
+    "generatedAt": "2026-12-17T23:30:42.458Z",
     "count": 100
   }
 }

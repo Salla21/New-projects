@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "1cc917fbbf013edc",
+      "title": "GFC alleges widespread election irregularities, vote alteration",
+      "summary": "By Dawda Baldeh ​The Gambia First Coalition (GFC), led by the United Democratic Party (UDP), has alleged widespread irregularities in the December 5 presidential election, citing altered result forms covering more than 151,000 votes, voter inducement and disenfranchisement. Ad...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gfc-alleges-widespread-election-irregularities-vote-alteration/",
+      "publishedAt": "2026-12-17T21:04:27.000Z",
+      "collectedAt": "2026-12-17T23:30:18.359Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "d715ed3cd28d8224",
+      "title": "UNITE’s Abdoulie Bojang Says Some Voters Admire UDP but Fear Entrusting It With Power",
+      "summary": "By Fatou Sillah Abdoulie Bojang, a senior member of the UNITE Party, said some Gambian voters sympathize with the United Democratic Party (UDP) but remain reluctant to entrust it with political power, citing concerns about how the party would exercise authority if elected. Ref...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/unites-abdoulie-bojang-says-some-voters-admire-udp-but-fear-entrusting-it-with-power/",
+      "publishedAt": "2026-12-17T19:10:17.000Z",
+      "collectedAt": "2026-12-17T23:30:38.356Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4ad52f175cd8c6fb",
+      "title": "Darboe Seeks National Assembly Majority to Check Barrow’s Power, Questions Kanyi’s Arrest",
+      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), has outlined a strategy to secure a parliamentary majority in the upcoming National Assembly elections, saying the party intends to position itself as a political force that Pr...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-seeks-national-assembly-majority-to-check-barrows-power-questions-kanyis-arrest/",
+      "publishedAt": "2026-12-17T19:02:39.000Z",
+      "collectedAt": "2026-12-17T23:30:38.356Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "38f961560ccb108b",
       "title": "NHRC Chair Urges Firm Action Against Hate Speech Following Presidential Election",
       "summary": "By Fatou Sillah Emmanuel Daniel Joof, chairman of the National Human Rights Commission (NHRC), has called on the government and political leaders to take a firm stand against hate speech and inflammatory rhetoric following The Gambia’s 2026 presidential election, urging greate...",
@@ -91,56 +161,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "8ce5efcc19cd1f33",
-      "title": "SENEGAL INVESTIGATES 37 BILLION CFA FRANC SCANDAL OVER RURAL ELECTRICITY PROJECT",
-      "summary": "Written by: Seringe S.T. Touray Senegalese authorities have expanded investigations into the suspected misuse of 37 billion CFA francs (approximately US$60 million or D4.4 billion) intended to provide electricity to rural communities across the country. The money was paid in a...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/senegal-investigates-37-billion-cfa-franc-scandal-over-rural-electricity-project/",
-      "publishedAt": "2026-12-16T21:32:03.000Z",
-      "collectedAt": "2026-12-16T23:56:44.526Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "1d56eefd68dd4e44",
-      "title": "GDC to Contest Parliamentary and Local Government Elections Despite Alliance With NPP",
-      "summary": "By Fatou Sillah The Gambia Democratic Congress (GDC) will contest the upcoming parliamentary and local government elections despite its alliance with the governing National People’s Party (NPP), the party’s press secretary, Sheikhna Faal, has said, underscoring its intention t...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gdc-to-contest-parliamentary-and-local-government-elections-despite-alliance-with-npp/",
-      "publishedAt": "2026-12-16T21:01:50.000Z",
-      "collectedAt": "2026-12-16T23:56:49.528Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T18:55:42.553Z",
-    "count": 6
+    "generatedAt": "2026-12-17T23:30:42.458Z",
+    "count": 7
   }
 }

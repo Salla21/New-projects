@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "1cc917fbbf013edc",
+      "title": "GFC alleges widespread election irregularities, vote alteration",
+      "summary": "By Dawda Baldeh ​The Gambia First Coalition (GFC), led by the United Democratic Party (UDP), has alleged widespread irregularities in the December 5 presidential election, citing altered result forms covering more than 151,000 votes, voter inducement and disenfranchisement. Ad...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gfc-alleges-widespread-election-irregularities-vote-alteration/",
+      "publishedAt": "2026-12-17T21:04:27.000Z",
+      "collectedAt": "2026-12-17T23:30:18.359Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8779f2514c45a4ce",
       "title": "US AIR FORCE OFFICER QUITS MILITARY OVER BOMBING OF IRANIAN SCHOOL",
       "summary": "Published by: The Fatu Network A US Air Force officer has become the first known American service member to receive an honourable discharge on moral grounds after applying to leave the military following the outbreak of the US-Israeli war on Iran. “I’m not gonna participate in...",
@@ -618,34 +641,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "45f3bde034ffe726",
-      "title": "Election 2026: The FGM fault line running through Gambia’s presidential race",
-      "summary": "By Hadram Hydara As candidates criss-cross The Gambia seeking votes ahead of the 5 December presidential election, they are making familiar promises on jobs, agriculture, healthcare, youth unemployment and corruption. Yet beneath the campaign slogans lies a question many polit...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/election-2026-the-fgm-fault-line-running-through-gambias-presidential-race/",
-      "publishedAt": "2026-12-04T11:10:01.000Z",
-      "collectedAt": "2026-12-04T16:50:18.459Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T18:55:42.553Z",
+    "generatedAt": "2026-12-17T23:30:42.458Z",
     "count": 28
   }
 }

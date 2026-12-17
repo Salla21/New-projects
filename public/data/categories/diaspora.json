@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "4ad52f175cd8c6fb",
+      "title": "Darboe Seeks National Assembly Majority to Check Barrow’s Power, Questions Kanyi’s Arrest",
+      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), has outlined a strategy to secure a parliamentary majority in the upcoming National Assembly elections, saying the party intends to position itself as a political force that Pr...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-seeks-national-assembly-majority-to-check-barrows-power-questions-kanyis-arrest/",
+      "publishedAt": "2026-12-17T19:02:39.000Z",
+      "collectedAt": "2026-12-17T23:30:38.356Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "6d10ddb23a02aea0",
       "title": "Darboe Pays Tribute to Supporters After 30 Years, Says Their Patriotism Surpasses His Own",
       "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), paid tribute on Wednesday to those who have stood by him throughout his three decades in politics, saying their patriotism and aspirations for The Gambia surpass his own. Speak...",
@@ -393,7 +417,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T18:55:42.553Z",
-    "count": 16
+    "generatedAt": "2026-12-17T23:30:42.458Z",
+    "count": 17
   }
 }

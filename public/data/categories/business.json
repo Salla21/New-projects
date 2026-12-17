@@ -986,54 +986,6 @@
       "status": "published"
     },
     {
-      "id": "b7d0754c6577fd9f",
-      "title": "President Barrow Pledges to Modernise Agriculture, End Rice Imports If Re-Elected",
-      "summary": "By Makutu Manneh President Adama Barrow has pledged to modernise The Gambia’s agricultural sector, strengthen food security, and transform farming into a commercially viable enterprise, with the ultimate goal of ending the country’s dependence on rice imports, if re-elected in...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/president-barrow-pledges-to-modernise-agriculture-end-rice-imports-if-re-elected/",
-      "publishedAt": "2026-12-04T17:27:04.000Z",
-      "collectedAt": "2026-12-05T00:51:04.832Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "45f3bde034ffe726",
-      "title": "Election 2026: The FGM fault line running through Gambia’s presidential race",
-      "summary": "By Hadram Hydara As candidates criss-cross The Gambia seeking votes ahead of the 5 December presidential election, they are making familiar promises on jobs, agriculture, healthcare, youth unemployment and corruption. Yet beneath the campaign slogans lies a question many polit...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/election-2026-the-fgm-fault-line-running-through-gambias-presidential-race/",
-      "publishedAt": "2026-12-04T11:10:01.000Z",
-      "collectedAt": "2026-12-04T16:50:18.459Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -1042,7 +994,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-17T18:55:32.775Z",
+      "collectedAt": "2026-12-17T23:30:18.209Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1065,7 +1017,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-17T18:55:32.775Z",
+      "collectedAt": "2026-12-17T23:30:18.209Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1081,7 +1033,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T18:55:42.553Z",
-    "count": 45
+    "generatedAt": "2026-12-17T23:30:42.458Z",
+    "count": 43
   }
 }
