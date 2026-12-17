@@ -365,34 +365,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "c349b052a2623c89",
-      "title": "Barrow Says Presidential Election Is a Two-Horse Race With Darboe, Dismisses Votes for Other Candidates as Wasted",
-      "summary": "By Makutu Manneh President Adama Barrow has characterized Saturday’s presidential election as a contest between himself and Ousainou Darboe, leader of the United Democratic Party (UDP), dismissing votes for the remaining candidates as wasted. Speaking at a campaign meeting in ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-says-presidential-election-is-a-two-horse-race-with-darboe-dismisses-votes-for-other-candidates-as-wasted/",
-      "publishedAt": "2026-12-03T16:56:52.000Z",
-      "collectedAt": "2026-12-04T06:53:28.626Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-16T23:56:53.634Z",
-    "count": 16
+    "generatedAt": "2026-12-17T05:36:57.186Z",
+    "count": 15
   }
 }
