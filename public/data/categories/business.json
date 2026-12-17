@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "6b95a15a64fb0d02",
+      "title": "GAMBIANS TO TRAVEL ACROSS ECOWAS COUNTRIES WITHOUT PASSPORTS FROM JANUARY 1ST",
+      "summary": "Published by: The Fatu Network Gambians holding a valid ECOWAS National Biometric Identity Card will be able to travel across all 12 ECOWAS member states without a passport from January 1st, 2027. The decision was reaffirmed by West African leaders during the 70th Ordinary Ses...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambians-to-travel-across-ecowas-countries-without-passports-from-january-1st/",
+      "publishedAt": "2026-12-17T11:19:16.000Z",
+      "collectedAt": "2026-12-17T12:47:23.173Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8f88e505a6e9bbcb",
       "title": "Trade Ministry Warns Against Unlicensed Recruitment Agency Over D85,000 Job Fees",
       "summary": "By Makutu Manneh The Ministry of Trade, Industry, Regional Integration, and Employment has warned the public against dealing with TODÉ Recruitment Agency Company Ltd. Gambia, accusing the company of operating without a license, unlawfully demanding money from job seekers and u...",
@@ -1018,7 +1041,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-17T05:36:51.372Z",
+      "collectedAt": "2026-12-17T12:47:23.064Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1041,7 +1064,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-17T05:36:51.372Z",
+      "collectedAt": "2026-12-17T12:47:23.064Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1057,7 +1080,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T05:36:57.186Z",
-    "count": 44
+    "generatedAt": "2026-12-17T12:47:30.467Z",
+    "count": 45
   }
 }

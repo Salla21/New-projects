@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "8779f2514c45a4ce",
+      "title": "US AIR FORCE OFFICER QUITS MILITARY OVER BOMBING OF IRANIAN SCHOOL",
+      "summary": "Published by: The Fatu Network A US Air Force officer has become the first known American service member to receive an honourable discharge on moral grounds after applying to leave the military following the outbreak of the US-Israeli war on Iran. “I’m not gonna participate in...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/us-air-force-officer-quits-military-over-bombing-of-iranian-school/",
+      "publishedAt": "2026-12-17T12:22:13.000Z",
+      "collectedAt": "2026-12-17T12:47:23.173Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "6b95a15a64fb0d02",
+      "title": "GAMBIANS TO TRAVEL ACROSS ECOWAS COUNTRIES WITHOUT PASSPORTS FROM JANUARY 1ST",
+      "summary": "Published by: The Fatu Network Gambians holding a valid ECOWAS National Biometric Identity Card will be able to travel across all 12 ECOWAS member states without a passport from January 1st, 2027. The decision was reaffirmed by West African leaders during the 70th Ordinary Ses...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambians-to-travel-across-ecowas-countries-without-passports-from-january-1st/",
+      "publishedAt": "2026-12-17T11:19:16.000Z",
+      "collectedAt": "2026-12-17T12:47:23.173Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8ce5efcc19cd1f33",
       "title": "SENEGAL INVESTIGATES 37 BILLION CFA FRANC SCANDAL OVER RURAL ELECTRICITY PROJECT",
       "summary": "Written by: Seringe S.T. Touray Senegalese authorities have expanded investigations into the suspected misuse of 37 billion CFA francs (approximately US$60 million or D4.4 billion) intended to provide electricity to rural communities across the country. The money was paid in a...",
@@ -2163,7 +2207,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-17T05:36:51.372Z",
+      "collectedAt": "2026-12-17T12:47:23.064Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2184,7 +2228,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-17T05:36:51.372Z",
+      "collectedAt": "2026-12-17T12:47:23.064Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2207,7 +2251,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-17T05:36:51.372Z",
+      "collectedAt": "2026-12-17T12:47:23.064Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2230,7 +2274,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/bedrooms-no-longer-need-nawec-as-glowing-waist-beads-take-over/",
       "publishedAt": "2026-11-18T07:27:50.000Z",
-      "collectedAt": "2026-12-17T05:36:51.372Z",
+      "collectedAt": "2026-12-17T12:47:23.064Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2251,7 +2295,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-17T05:36:51.372Z",
+      "collectedAt": "2026-12-17T12:47:23.064Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2267,7 +2311,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T05:36:57.186Z",
-    "count": 97
+    "generatedAt": "2026-12-17T12:47:30.467Z",
+    "count": 99
   }
 }

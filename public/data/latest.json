@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "8779f2514c45a4ce",
+      "title": "US AIR FORCE OFFICER QUITS MILITARY OVER BOMBING OF IRANIAN SCHOOL",
+      "summary": "Published by: The Fatu Network A US Air Force officer has become the first known American service member to receive an honourable discharge on moral grounds after applying to leave the military following the outbreak of the US-Israeli war on Iran. “I’m not gonna participate in...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/us-air-force-officer-quits-military-over-bombing-of-iranian-school/",
+      "publishedAt": "2026-12-17T12:22:13.000Z",
+      "collectedAt": "2026-12-17T12:47:23.173Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "6b95a15a64fb0d02",
+      "title": "GAMBIANS TO TRAVEL ACROSS ECOWAS COUNTRIES WITHOUT PASSPORTS FROM JANUARY 1ST",
+      "summary": "Published by: The Fatu Network Gambians holding a valid ECOWAS National Biometric Identity Card will be able to travel across all 12 ECOWAS member states without a passport from January 1st, 2027. The decision was reaffirmed by West African leaders during the 70th Ordinary Ses...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambians-to-travel-across-ecowas-countries-without-passports-from-january-1st/",
+      "publishedAt": "2026-12-17T11:19:16.000Z",
+      "collectedAt": "2026-12-17T12:47:23.173Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8ce5efcc19cd1f33",
       "title": "SENEGAL INVESTIGATES 37 BILLION CFA FRANC SCANDAL OVER RURAL ELECTRICITY PROJECT",
       "summary": "Written by: Seringe S.T. Touray Senegalese authorities have expanded investigations into the suspected misuse of 37 billion CFA francs (approximately US$60 million or D4.4 billion) intended to provide electricity to rural communities across the country. The money was paid in a...",
@@ -2296,57 +2340,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "d92bc78535edcf6f",
-      "title": "Isatou Touray Says Political Clashes Underscore Need for a Woman President",
-      "summary": "Dr. Isatou Touray, Presidential Candidate By Fatou Sillah Dr. Isatou Touray, a presidential candidate and former vice president, has urged Gambians to elect a woman in the upcoming presidential election, arguing that growing political tensions among rival candidates underscore...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/isatou-touray-says-political-clashes-underscore-need-for-a-woman-president/",
-      "publishedAt": "2026-12-04T02:35:48.000Z",
-      "collectedAt": "2026-12-04T06:53:28.626Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "27c75f8bc2720005",
-      "title": "Bensouda Says Presidential Election Is About Transforming Lives, Not Merely Changing Government",
-      "summary": "By Fatou Silla Talib Ahmed Bensouda, the presidential candidate of UNITE Party and Coalition 2026, has urged Gambians to view the December 5 presidential election not merely as an opportunity to change the government, but as a chance to elect a leader capable of improving thei...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/bensouda-says-presidential-election-is-about-transforming-lives-not-merely-changing-government/",
-      "publishedAt": "2026-12-04T02:27:38.000Z",
-      "collectedAt": "2026-12-04T06:53:28.626Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T05:36:57.186Z",
+    "generatedAt": "2026-12-17T12:47:30.467Z",
     "count": 100
   }
 }

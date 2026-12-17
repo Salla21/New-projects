@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "8779f2514c45a4ce",
+      "title": "US AIR FORCE OFFICER QUITS MILITARY OVER BOMBING OF IRANIAN SCHOOL",
+      "summary": "Published by: The Fatu Network A US Air Force officer has become the first known American service member to receive an honourable discharge on moral grounds after applying to leave the military following the outbreak of the US-Israeli war on Iran. “I’m not gonna participate in...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/us-air-force-officer-quits-military-over-bombing-of-iranian-school/",
+      "publishedAt": "2026-12-17T12:22:13.000Z",
+      "collectedAt": "2026-12-17T12:47:23.173Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "6b95a15a64fb0d02",
+      "title": "GAMBIANS TO TRAVEL ACROSS ECOWAS COUNTRIES WITHOUT PASSPORTS FROM JANUARY 1ST",
+      "summary": "Published by: The Fatu Network Gambians holding a valid ECOWAS National Biometric Identity Card will be able to travel across all 12 ECOWAS member states without a passport from January 1st, 2027. The decision was reaffirmed by West African leaders during the 70th Ordinary Ses...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambians-to-travel-across-ecowas-countries-without-passports-from-january-1st/",
+      "publishedAt": "2026-12-17T11:19:16.000Z",
+      "collectedAt": "2026-12-17T12:47:23.173Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8ce5efcc19cd1f33",
       "title": "SENEGAL INVESTIGATES 37 BILLION CFA FRANC SCANDAL OVER RURAL ELECTRICITY PROJECT",
       "summary": "Written by: Seringe S.T. Touray Senegalese authorities have expanded investigations into the suspected misuse of 37 billion CFA francs (approximately US$60 million or D4.4 billion) intended to provide electricity to rural communities across the country. The money was paid in a...",
@@ -140,33 +184,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "22aca8bd1926d41d",
-      "title": "ECOWAS calls for implementation of ECOMIG withdrawal following Barrow’s appeal",
-      "summary": "Published by: The Fatu Network ECOWAS leaders have called for the implementation of the exit strategy of the ECOWAS Mission in The Gambia (ECOMIG), following President Adama Barrow’s call for a “carefully coordinated, gradual, and conditions-based transition” of the mission at...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/ecowas-calls-for-implementation-of-ecomig-withdrawal-following-barrows-appeal/",
-      "publishedAt": "2026-12-16T12:35:00.000Z",
-      "collectedAt": "2026-12-16T17:00:07.908Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T05:36:57.186Z",
-    "count": 7
+    "generatedAt": "2026-12-17T12:47:30.467Z",
+    "count": 8
   }
 }
