@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "fb6bdcf49e643825",
+      "title": "Darboe Alleges One Individual Signed as Presiding Officer for More Than 11 Polling Stations",
+      "summary": "By Seedy Jobe Ousainu Darboe, the leader of the United Democratic Party (UDP), said on Thursday that a preliminary review of the December 5 presidential election had uncovered instances in which a single individual appeared to have signed result slips as the presiding officer ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-alleges-one-individual-signed-as-presiding-officer-for-more-than-11-polling-stations/",
+      "publishedAt": "2026-12-18T00:31:19.000Z",
+      "collectedAt": "2026-12-18T04:57:09.165Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1b2f8c0a0e4313c1",
+      "title": "GFC-UDP-Led Alliance Raises Concerns Over Unsigned Result Slips, Unequal Playing Field in Presidential Election",
+      "summary": "By Seedy Jobe The GFC-UDP-led Alliance has raised concerns over the conduct of The Gambia’s December 5, 2026, presidential election, citing unsigned polling station result slips, incomplete electoral records, and what it described as an uneven playing field that favored the in...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gfc-udp-led-alliance-raises-concerns-over-unsigned-result-slips-unequal-playing-field-in-presidential-election/",
+      "publishedAt": "2026-12-18T00:20:17.000Z",
+      "collectedAt": "2026-12-18T04:57:09.165Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "1cc917fbbf013edc",
       "title": "GFC alleges widespread election irregularities, vote alteration",
       "summary": "By Dawda Baldeh ​The Gambia First Coalition (GFC), led by the United Democratic Party (UDP), has alleged widespread irregularities in the December 5 presidential election, citing altered result forms covering more than 151,000 votes, voter inducement and disenfranchisement. Ad...",
@@ -2292,56 +2339,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "f1ad37c7796936bf",
-      "title": "Kemo Bojang Says UNITE’s Third-Place Finish Marks Beginning of Long-Term Political Journey",
-      "summary": "By Fatou Sillah Kemo Bojang, Deputy Party Leader for Political Matters and Media Relations of  UNITE Party, has said the party’s third-place finish in the 2026 presidential election will not diminish its political ambitions, describing the outcome as the beginning of a longer ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/kemo-bojang-says-unites-third-place-finish-marks-beginning-of-long-term-political-journey/",
-      "publishedAt": "2026-12-06T21:30:12.000Z",
-      "collectedAt": "2026-12-06T21:45:20.417Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "ed75111855e94ac0",
-      "title": "GAMBIA DECIDES 2026: WHAT THE RESULTS FROM 34 CONSTITUENCIES TELL US SO FAR",
-      "summary": "Written by: Seringe S.T. TourayEditor-in-Chief, The Fatu Network With results from 34 of The Gambia’s 53 constituencies published by the Independent Electoral Commission (IEC), President Adama Barrow has established a substantial lead over his closest challenger, United Democr...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/gambia-decides-2026-what-the-results-from-34-constituencies-tell-us-so-far/",
-      "publishedAt": "2026-12-06T10:25:29.000Z",
-      "collectedAt": "2026-12-06T13:10:19.373Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T23:30:42.458Z",
+    "generatedAt": "2026-12-18T04:57:13.287Z",
     "count": 100
   }
 }

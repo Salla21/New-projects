@@ -937,55 +937,6 @@
       "status": "published"
     },
     {
-      "id": "7b424b2507cd27cc",
-      "title": "Darboe Closes Campaign in Bakau, Urges Voters to Choose Service Over Self-Enrichment",
-      "summary": "By Seedy Jobe ANM Ousainu Darboe, the presidential candidate of the GFC-UDP-led alliance, concluded his nationwide campaign in Bakau with an appeal to Gambians to elect a leader committed to public service rather than personal enrichment. Addressing thousands of supporters at ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-closes-campaign-in-bakau-urges-voters-to-choose-service-over-self-enrichment/",
-      "publishedAt": "2026-12-04T22:45:54.000Z",
-      "collectedAt": "2026-12-05T00:51:04.832Z",
-      "region": "kanifing",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "5ab3e06888a9e783",
-      "title": "Barrow Urges Supporters to Remain Vigilant Amid Alleged Plans to Disrupt Voting",
-      "summary": "By Makutu Manneh President Adama Barrow has urged supporters of the National People’s Party (NPP) to remain vigilant during Saturday’s presidential election, alleging that some individuals are plotting to disrupt voting at polling stations. Addressing supporters at his final c...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-urges-supporters-to-remain-vigilant-amid-alleged-plans-to-disrupt-voting/",
-      "publishedAt": "2026-12-04T22:41:49.000Z",
-      "collectedAt": "2026-12-05T00:51:04.832Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -994,7 +945,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-17T23:30:18.209Z",
+      "collectedAt": "2026-12-18T04:57:03.324Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1017,7 +968,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-17T23:30:18.209Z",
+      "collectedAt": "2026-12-18T04:57:03.324Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -1033,7 +984,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T23:30:42.458Z",
-    "count": 43
+    "generatedAt": "2026-12-18T04:57:13.287Z",
+    "count": 41
   }
 }

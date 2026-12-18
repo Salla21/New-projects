@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "fb6bdcf49e643825",
+      "title": "Darboe Alleges One Individual Signed as Presiding Officer for More Than 11 Polling Stations",
+      "summary": "By Seedy Jobe Ousainu Darboe, the leader of the United Democratic Party (UDP), said on Thursday that a preliminary review of the December 5 presidential election had uncovered instances in which a single individual appeared to have signed result slips as the presiding officer ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-alleges-one-individual-signed-as-presiding-officer-for-more-than-11-polling-stations/",
+      "publishedAt": "2026-12-18T00:31:19.000Z",
+      "collectedAt": "2026-12-18T04:57:09.165Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1b2f8c0a0e4313c1",
+      "title": "GFC-UDP-Led Alliance Raises Concerns Over Unsigned Result Slips, Unequal Playing Field in Presidential Election",
+      "summary": "By Seedy Jobe The GFC-UDP-led Alliance has raised concerns over the conduct of The Gambia’s December 5, 2026, presidential election, citing unsigned polling station result slips, incomplete electoral records, and what it described as an uneven playing field that favored the in...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gfc-udp-led-alliance-raises-concerns-over-unsigned-result-slips-unequal-playing-field-in-presidential-election/",
+      "publishedAt": "2026-12-18T00:20:17.000Z",
+      "collectedAt": "2026-12-18T04:57:09.165Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    }
+  ],
+  "meta": {
+    "generatedAt": "2026-12-18T04:57:13.287Z",
+    "count": 2
+  }
+}

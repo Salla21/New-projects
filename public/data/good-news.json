@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "1b2f8c0a0e4313c1",
+      "title": "GFC-UDP-Led Alliance Raises Concerns Over Unsigned Result Slips, Unequal Playing Field in Presidential Election",
+      "summary": "By Seedy Jobe The GFC-UDP-led Alliance has raised concerns over the conduct of The Gambia’s December 5, 2026, presidential election, citing unsigned polling station result slips, incomplete electoral records, and what it described as an uneven playing field that favored the in...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gfc-udp-led-alliance-raises-concerns-over-unsigned-result-slips-unequal-playing-field-in-presidential-election/",
+      "publishedAt": "2026-12-18T00:20:17.000Z",
+      "collectedAt": "2026-12-18T04:57:09.165Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8ce5efcc19cd1f33",
       "title": "SENEGAL INVESTIGATES 37 BILLION CFA FRANC SCANDAL OVER RURAL ELECTRICITY PROJECT",
       "summary": "Written by: Seringe S.T. Touray Senegalese authorities have expanded investigations into the suspected misuse of 37 billion CFA francs (approximately US$60 million or D4.4 billion) intended to provide electricity to rural communities across the country. The money was paid in a...",
@@ -597,7 +620,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-17T23:30:18.209Z",
+      "collectedAt": "2026-12-18T04:57:03.324Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -613,7 +636,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-17T23:30:42.458Z",
-    "count": 26
+    "generatedAt": "2026-12-18T04:57:13.287Z",
+    "count": 27
   }
 }
