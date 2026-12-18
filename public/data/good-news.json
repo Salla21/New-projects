@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "23612e0b1cca2f05",
+      "title": "GID: AUDIT RECORDS TRAINING FOR GAMBIAN IMMIGRATION OFFICERS ON SECURIPORT SYSTEM",
+      "summary": "Gambian immigration officers had received training to operate Securiport’s passenger processing system at Banjul International Airport, according to the National Audit Office, which examined both day to day operations and the technical skills required to maintain the equipment...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/audit-records-training-for-gambian-immigration-officers-on-securiport-system/",
+      "publishedAt": "2026-12-18T20:18:26.000Z",
+      "collectedAt": "2026-12-18T23:31:52.207Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "technology",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "1b2f8c0a0e4313c1",
       "title": "GFC-UDP-Led Alliance Raises Concerns Over Unsigned Result Slips, Unequal Playing Field in Presidential Election",
       "summary": "By Seedy Jobe The GFC-UDP-led Alliance has raised concerns over the conduct of The Gambia’s December 5, 2026, presidential election, citing unsigned polling station result slips, incomplete electoral records, and what it described as an uneven playing field that favored the in...",
@@ -588,7 +613,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T18:45:37.703Z",
-    "count": 25
+    "generatedAt": "2026-12-18T23:32:08.437Z",
+    "count": 26
   }
 }

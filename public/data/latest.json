@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "23612e0b1cca2f05",
+      "title": "GID: AUDIT RECORDS TRAINING FOR GAMBIAN IMMIGRATION OFFICERS ON SECURIPORT SYSTEM",
+      "summary": "Gambian immigration officers had received training to operate Securiport’s passenger processing system at Banjul International Airport, according to the National Audit Office, which examined both day to day operations and the technical skills required to maintain the equipment...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/audit-records-training-for-gambian-immigration-officers-on-securiport-system/",
+      "publishedAt": "2026-12-18T20:18:26.000Z",
+      "collectedAt": "2026-12-18T23:31:52.207Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "technology",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "7150f111a5b682a7",
+      "title": "GAMBIAN POWERLIFTER ABDOU BARROW WINS GOLD IN FRANCE AFTER OVERCOMING FINANCIAL HURDLES",
+      "summary": "Written by: Seringe S.T. Touray Gambian powerlifter Abdou Barrow won gold in the 125kg weight category at the 2026 GPF/GPA Raw Powerlifting World Cup in Annecy, France, overcoming financial difficulties to represent The Gambia on the international stage. According to the Natio...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambian-powerlifter-abdou-barrow-wins-gold-in-france-after-overcoming-financial-hurdles/",
+      "publishedAt": "2026-12-18T20:17:21.000Z",
+      "collectedAt": "2026-12-18T23:31:52.207Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "63d756e13a5f4a31",
+      "title": "Darboe Urges Gambians to Give Opposition Parliamentary Majority to Advance Constitutional Reform",
+      "summary": "By Fatou Sillah Ousainou Darboe, the leader of the United Democratic Party (UDP), has urged Gambians to give the opposition a majority in the National Assembly, arguing that opposition control of the legislature would help advance constitutional reform and guard against the co...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-gambians-to-give-opposition-parliamentary-majority-to-advance-constitutional-reform/",
+      "publishedAt": "2026-12-18T19:02:33.000Z",
+      "collectedAt": "2026-12-18T23:32:04.349Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "0dd7bb20d6eef8ca",
       "title": "Foni Jarrol Lawmaker Says No To Alliance Contested Presidential Election With Less Than D600,000",
       "summary": "By Fatou Sillah Kebba Toumanding Sanneh, the National Assembly member for Foni Jarrol and a senior figure in the No To Alliance Movement, said the movement contested the 2026 presidential election with less than D600,000 in its campaign account, relying largely on grassroots c...",
@@ -2261,82 +2333,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "99c2e3bd5cd27357",
-      "title": "EU Election Mission Praises Women and Youth Participation, Flags Leadership Barriers and High Nomination Fees",
-      "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has commended the active participation of women and young people in The Gambia’s 2026 presidential election while raising concerns over persistent barriers to political leadership, costly nomination require...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/eu-election-mission-praises-women-and-youth-participation-flags-leadership-barriers-and-high-nomination-fees/",
-      "publishedAt": "2026-12-07T19:05:09.000Z",
-      "collectedAt": "2026-12-08T04:55:45.404Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "44d72306b23b429b",
-      "title": "EU Observers Say Gambia’s Election Was Peaceful but Favored Incumbent",
-      "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has described The Gambia’s 2026 presidential election as peaceful and competitive but said the electoral process was undermined by an uneven playing field that favored incumbent President Adama Barrow. Pres...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/eu-observers-say-gambias-election-was-peaceful-but-favored-incumbent/",
-      "publishedAt": "2026-12-07T18:54:03.000Z",
-      "collectedAt": "2026-12-08T04:55:45.404Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "3423aefc8635534d",
-      "title": "Ghetto Pen Congratulates Barrow, Says ‘It Can’t Be Business as Usual’",
-      "summary": "By Ebrima Jallow (The Ghetto Pen) | Opinion Congratulations to President-elect Adama Barrow on your victory. I will never go against the will of the Gambian people; The Gambia has decided, and I respect that outcome. However, the ghetto youths are deeply disappointed with thes...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/ghetto-pen-congratulates-barrow-says-it-cannot-be-business-as-usual/",
-      "publishedAt": "2026-12-07T17:48:21.000Z",
-      "collectedAt": "2026-12-08T04:55:29.867Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T18:45:37.703Z",
+    "generatedAt": "2026-12-18T23:32:08.437Z",
     "count": 100
   }
 }

@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "23612e0b1cca2f05",
+      "title": "GID: AUDIT RECORDS TRAINING FOR GAMBIAN IMMIGRATION OFFICERS ON SECURIPORT SYSTEM",
+      "summary": "Gambian immigration officers had received training to operate Securiport’s passenger processing system at Banjul International Airport, according to the National Audit Office, which examined both day to day operations and the technical skills required to maintain the equipment...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/audit-records-training-for-gambian-immigration-officers-on-securiport-system/",
+      "publishedAt": "2026-12-18T20:18:26.000Z",
+      "collectedAt": "2026-12-18T23:31:52.207Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "technology",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "7150f111a5b682a7",
+      "title": "GAMBIAN POWERLIFTER ABDOU BARROW WINS GOLD IN FRANCE AFTER OVERCOMING FINANCIAL HURDLES",
+      "summary": "Written by: Seringe S.T. Touray Gambian powerlifter Abdou Barrow won gold in the 125kg weight category at the 2026 GPF/GPA Raw Powerlifting World Cup in Annecy, France, overcoming financial difficulties to represent The Gambia on the international stage. According to the Natio...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambian-powerlifter-abdou-barrow-wins-gold-in-france-after-overcoming-financial-hurdles/",
+      "publishedAt": "2026-12-18T20:17:21.000Z",
+      "collectedAt": "2026-12-18T23:31:52.207Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "63d756e13a5f4a31",
+      "title": "Darboe Urges Gambians to Give Opposition Parliamentary Majority to Advance Constitutional Reform",
+      "summary": "By Fatou Sillah Ousainou Darboe, the leader of the United Democratic Party (UDP), has urged Gambians to give the opposition a majority in the National Assembly, arguing that opposition control of the legislature would help advance constitutional reform and guard against the co...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-gambians-to-give-opposition-parliamentary-majority-to-advance-constitutional-reform/",
+      "publishedAt": "2026-12-18T19:02:33.000Z",
+      "collectedAt": "2026-12-18T23:32:04.349Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "0dd7bb20d6eef8ca",
       "title": "Foni Jarrol Lawmaker Says No To Alliance Contested Presidential Election With Less Than D600,000",
       "summary": "By Fatou Sillah Kebba Toumanding Sanneh, the National Assembly member for Foni Jarrol and a senior figure in the No To Alliance Movement, said the movement contested the 2026 presidential election with less than D600,000 in its campaign account, relying largely on grassroots c...",
@@ -162,103 +234,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "1cc917fbbf013edc",
-      "title": "GFC alleges widespread election irregularities, vote alteration",
-      "summary": "By Dawda Baldeh ​The Gambia First Coalition (GFC), led by the United Democratic Party (UDP), has alleged widespread irregularities in the December 5 presidential election, citing altered result forms covering more than 151,000 votes, voter inducement and disenfranchisement. Ad...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/gfc-alleges-widespread-election-irregularities-vote-alteration/",
-      "publishedAt": "2026-12-17T21:04:27.000Z",
-      "collectedAt": "2026-12-17T23:30:18.359Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "d715ed3cd28d8224",
-      "title": "UNITE’s Abdoulie Bojang Says Some Voters Admire UDP but Fear Entrusting It With Power",
-      "summary": "By Fatou Sillah Abdoulie Bojang, a senior member of the UNITE Party, said some Gambian voters sympathize with the United Democratic Party (UDP) but remain reluctant to entrust it with political power, citing concerns about how the party would exercise authority if elected. Ref...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/unites-abdoulie-bojang-says-some-voters-admire-udp-but-fear-entrusting-it-with-power/",
-      "publishedAt": "2026-12-17T19:10:17.000Z",
-      "collectedAt": "2026-12-17T23:30:38.356Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4ad52f175cd8c6fb",
-      "title": "Darboe Seeks National Assembly Majority to Check Barrow’s Power, Questions Kanyi’s Arrest",
-      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), has outlined a strategy to secure a parliamentary majority in the upcoming National Assembly elections, saying the party intends to position itself as a political force that Pr...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-seeks-national-assembly-majority-to-check-barrows-power-questions-kanyis-arrest/",
-      "publishedAt": "2026-12-17T19:02:39.000Z",
-      "collectedAt": "2026-12-17T23:30:38.356Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "38f961560ccb108b",
-      "title": "NHRC Chair Urges Firm Action Against Hate Speech Following Presidential Election",
-      "summary": "By Fatou Sillah Emmanuel Daniel Joof, chairman of the National Human Rights Commission (NHRC), has called on the government and political leaders to take a firm stand against hate speech and inflammatory rhetoric following The Gambia’s 2026 presidential election, urging greate...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/nhrc-chair-urges-firm-action-against-hate-speech-following-presidential-election/",
-      "publishedAt": "2026-12-17T18:55:12.000Z",
-      "collectedAt": "2026-12-17T18:55:38.400Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T18:45:37.703Z",
-    "count": 11
+    "generatedAt": "2026-12-18T23:32:08.437Z",
+    "count": 10
   }
 }

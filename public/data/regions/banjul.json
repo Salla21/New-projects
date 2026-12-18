@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "23612e0b1cca2f05",
+      "title": "GID: AUDIT RECORDS TRAINING FOR GAMBIAN IMMIGRATION OFFICERS ON SECURIPORT SYSTEM",
+      "summary": "Gambian immigration officers had received training to operate Securiport’s passenger processing system at Banjul International Airport, according to the National Audit Office, which examined both day to day operations and the technical skills required to maintain the equipment...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/audit-records-training-for-gambian-immigration-officers-on-securiport-system/",
+      "publishedAt": "2026-12-18T20:18:26.000Z",
+      "collectedAt": "2026-12-18T23:31:52.207Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "technology",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "7150f111a5b682a7",
+      "title": "GAMBIAN POWERLIFTER ABDOU BARROW WINS GOLD IN FRANCE AFTER OVERCOMING FINANCIAL HURDLES",
+      "summary": "Written by: Seringe S.T. Touray Gambian powerlifter Abdou Barrow won gold in the 125kg weight category at the 2026 GPF/GPA Raw Powerlifting World Cup in Annecy, France, overcoming financial difficulties to represent The Gambia on the international stage. According to the Natio...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambian-powerlifter-abdou-barrow-wins-gold-in-france-after-overcoming-financial-hurdles/",
+      "publishedAt": "2026-12-18T20:17:21.000Z",
+      "collectedAt": "2026-12-18T23:31:52.207Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "63d756e13a5f4a31",
+      "title": "Darboe Urges Gambians to Give Opposition Parliamentary Majority to Advance Constitutional Reform",
+      "summary": "By Fatou Sillah Ousainou Darboe, the leader of the United Democratic Party (UDP), has urged Gambians to give the opposition a majority in the National Assembly, arguing that opposition control of the legislature would help advance constitutional reform and guard against the co...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-gambians-to-give-opposition-parliamentary-majority-to-advance-constitutional-reform/",
+      "publishedAt": "2026-12-18T19:02:33.000Z",
+      "collectedAt": "2026-12-18T23:32:04.349Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "0dd7bb20d6eef8ca",
       "title": "Foni Jarrol Lawmaker Says No To Alliance Contested Presidential Election With Less Than D600,000",
       "summary": "By Fatou Sillah Kebba Toumanding Sanneh, the National Assembly member for Foni Jarrol and a senior figure in the No To Alliance Movement, said the movement contested the 2026 presidential election with less than D600,000 in its campaign account, relying largely on grassroots c...",
@@ -2192,58 +2264,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "0bb18c9e1bc75cc1",
-      "title": "A Credible Election, and the Voters It Left Behind",
-      "summary": "OPINION By Sarjo Barrow, Esq. A job well done In my view, Saturday’s presidential election was one of the most credible this country has held. To Chairman Joseph Colley of the Independent Electoral Commission, and to every election officer who stood at a polling station from m...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/a-credible-election-and-the-voters-it-left-behind/",
-      "publishedAt": "2026-12-07T17:15:34.000Z",
-      "collectedAt": "2026-12-08T04:55:29.867Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "8460cdc6807ed419",
-      "title": "Barrow Pledges to Transform The Gambia Into a City-State in Victory Speech",
-      "summary": "By Makutu Manneh President Adama Barrow, in his first public address after securing a third term in office, pledged to transform The Gambia into a city-state, promising ambitious infrastructure projects, including a new seaport, a new airport, and the construction of 1,600 kil...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-pledges-to-transform-the-gambia-into-a-city-state-in-victory-speech/",
-      "publishedAt": "2026-12-07T16:13:30.000Z",
-      "collectedAt": "2026-12-08T04:55:45.404Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T18:45:37.703Z",
-    "count": 96
+    "generatedAt": "2026-12-18T23:32:08.437Z",
+    "count": 97
   }
 }

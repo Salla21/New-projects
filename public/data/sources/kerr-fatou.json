@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "63d756e13a5f4a31",
+      "title": "Darboe Urges Gambians to Give Opposition Parliamentary Majority to Advance Constitutional Reform",
+      "summary": "By Fatou Sillah Ousainou Darboe, the leader of the United Democratic Party (UDP), has urged Gambians to give the opposition a majority in the National Assembly, arguing that opposition control of the legislature would help advance constitutional reform and guard against the co...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-gambians-to-give-opposition-parliamentary-majority-to-advance-constitutional-reform/",
+      "publishedAt": "2026-12-18T19:02:33.000Z",
+      "collectedAt": "2026-12-18T23:32:04.349Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "0dd7bb20d6eef8ca",
       "title": "Foni Jarrol Lawmaker Says No To Alliance Contested Presidential Election With Less Than D600,000",
       "summary": "By Fatou Sillah Kebba Toumanding Sanneh, the National Assembly member for Foni Jarrol and a senior figure in the No To Alliance Movement, said the movement contested the 2026 presidential election with less than D600,000 in its campaign account, relying largely on grassroots c...",
@@ -1622,59 +1646,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "f1921ca29b2e8b69",
-      "title": "Team Gambia’s Lamin J. Darboe Urges Barrow to Recognize That 61% of Voters Did Not Support His Re-election",
-      "summary": "By Makutu Manneh Lamin J. Darboe, presidential flagbearer of the Team Gambia Grand Coalition, has called on President Adama Barrow to acknowledge that he secured re-election without the support of a majority of voters in the December 5 presidential election. Speaking at a post...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/team-gambias-lamin-j-darboe-urges-barrow-to-recognize-that-61-of-voters-did-not-support-his-re-election/",
-      "publishedAt": "2026-12-07T17:11:27.000Z",
-      "collectedAt": "2026-12-08T04:55:45.404Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "8460cdc6807ed419",
-      "title": "Barrow Pledges to Transform The Gambia Into a City-State in Victory Speech",
-      "summary": "By Makutu Manneh President Adama Barrow, in his first public address after securing a third term in office, pledged to transform The Gambia into a city-state, promising ambitious infrastructure projects, including a new seaport, a new airport, and the construction of 1,600 kil...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/barrow-pledges-to-transform-the-gambia-into-a-city-state-in-victory-speech/",
-      "publishedAt": "2026-12-07T16:13:30.000Z",
-      "collectedAt": "2026-12-08T04:55:45.404Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T18:45:37.703Z",
-    "count": 71
+    "generatedAt": "2026-12-18T23:32:08.437Z",
+    "count": 70
   }
 }
