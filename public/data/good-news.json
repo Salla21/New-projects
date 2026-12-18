@@ -585,58 +585,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "89fe1ee34ed86a97",
-      "title": "Barrow’s Third Term and the Case for National Inclusion",
-      "summary": "By Seringe S.T. TourayEditor-in-ChiefThe Fatu Network As thousands of supporters gathered at McCarthy Square in Banjul last night to celebrate President Adama Barrow’s re-election, the president pledged to be “president for all Gambians”. The results of Saturday’s presidential...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/barrows-third-term-and-the-case-for-national-inclusion/",
-      "publishedAt": "2026-12-07T13:12:42.000Z",
-      "collectedAt": "2026-12-07T14:59:01.487Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "2f7cf7a5d25eb273",
-      "title": "Jarrankas Launch Search for Missing National Assembly Member",
-      "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
-      "sourceId": "whats-on-gambia",
-      "sourceName": "What's On Gambia",
-      "sourceUrl": "https://whatson-gambia.com/feed/",
-      "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
-      "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-18T12:26:02.320Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Aisha J",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T12:26:15.967Z",
-    "count": 27
+    "generatedAt": "2026-12-18T18:45:37.703Z",
+    "count": 25
   }
 }

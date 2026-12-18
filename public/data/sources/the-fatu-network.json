@@ -640,35 +640,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "89fe1ee34ed86a97",
-      "title": "Barrow’s Third Term and the Case for National Inclusion",
-      "summary": "By Seringe S.T. TourayEditor-in-ChiefThe Fatu Network As thousands of supporters gathered at McCarthy Square in Banjul last night to celebrate President Adama Barrow’s re-election, the president pledged to be “president for all Gambians”. The results of Saturday’s presidential...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/barrows-third-term-and-the-case-for-national-inclusion/",
-      "publishedAt": "2026-12-07T13:12:42.000Z",
-      "collectedAt": "2026-12-07T14:59:01.487Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T12:26:15.967Z",
-    "count": 29
+    "generatedAt": "2026-12-18T18:45:37.703Z",
+    "count": 28
   }
 }
