@@ -1627,33 +1627,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "f1ad37c7796936bf",
-      "title": "Kemo Bojang Says UNITE’s Third-Place Finish Marks Beginning of Long-Term Political Journey",
-      "summary": "By Fatou Sillah Kemo Bojang, Deputy Party Leader for Political Matters and Media Relations of  UNITE Party, has said the party’s third-place finish in the 2026 presidential election will not diminish its political ambitions, describing the outcome as the beginning of a longer ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/kemo-bojang-says-unites-third-place-finish-marks-beginning-of-long-term-political-journey/",
-      "publishedAt": "2026-12-06T21:30:12.000Z",
-      "collectedAt": "2026-12-06T21:45:20.417Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T04:57:13.287Z",
-    "count": 70
+    "generatedAt": "2026-12-18T12:26:15.967Z",
+    "count": 69
   }
 }

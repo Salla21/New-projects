@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "9db46657e8da4f37",
+      "title": "Can WHO be fixed? The candidate offering deadlines instead of promises",
+      "summary": "By Hadram Hydara Most candidates seeking to lead the World Health Organization offer a vision. Dr Gevorg Tamamyan is offering deadlines. In a field dominated by former ministers, senior diplomats and WHO veterans, Botswana’s nominee has built his campaign around an unusually s...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/can-who-be-fixed-the-candidate-offering-deadlines-instead-of-promises/",
+      "publishedAt": "2026-12-18T12:21:45.000Z",
+      "collectedAt": "2026-12-18T12:26:02.876Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "3fc9245b88e6b2d1",
+      "title": "Beyond the Journey: IGDMM Calls for Human-Centered Migration Governance on International Migrants’ Day",
+      "summary": "PRESS RELEASE On International Migrants’ Day 2026, marked under the global theme “Beyond the Journey,” the Institute for Governance, Development, Migration & Mobilities (IGDMM) is calling on governments, development partners, and communities to look past border statistics and ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/beyond-the-journey-igdmm-calls-for-human-centered-migration-governance-on-international-migrants-day/",
+      "publishedAt": "2026-12-18T10:58:00.000Z",
+      "collectedAt": "2026-12-18T12:26:02.876Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "fb6bdcf49e643825",
       "title": "Darboe Alleges One Individual Signed as Presiding Officer for More Than 11 Polling Stations",
       "summary": "By Seedy Jobe Ousainu Darboe, the leader of the United Democratic Party (UDP), said on Thursday that a preliminary review of the December 5 presidential election had uncovered instances in which a single individual appeared to have signed result slips as the presiding officer ...",
@@ -49,7 +96,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T04:57:13.287Z",
-    "count": 2
+    "generatedAt": "2026-12-18T12:26:15.967Z",
+    "count": 4
   }
 }
