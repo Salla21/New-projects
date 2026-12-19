@@ -163,34 +163,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "3fc9245b88e6b2d1",
-      "title": "Beyond the Journey: IGDMM Calls for Human-Centered Migration Governance on International Migrants’ Day",
-      "summary": "PRESS RELEASE On International Migrants’ Day 2026, marked under the global theme “Beyond the Journey,” the Institute for Governance, Development, Migration & Mobilities (IGDMM) is calling on governments, development partners, and communities to look past border statistics and ...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/beyond-the-journey-igdmm-calls-for-human-centered-migration-governance-on-international-migrants-day/",
-      "publishedAt": "2026-12-18T10:58:00.000Z",
-      "collectedAt": "2026-12-18T12:26:02.876Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-19T04:49:17.367Z",
-    "count": 8
+    "generatedAt": "2026-12-19T11:49:03.093Z",
+    "count": 7
   }
 }
