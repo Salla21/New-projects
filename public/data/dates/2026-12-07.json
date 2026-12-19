@@ -23,82 +23,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "99c2e3bd5cd27357",
-      "title": "EU Election Mission Praises Women and Youth Participation, Flags Leadership Barriers and High Nomination Fees",
-      "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has commended the active participation of women and young people in The Gambia’s 2026 presidential election while raising concerns over persistent barriers to political leadership, costly nomination require...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/eu-election-mission-praises-women-and-youth-participation-flags-leadership-barriers-and-high-nomination-fees/",
-      "publishedAt": "2026-12-07T19:05:09.000Z",
-      "collectedAt": "2026-12-08T04:55:45.404Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "44d72306b23b429b",
-      "title": "EU Observers Say Gambia’s Election Was Peaceful but Favored Incumbent",
-      "summary": "By Seedy Jobe The European Union Election Observation Mission (EU EOM) has described The Gambia’s 2026 presidential election as peaceful and competitive but said the electoral process was undermined by an uneven playing field that favored incumbent President Adama Barrow. Pres...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/eu-observers-say-gambias-election-was-peaceful-but-favored-incumbent/",
-      "publishedAt": "2026-12-07T18:54:03.000Z",
-      "collectedAt": "2026-12-08T04:55:45.404Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "3423aefc8635534d",
-      "title": "Ghetto Pen Congratulates Barrow, Says ‘It Can’t Be Business as Usual’",
-      "summary": "By Ebrima Jallow (The Ghetto Pen) | Opinion Congratulations to President-elect Adama Barrow on your victory. I will never go against the will of the Gambian people; The Gambia has decided, and I respect that outcome. However, the ghetto youths are deeply disappointed with thes...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/ghetto-pen-congratulates-barrow-says-it-cannot-be-business-as-usual/",
-      "publishedAt": "2026-12-07T17:48:21.000Z",
-      "collectedAt": "2026-12-08T04:55:29.867Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-18T23:32:08.437Z",
-    "count": 4
+    "generatedAt": "2026-12-19T04:49:17.367Z",
+    "count": 1
   }
 }
