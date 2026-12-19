@@ -117,56 +117,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "c9e46735dd48923c",
-      "title": "Keita Urges Barrow to Appoint More Women to Cabinet, Says Competence Must Guide Selections",
-      "summary": "By Seedy Jobe Isatou Keita, president of the Gambia Press Union (GPU), has called on President Adama Barrow to appoint more women to his next cabinet, arguing that efforts to achieve gender balance in government must be rooted in recognition of women’s qualifications, competen...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/keita-urges-barrow-to-appoint-more-women-to-cabinet-says-competence-must-guide-selections/",
-      "publishedAt": "2026-12-18T15:32:51.000Z",
-      "collectedAt": "2026-12-18T18:45:33.619Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "9db46657e8da4f37",
-      "title": "Can WHO be fixed? The candidate offering deadlines instead of promises",
-      "summary": "By Hadram Hydara Most candidates seeking to lead the World Health Organization offer a vision. Dr Gevorg Tamamyan is offering deadlines. In a field dominated by former ministers, senior diplomats and WHO veterans, Botswana’s nominee has built his campaign around an unusually s...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/can-who-be-fixed-the-candidate-offering-deadlines-instead-of-promises/",
-      "publishedAt": "2026-12-18T12:21:45.000Z",
-      "collectedAt": "2026-12-18T12:26:02.876Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-19T11:49:03.093Z",
-    "count": 7
+    "generatedAt": "2026-12-19T16:54:08.015Z",
+    "count": 5
   }
 }
