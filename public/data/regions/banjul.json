@@ -2125,29 +2125,6 @@
       "status": "published"
     },
     {
-      "id": "b08038ea63b2ac34",
-      "title": "UDP’s Saikou Camara Accuses NPP of Fueling Ethnic and Regional Divisions During Presidential Election",
-      "summary": "By Makutu Manneh Saikou Camara, the United Democratic Party’s (UDP) Administrative Secretary for Media and Communications, has accused the ruling National People’s Party (NPP) of promoting ethnic and regional divisions during the recently concluded 2026 presidential election. ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/udps-saikou-camara-accuses-npp-of-fueling-ethnic-and-regional-divisions-during-presidential-election/",
-      "publishedAt": "2026-12-08T22:42:55.000Z",
-      "collectedAt": "2026-12-09T04:39:39.400Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "846a3899756b1f29",
       "title": "Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb",
       "summary": "Fast-rising Gambian musician Pa Ebou is making waves with his latest music video, Deret, which was…\nThe post Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb appeared first on What's On Gambia.",
@@ -2156,7 +2133,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-20T14:16:52.928Z",
+      "collectedAt": "2026-12-20T19:54:58.220Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2177,7 +2154,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-20T14:16:52.928Z",
+      "collectedAt": "2026-12-20T19:54:58.220Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2200,7 +2177,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-20T14:16:52.928Z",
+      "collectedAt": "2026-12-20T19:54:58.220Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2223,7 +2200,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/bedrooms-no-longer-need-nawec-as-glowing-waist-beads-take-over/",
       "publishedAt": "2026-11-18T07:27:50.000Z",
-      "collectedAt": "2026-12-20T14:16:52.928Z",
+      "collectedAt": "2026-12-20T19:54:58.220Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2244,7 +2221,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-20T14:16:52.928Z",
+      "collectedAt": "2026-12-20T19:54:58.220Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2260,7 +2237,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-20T14:17:00.198Z",
-    "count": 97
+    "generatedAt": "2026-12-20T19:58:03.361Z",
+    "count": 96
   }
 }
