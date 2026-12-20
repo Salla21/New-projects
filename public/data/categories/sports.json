@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "001e479b7fb5db1c",
+      "title": "GFF President Outlines $25 Million FIFA Spending Plan, Says Contractors Will Be Paid Directly for Four Regional Fields",
+      "summary": "By Seedy Jobe The president of the Gambia Football Federation (GFF), Kemo Ceesay, has outlined how the federation intends to spend $25 million in funding under the FIFA Forward 4.0 programme for the 2027–2030 cycle, pledging greater transparency and financial accountability in...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gff-president-outlines-25-million-fifa-spending-plan-says-contractors-will-be-paid-directly-for-four-regional-fields/",
+      "publishedAt": "2026-12-20T18:08:56.000Z",
+      "collectedAt": "2026-12-20T23:18:56.206Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "b3b9b0f4e3cf728b",
       "title": "Gambian-born Ebrima Tunkara named among FIFA’s 10 standout stars of the U-17 World Cup",
       "summary": "Published by: The Fatu Network FIFA on Monday named 16-year-old Gambian-born Barcelona wonderkid Ebrima Tunkara among ten players who impressed at the 2026 FIFA U-17 World Cup in Qatar. The attacking midfielder registered six goals and one assist in seven matches for Spain, fi...",
@@ -25,7 +49,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-20T19:58:03.361Z",
-    "count": 1
+    "generatedAt": "2026-12-20T23:19:00.298Z",
+    "count": 2
   }
 }

@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "001e479b7fb5db1c",
+      "title": "GFF President Outlines $25 Million FIFA Spending Plan, Says Contractors Will Be Paid Directly for Four Regional Fields",
+      "summary": "By Seedy Jobe The president of the Gambia Football Federation (GFF), Kemo Ceesay, has outlined how the federation intends to spend $25 million in funding under the FIFA Forward 4.0 programme for the 2027–2030 cycle, pledging greater transparency and financial accountability in...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gff-president-outlines-25-million-fifa-spending-plan-says-contractors-will-be-paid-directly-for-four-regional-fields/",
+      "publishedAt": "2026-12-20T18:08:56.000Z",
+      "collectedAt": "2026-12-20T23:18:56.206Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a1a618a50c22a8d2",
       "title": "Serrekunda West Lawmaker Says National Assembly Members Face No Term Limits",
       "summary": "By Seedy Jobe Madi Ceesay, the National Assembly member for Serrekunda West, has said that Gambian lawmakers, like the president, are not subject to term limits and can remain in office for as long as they retain the confidence of voters. Speaking in an interview with SM Media...",
@@ -2133,7 +2157,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-20T19:54:58.220Z",
+      "collectedAt": "2026-12-20T23:18:55.021Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2154,7 +2178,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-20T19:54:58.220Z",
+      "collectedAt": "2026-12-20T23:18:55.021Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2177,7 +2201,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-20T19:54:58.220Z",
+      "collectedAt": "2026-12-20T23:18:55.021Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2200,7 +2224,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/bedrooms-no-longer-need-nawec-as-glowing-waist-beads-take-over/",
       "publishedAt": "2026-11-18T07:27:50.000Z",
-      "collectedAt": "2026-12-20T19:54:58.220Z",
+      "collectedAt": "2026-12-20T23:18:55.021Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2221,7 +2245,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-20T19:54:58.220Z",
+      "collectedAt": "2026-12-20T23:18:55.021Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2237,7 +2261,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-20T19:58:03.361Z",
-    "count": 96
+    "generatedAt": "2026-12-20T23:19:00.298Z",
+    "count": 97
   }
 }
