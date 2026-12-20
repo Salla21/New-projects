@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "0cdaf048942f2729",
+      "title": "New diagnostic centre opens in Sukuta with free health screenings for 93 resident",
+      "summary": "By Dawda Baldeh A new medical diagnostic centre has officially opened in Nema-Su, Sukuta, marking its launch by providing free health screenings to 93 residents. AZMURAZ Diagnostics inaugurated the facility in partnership with the Nurse Nyima Health & Wellness Foundation durin...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/new-diagnostic-centre-opens-in-sukuta-with-free-health-screenings-for-93-resident/",
+      "publishedAt": "2026-12-20T11:45:58.000Z",
+      "collectedAt": "2026-12-20T14:16:53.012Z",
+      "region": "west-coast",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "23612e0b1cca2f05",
       "title": "GID: AUDIT RECORDS TRAINING FOR GAMBIAN IMMIGRATION OFFICERS ON SECURIPORT SYSTEM",
       "summary": "Gambian immigration officers had received training to operate Securiport’s passenger processing system at Banjul International Airport, according to the National Audit Office, which examined both day to day operations and the technical skills required to maintain the equipment...",
@@ -623,7 +646,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-20T07:52:15.929Z",
-    "count": 27
+    "generatedAt": "2026-12-20T14:17:00.198Z",
+    "count": 28
   }
 }

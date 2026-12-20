@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "0cdaf048942f2729",
+      "title": "New diagnostic centre opens in Sukuta with free health screenings for 93 resident",
+      "summary": "By Dawda Baldeh A new medical diagnostic centre has officially opened in Nema-Su, Sukuta, marking its launch by providing free health screenings to 93 residents. AZMURAZ Diagnostics inaugurated the facility in partnership with the Nurse Nyima Health & Wellness Foundation durin...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/new-diagnostic-centre-opens-in-sukuta-with-free-health-screenings-for-93-resident/",
+      "publishedAt": "2026-12-20T11:45:58.000Z",
+      "collectedAt": "2026-12-20T14:16:53.012Z",
+      "region": "west-coast",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8278af1e88dea6a3",
       "title": "Lamin Manneh Says Some UDP Members Believe Party Did Not Lose 2026 Presidential Election",
       "summary": "By Fatou Sillah Lamin Manneh, the United Democratic Party’s deputy senior administrative secretary for external affairs, said that some members of the party remain unconvinced that it lost the 2026 presidential election, despite its leader, Ousainou Darboe, conceding defeat. S...",
@@ -391,7 +414,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-20T07:52:15.929Z",
-    "count": 16
+    "generatedAt": "2026-12-20T14:17:00.198Z",
+    "count": 17
   }
 }
