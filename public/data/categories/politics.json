@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "5800f27115de33e0",
+      "title": "Why Adama Fadera Should Be Kiang Central’s Next National Assembly Member",
+      "summary": "OPINION By Buba Gagigo I know Adama Fadera not from politics, but from school. We were college classmates for three years, and for all three years, he showed absolute leadership. While others were thinking about themselves, Adama was always talking about one thing: how he want...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/why-adama-fadera-should-be-kiang-centrals-next-national-assembly-member/",
+      "publishedAt": "2026-12-21T14:35:55.000Z",
+      "collectedAt": "2026-12-21T14:51:04.106Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "001e479b7fb5db1c",
       "title": "GFF President Outlines $25 Million FIFA Spending Plan, Says Contractors Will Be Paid Directly for Four Regional Fields",
       "summary": "By Seedy Jobe The president of the Gambia Football Federation (GFF), Kemo Ceesay, has outlined how the federation intends to spend $25 million in funding under the FIFA Forward 4.0 programme for the 2027–2030 cycle, pledging greater transparency and financial accountability in...",
@@ -1848,7 +1871,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-21T05:04:44.925Z",
+      "collectedAt": "2026-12-21T14:51:04.014Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1864,7 +1887,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-21T05:04:51.771Z",
-    "count": 79
+    "generatedAt": "2026-12-21T14:51:26.373Z",
+    "count": 80
   }
 }

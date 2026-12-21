@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "5800f27115de33e0",
+      "title": "Why Adama Fadera Should Be Kiang Central’s Next National Assembly Member",
+      "summary": "OPINION By Buba Gagigo I know Adama Fadera not from politics, but from school. We were college classmates for three years, and for all three years, he showed absolute leadership. While others were thinking about themselves, Adama was always talking about one thing: how he want...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/why-adama-fadera-should-be-kiang-centrals-next-national-assembly-member/",
+      "publishedAt": "2026-12-21T14:35:55.000Z",
+      "collectedAt": "2026-12-21T14:51:04.106Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "a19a9d95d78fa19f",
+      "title": "Three Young Gambians Launch KEKE RIDE to Transform Urban Transport",
+      "summary": "Written by: Dawda Baldeh Three young Gambian entrepreneurs have joined forces to transform urban transportation with the launch of KEKE RIDE, a homegrown digital ride-hailing platform designed to connect passengers with Keke drivers through their smartphones. Founded by Alieu ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/three-young-gambians-launch-keke-ride-to-transform-urban-transport/",
+      "publishedAt": "2026-12-21T10:52:35.000Z",
+      "collectedAt": "2026-12-21T14:51:04.106Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "001e479b7fb5db1c",
       "title": "GFF President Outlines $25 Million FIFA Spending Plan, Says Contractors Will Be Paid Directly for Four Regional Fields",
       "summary": "By Seedy Jobe The president of the Gambia Football Federation (GFF), Kemo Ceesay, has outlined how the federation intends to spend $25 million in funding under the FIFA Forward 4.0 programme for the 2027–2030 cycle, pledging greater transparency and financial accountability in...",
@@ -23,33 +70,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "0cdaf048942f2729",
-      "title": "New diagnostic centre opens in Sukuta with free health screenings for 93 resident",
-      "summary": "By Dawda Baldeh A new medical diagnostic centre has officially opened in Nema-Su, Sukuta, marking its launch by providing free health screenings to 93 residents. AZMURAZ Diagnostics inaugurated the facility in partnership with the Nurse Nyima Health & Wellness Foundation durin...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/new-diagnostic-centre-opens-in-sukuta-with-free-health-screenings-for-93-resident/",
-      "publishedAt": "2026-12-20T11:45:58.000Z",
-      "collectedAt": "2026-12-20T14:16:53.012Z",
-      "region": "west-coast",
-      "categories": [
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-21T05:04:51.771Z",
-    "count": 2
+    "generatedAt": "2026-12-21T14:51:26.373Z",
+    "count": 3
   }
 }
