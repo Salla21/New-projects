@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "a69ecaa116097109",
+      "title": "GFF President Outlines Governance Reforms and Decentralization Plans After 77 Working Days in Office",
+      "summary": "By Seedy Jobe Kemo Ceesay, president of the Gambia Football Federation (GFF), has outlined a series of institutional and administrative reforms undertaken by his executive committee, pledging to build a more professional, transparent, and accountable governing body for Gambian...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gff-president-outlines-governance-reforms-and-decentralization-plans-after-77-working-days-in-office/",
+      "publishedAt": "2026-12-21T17:48:26.000Z",
+      "collectedAt": "2026-12-21T22:57:33.424Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "001e479b7fb5db1c",
       "title": "GFF President Outlines $25 Million FIFA Spending Plan, Says Contractors Will Be Paid Directly for Four Regional Fields",
       "summary": "By Seedy Jobe The president of the Gambia Football Federation (GFF), Kemo Ceesay, has outlined how the federation intends to spend $25 million in funding under the FIFA Forward 4.0 programme for the 2027–2030 cycle, pledging greater transparency and financial accountability in...",
@@ -49,7 +73,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-21T14:51:26.373Z",
-    "count": 2
+    "generatedAt": "2026-12-21T22:57:37.494Z",
+    "count": 3
   }
 }

@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "327914b069a60037",
+      "title": "PIU Operations Chief Urges Public to Provide Statements to Help Combat Gang Violence",
+      "summary": "By Makutu Manneh Babou Jeng, Chief of Operations of the Police Intervention Unit (PIU), has commended members of the public for providing intelligence to the police but urged them to go a step further by giving formal statements to support investigations into gang-related viol...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/piu-operations-chief-urges-public-to-provide-statements-to-help-combat-gang-violence/",
+      "publishedAt": "2026-12-21T22:43:24.000Z",
+      "collectedAt": "2026-12-21T22:57:33.424Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a19a9d95d78fa19f",
       "title": "Three Young Gambians Launch KEKE RIDE to Transform Urban Transport",
       "summary": "Written by: Dawda Baldeh Three young Gambian entrepreneurs have joined forces to transform urban transportation with the launch of KEKE RIDE, a homegrown digital ride-hailing platform designed to connect passengers with Keke drivers through their smartphones. Founded by Alieu ...",
@@ -612,33 +635,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "2f7cf7a5d25eb273",
-      "title": "Jarrankas Launch Search for Missing National Assembly Member",
-      "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
-      "sourceId": "whats-on-gambia",
-      "sourceName": "What's On Gambia",
-      "sourceUrl": "https://whatson-gambia.com/feed/",
-      "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
-      "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-21T14:51:04.014Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Aisha J",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-21T14:51:26.373Z",
+    "generatedAt": "2026-12-21T22:57:37.494Z",
     "count": 27
   }
 }

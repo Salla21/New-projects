@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "9b345edda83700a1",
+      "title": "Why a childhood cancer doctor wants to rebuild global health",
+      "summary": "By Hadram Hydara A child arrives at a clinic with a persistent fever. A nurse notices something is wrong. A blood test is ordered. A laboratory confirms a diagnosis. Essential medicines are available. A specialist begins treatment. The family does not lose its savings. The chi...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/why-a-childhood-cancer-doctor-wants-to-rebuild-global-health/",
+      "publishedAt": "2026-12-21T14:59:57.000Z",
+      "collectedAt": "2026-12-21T22:56:22.218Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "5800f27115de33e0",
       "title": "Why Adama Fadera Should Be Kiang Central’s Next National Assembly Member",
       "summary": "OPINION By Buba Gagigo I know Adama Fadera not from politics, but from school. We were college classmates for three years, and for all three years, he showed absolute leadership. While others were thinking about themselves, Adama was always talking about one thing: how he want...",
@@ -693,7 +714,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-21T14:51:26.373Z",
-    "count": 30
+    "generatedAt": "2026-12-21T22:57:37.494Z",
+    "count": 31
   }
 }
