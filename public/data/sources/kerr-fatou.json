@@ -1598,33 +1598,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "cdbf694d40898b1c",
-      "title": "UDP’s Saikou Camara Acknowledges Campaign Strategy Mistakes in URR and CRR",
-      "summary": "Saikou Camara, UDP’s Administrative Secretary for Media and Communications By Makutu Manneh Saikou Camara, Administrative Secretary for Media and Communications of the United Democratic Party (UDP), has acknowledged shortcomings in the party’s campaign strategy in the Upper Ri...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/udps-saikou-camara-acknowledges-campaign-strategy-mistakes-in-urr-and-crr/",
-      "publishedAt": "2026-12-08T22:52:13.000Z",
-      "collectedAt": "2026-12-09T04:39:39.400Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-20T23:19:00.298Z",
-    "count": 69
+    "generatedAt": "2026-12-21T05:04:51.771Z",
+    "count": 68
   }
 }
