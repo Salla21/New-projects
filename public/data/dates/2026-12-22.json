@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "53931a27f8ac0e36",
+      "title": "Kebbeh Urges Gambian Entrepreneurs to Prioritize Specialization and Market Research",
+      "summary": "By Seedy Jobe Gambian entrepreneurs must move away from frequently switching between businesses and instead focus on developing expertise in specific sectors to build sustainable enterprises, attract customers, and secure financing, Baboucarr Kebbeh, Chief Executive Officer of...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/kebbeh-urges-gambian-entrepreneurs-to-prioritize-specialization-and-market-research/",
+      "publishedAt": "2026-12-22T14:52:32.000Z",
+      "collectedAt": "2026-12-22T15:44:43.014Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "d6c37020e309085a",
       "title": "Kartong Fish Smokers and Dealers Seek Government Intervention Over Poor Working Conditions",
       "summary": "By Seedy Jobe Fish smokers and seafood dealers in Kartong are calling on the government to improve working conditions at the community’s fish-processing site, citing inadequate smoking facilities, a lack of access to water, and the absence of a designated market as persistent ...",
@@ -25,7 +48,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-22T06:24:05.156Z",
-    "count": 1
+    "generatedAt": "2026-12-22T15:44:47.125Z",
+    "count": 2
   }
 }
