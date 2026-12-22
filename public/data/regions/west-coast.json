@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "2ae907811b436f2f",
+      "title": "Brufut Diaspora Returns Home to Support Mothers and Newborns",
+      "summary": "By Makutu Manneh For a group of Brufut natives living abroad, returning home this year was an opportunity to give back to the community, particularly to women navigating pregnancy and the early stages of motherhood. In partnership with the National Nutrition Agency (NaNA), the...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/brufut-diaspora-returns-home-to-support-mothers-and-newborns/",
+      "publishedAt": "2026-12-22T18:24:45.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "west-coast",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "d6c37020e309085a",
       "title": "Kartong Fish Smokers and Dealers Seek Government Intervention Over Poor Working Conditions",
       "summary": "By Seedy Jobe Fish smokers and seafood dealers in Kartong are calling on the government to improve working conditions at the community’s fish-processing site, citing inadequate smoking facilities, a lack of access to water, and the absence of a designated market as persistent ...",
@@ -142,7 +166,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-22T15:44:47.125Z",
-    "count": 6
+    "generatedAt": "2026-12-22T21:22:33.920Z",
+    "count": 7
   }
 }

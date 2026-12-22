@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "2369ba79ec1ecc04",
+      "title": "Former Immigration Officer Accuses Commandant of Retaliation; GID Launches Review",
+      "summary": "By Makutu Manneh Fatou Ceesay, a former senior officer of the Gambia Immigration Department (GID), has accused the department’s Training School Commandant, Hatab Bojang, of abusing his authority to retaliate against her and her family after she allegedly rejected his romantic ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/former-immigration-officer-accuses-commandant-of-retaliation-gid-launches-review/",
+      "publishedAt": "2026-12-22T21:06:14.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "2ae907811b436f2f",
+      "title": "Brufut Diaspora Returns Home to Support Mothers and Newborns",
+      "summary": "By Makutu Manneh For a group of Brufut natives living abroad, returning home this year was an opportunity to give back to the community, particularly to women navigating pregnancy and the early stages of motherhood. In partnership with the National Nutrition Agency (NaNA), the...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/brufut-diaspora-returns-home-to-support-mothers-and-newborns/",
+      "publishedAt": "2026-12-22T18:24:45.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "west-coast",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "104789847229fd9b",
+      "title": "GID Intercepts More Than 2,900 Would-Be Migrants Since Launch of Operation Safe Horizon",
+      "summary": "By Seedy Jobe The Gambia Immigration Department (GID) says it has intercepted more than 2,900 would-be migrants since the launch of Operation Safe Horizon on November 17, surpassing the total number of interceptions recorded throughout 2025 and underscoring the scale of irregu...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gid-intercepts-more-than-2900-would-be-migrants-since-launch-of-operation-safe-horizon/",
+      "publishedAt": "2026-12-22T18:02:13.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "d6c37020e309085a",
       "title": "Kartong Fish Smokers and Dealers Seek Government Intervention Over Poor Working Conditions",
       "summary": "By Seedy Jobe Fish smokers and seafood dealers in Kartong are calling on the government to improve working conditions at the community’s fish-processing site, citing inadequate smoking facilities, a lack of access to water, and the absence of a designated market as persistent ...",
@@ -596,7 +666,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-22T15:44:40.019Z",
+      "collectedAt": "2026-12-22T21:21:49.039Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -612,7 +682,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-22T15:44:47.125Z",
-    "count": 26
+    "generatedAt": "2026-12-22T21:22:33.920Z",
+    "count": 29
   }
 }

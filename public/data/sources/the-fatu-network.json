@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "c4a47d49454477e6",
+      "title": "GID Breaks Silence on Former Officer’s Allegations, Vows Accountability",
+      "summary": "Written by: Dawda Daldeh The Gambia Immigration Department (GID) has responded to allegations made online by former immigration officer Fatou Ceesay concerning the institution and some of its serving officers. In a statement, the Department said it takes the allegations seriou...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gid-breaks-silence-on-former-officers-allegations-vows-accountability/",
+      "publishedAt": "2026-12-22T19:47:11.000Z",
+      "collectedAt": "2026-12-22T21:21:49.164Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "9b345edda83700a1",
       "title": "Why a childhood cancer doctor wants to rebuild global health",
       "summary": "By Hadram Hydara A child arrives at a clinic with a persistent fever. A nurse notices something is wrong. A blood test is ordered. A laboratory confirms a diagnosis. Essential medicines are available. A specialist begins treatment. The family does not lose its savings. The chi...",
@@ -714,7 +737,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-22T15:44:47.125Z",
-    "count": 31
+    "generatedAt": "2026-12-22T21:22:33.920Z",
+    "count": 32
   }
 }

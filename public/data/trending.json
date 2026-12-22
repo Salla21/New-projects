@@ -1,6 +1,145 @@
 {
   "items": [
     {
+      "id": "34f9e5a343421e25",
+      "title": "Lamin Ceesay Calls for More Educated and Competent Lawmakers in The Gambia",
+      "summary": "By Fatou Sillah Lamin Ceesay, a United Democratic Party lawmaker representing Kiang West, has called on Gambians to elect more educated and competent representatives to the National Assembly, arguing that shortcomings in the expertise of some lawmakers have undermined Parliame...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/lamin-ceesay-calls-for-more-educated-and-competent-lawmakers-in-the-gambia/",
+      "publishedAt": "2026-12-22T21:17:36.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "2369ba79ec1ecc04",
+      "title": "Former Immigration Officer Accuses Commandant of Retaliation; GID Launches Review",
+      "summary": "By Makutu Manneh Fatou Ceesay, a former senior officer of the Gambia Immigration Department (GID), has accused the department’s Training School Commandant, Hatab Bojang, of abusing his authority to retaliate against her and her family after she allegedly rejected his romantic ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/former-immigration-officer-accuses-commandant-of-retaliation-gid-launches-review/",
+      "publishedAt": "2026-12-22T21:06:14.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "2e0095a1084b7ff8",
+      "title": "Ebrima Drammeh Urges Gambian Youth to Pursue Skills Training Over Irregular Migration",
+      "summary": "By Fatou Sillah Ebrima Drammeh, a migration activist and founder of the Ebrima Migrant Situation Foundation (EMSF), has urged young Gambians to acquire practical and vocational skills rather than risk their lives attempting to reach Europe through irregular migration, commonly...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/ebrima-drammeh-urges-gambian-youth-to-pursue-skills-training-over-irregular-migration/",
+      "publishedAt": "2026-12-22T20:50:49.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "c4a47d49454477e6",
+      "title": "GID Breaks Silence on Former Officer’s Allegations, Vows Accountability",
+      "summary": "Written by: Dawda Daldeh The Gambia Immigration Department (GID) has responded to allegations made online by former immigration officer Fatou Ceesay concerning the institution and some of its serving officers. In a statement, the Department said it takes the allegations seriou...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gid-breaks-silence-on-former-officers-allegations-vows-accountability/",
+      "publishedAt": "2026-12-22T19:47:11.000Z",
+      "collectedAt": "2026-12-22T21:21:49.164Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "2ae907811b436f2f",
+      "title": "Brufut Diaspora Returns Home to Support Mothers and Newborns",
+      "summary": "By Makutu Manneh For a group of Brufut natives living abroad, returning home this year was an opportunity to give back to the community, particularly to women navigating pregnancy and the early stages of motherhood. In partnership with the National Nutrition Agency (NaNA), the...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/brufut-diaspora-returns-home-to-support-mothers-and-newborns/",
+      "publishedAt": "2026-12-22T18:24:45.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "west-coast",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "104789847229fd9b",
+      "title": "GID Intercepts More Than 2,900 Would-Be Migrants Since Launch of Operation Safe Horizon",
+      "summary": "By Seedy Jobe The Gambia Immigration Department (GID) says it has intercepted more than 2,900 would-be migrants since the launch of Operation Safe Horizon on November 17, surpassing the total number of interceptions recorded throughout 2025 and underscoring the scale of irregu...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gid-intercepts-more-than-2900-would-be-migrants-since-launch-of-operation-safe-horizon/",
+      "publishedAt": "2026-12-22T18:02:13.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "53931a27f8ac0e36",
       "title": "Kebbeh Urges Gambian Entrepreneurs to Prioritize Specialization and Market Research",
       "summary": "By Seedy Jobe Gambian entrepreneurs must move away from frequently switching between businesses and instead focus on developing expertise in specific sectors to build sustainable enterprises, attract customers, and secure financing, Baboucarr Kebbeh, Chief Executive Officer of...",
@@ -137,106 +276,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "67a0a375ccaae94f",
-      "title": "Drammeh Identifies Human Factor as Major Cybersecurity Challenge as Gambia Marks Awareness Week",
-      "summary": "By Seedy Jobe Sanusi Drammeh, Director of Cybersecurity at the Ministry of Communications and Digital Economy, has identified human behavior as a major vulnerability in cybersecurity, warning that even the most sophisticated security systems can be compromised when users lack ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/drammeh-identifies-human-factor-as-major-cybersecurity-challenge-as-gambia-marks-awareness-week/",
-      "publishedAt": "2026-12-21T18:33:46.000Z",
-      "collectedAt": "2026-12-21T22:57:33.424Z",
-      "region": "banjul",
-      "categories": [
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "a69ecaa116097109",
-      "title": "GFF President Outlines Governance Reforms and Decentralization Plans After 77 Working Days in Office",
-      "summary": "By Seedy Jobe Kemo Ceesay, president of the Gambia Football Federation (GFF), has outlined a series of institutional and administrative reforms undertaken by his executive committee, pledging to build a more professional, transparent, and accountable governing body for Gambian...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gff-president-outlines-governance-reforms-and-decentralization-plans-after-77-working-days-in-office/",
-      "publishedAt": "2026-12-21T17:48:26.000Z",
-      "collectedAt": "2026-12-21T22:57:33.424Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "sports"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "ea453523893254a3",
-      "title": "Jobarteh Says Civil Society Recognizes Barrow’s Victory but Notes 60 Percent Did Not Vote for Him",
-      "summary": "By Seedy Jobe Madi Jobarteh, executive director of the Edward Francis Small Centre for Rights and Justice, said civil society recognises President Adama Barrow’s victory in the December 5 presidential election but remains mindful that about 60 percent of voters did not support...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/jobarteh-says-civil-society-recognizes-barrows-victory-but-notes-60-percent-did-not-vote-for-him/",
-      "publishedAt": "2026-12-21T17:36:48.000Z",
-      "collectedAt": "2026-12-21T22:57:33.424Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "f4885aeb1c4d03eb",
-      "title": "Rights Defender Says Barrow Won Without Majority Mandate, Calls for Urgent Constitutional Reform",
-      "summary": "By Seedy Jobe Madi Jobarteh, executive director of the Edward Francis Small Centre for Rights and Justice, has renewed calls for urgent constitutional reform in The Gambia, arguing that President Adama Barrow secured a third term without a clear mandate from the majority of Ga...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/rights-defender-says-barrow-won-without-majority-mandate-calls-for-urgent-constitutional-reform/",
-      "publishedAt": "2026-12-21T17:29:41.000Z",
-      "collectedAt": "2026-12-21T22:57:33.424Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-22T15:44:47.125Z",
-    "count": 10
+    "generatedAt": "2026-12-22T21:22:33.920Z",
+    "count": 12
   }
 }

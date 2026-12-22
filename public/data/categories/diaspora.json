@@ -1,6 +1,122 @@
 {
   "items": [
     {
+      "id": "2369ba79ec1ecc04",
+      "title": "Former Immigration Officer Accuses Commandant of Retaliation; GID Launches Review",
+      "summary": "By Makutu Manneh Fatou Ceesay, a former senior officer of the Gambia Immigration Department (GID), has accused the department’s Training School Commandant, Hatab Bojang, of abusing his authority to retaliate against her and her family after she allegedly rejected his romantic ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/former-immigration-officer-accuses-commandant-of-retaliation-gid-launches-review/",
+      "publishedAt": "2026-12-22T21:06:14.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "2e0095a1084b7ff8",
+      "title": "Ebrima Drammeh Urges Gambian Youth to Pursue Skills Training Over Irregular Migration",
+      "summary": "By Fatou Sillah Ebrima Drammeh, a migration activist and founder of the Ebrima Migrant Situation Foundation (EMSF), has urged young Gambians to acquire practical and vocational skills rather than risk their lives attempting to reach Europe through irregular migration, commonly...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/ebrima-drammeh-urges-gambian-youth-to-pursue-skills-training-over-irregular-migration/",
+      "publishedAt": "2026-12-22T20:50:49.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "c4a47d49454477e6",
+      "title": "GID Breaks Silence on Former Officer’s Allegations, Vows Accountability",
+      "summary": "Written by: Dawda Daldeh The Gambia Immigration Department (GID) has responded to allegations made online by former immigration officer Fatou Ceesay concerning the institution and some of its serving officers. In a statement, the Department said it takes the allegations seriou...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gid-breaks-silence-on-former-officers-allegations-vows-accountability/",
+      "publishedAt": "2026-12-22T19:47:11.000Z",
+      "collectedAt": "2026-12-22T21:21:49.164Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "2ae907811b436f2f",
+      "title": "Brufut Diaspora Returns Home to Support Mothers and Newborns",
+      "summary": "By Makutu Manneh For a group of Brufut natives living abroad, returning home this year was an opportunity to give back to the community, particularly to women navigating pregnancy and the early stages of motherhood. In partnership with the National Nutrition Agency (NaNA), the...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/brufut-diaspora-returns-home-to-support-mothers-and-newborns/",
+      "publishedAt": "2026-12-22T18:24:45.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "west-coast",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "104789847229fd9b",
+      "title": "GID Intercepts More Than 2,900 Would-Be Migrants Since Launch of Operation Safe Horizon",
+      "summary": "By Seedy Jobe The Gambia Immigration Department (GID) says it has intercepted more than 2,900 would-be migrants since the launch of Operation Safe Horizon on November 17, surpassing the total number of interceptions recorded throughout 2025 and underscoring the scale of irregu...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gid-intercepts-more-than-2900-would-be-migrants-since-launch-of-operation-safe-horizon/",
+      "publishedAt": "2026-12-22T18:02:13.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "287ce3ae7f59a503",
       "title": "Darboe Says UDP Has Never Encouraged Political Violence",
       "summary": "By Fatou Sillah ANM Ousainu Darboe, leader of the United Democratic Party (UDP), has rejected claims that his party promotes political violence, saying it has consistently urged its supporters to conduct their political activities peacefully and responsibly. Mr. Darboe said th...",
@@ -391,7 +507,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-22T15:44:47.125Z",
-    "count": 16
+    "generatedAt": "2026-12-22T21:22:33.920Z",
+    "count": 21
   }
 }

@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "34f9e5a343421e25",
+      "title": "Lamin Ceesay Calls for More Educated and Competent Lawmakers in The Gambia",
+      "summary": "By Fatou Sillah Lamin Ceesay, a United Democratic Party lawmaker representing Kiang West, has called on Gambians to elect more educated and competent representatives to the National Assembly, arguing that shortcomings in the expertise of some lawmakers have undermined Parliame...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/lamin-ceesay-calls-for-more-educated-and-competent-lawmakers-in-the-gambia/",
+      "publishedAt": "2026-12-22T21:17:36.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "287ce3ae7f59a503",
       "title": "Darboe Says UDP Has Never Encouraged Political Violence",
       "summary": "By Fatou Sillah ANM Ousainu Darboe, leader of the United Democratic Party (UDP), has rejected claims that his party promotes political violence, saying it has consistently urged its supporters to conduct their political activities peacefully and responsibly. Mr. Darboe said th...",
@@ -1673,31 +1696,6 @@
       "status": "published"
     },
     {
-      "id": "e40db238d3767a3d",
-      "title": "Suwaneh Urges UDP Supporters to Remain Resolute, Says 61% of Voters Rejected Barrow",
-      "summary": "By Seedy Jobe Hagi Suwaneh, the National Youth President of the United Democratic Party (UDP), has urged party supporters to remain resolute following the presidential election, arguing that President Adama Barrow’s victory does not reflect the support of the majority of Gambi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/suwaneh-urges-udp-supporters-to-remain-resolute-says-61-of-voters-rejected-barrow/",
-      "publishedAt": "2026-12-11T08:15:28.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -1706,7 +1704,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-22T15:44:40.019Z",
+      "collectedAt": "2026-12-22T21:21:49.039Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1722,7 +1720,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-22T15:44:47.125Z",
+    "generatedAt": "2026-12-22T21:22:33.920Z",
     "count": 73
   }
 }

@@ -184,35 +184,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "e40db238d3767a3d",
-      "title": "Suwaneh Urges UDP Supporters to Remain Resolute, Says 61% of Voters Rejected Barrow",
-      "summary": "By Seedy Jobe Hagi Suwaneh, the National Youth President of the United Democratic Party (UDP), has urged party supporters to remain resolute following the presidential election, arguing that President Adama Barrow’s victory does not reflect the support of the majority of Gambi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/suwaneh-urges-udp-supporters-to-remain-resolute-says-61-of-voters-rejected-barrow/",
-      "publishedAt": "2026-12-11T08:15:28.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-22T15:44:47.125Z",
-    "count": 9
+    "generatedAt": "2026-12-22T21:22:33.920Z",
+    "count": 8
   }
 }

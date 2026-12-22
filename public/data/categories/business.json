@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "2ae907811b436f2f",
+      "title": "Brufut Diaspora Returns Home to Support Mothers and Newborns",
+      "summary": "By Makutu Manneh For a group of Brufut natives living abroad, returning home this year was an opportunity to give back to the community, particularly to women navigating pregnancy and the early stages of motherhood. In partnership with the National Nutrition Agency (NaNA), the...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/brufut-diaspora-returns-home-to-support-mothers-and-newborns/",
+      "publishedAt": "2026-12-22T18:24:45.000Z",
+      "collectedAt": "2026-12-22T21:22:29.842Z",
+      "region": "west-coast",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "53931a27f8ac0e36",
       "title": "Kebbeh Urges Gambian Entrepreneurs to Prioritize Specialization and Market Research",
       "summary": "By Seedy Jobe Gambian entrepreneurs must move away from frequently switching between businesses and instead focus on developing expertise in specific sectors to build sustainable enterprises, attract customers, and secure financing, Baboucarr Kebbeh, Chief Executive Officer of...",
@@ -908,31 +932,6 @@
       "status": "published"
     },
     {
-      "id": "e40db238d3767a3d",
-      "title": "Suwaneh Urges UDP Supporters to Remain Resolute, Says 61% of Voters Rejected Barrow",
-      "summary": "By Seedy Jobe Hagi Suwaneh, the National Youth President of the United Democratic Party (UDP), has urged party supporters to remain resolute following the presidential election, arguing that President Adama Barrow’s victory does not reflect the support of the majority of Gambi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/suwaneh-urges-udp-supporters-to-remain-resolute-says-61-of-voters-rejected-barrow/",
-      "publishedAt": "2026-12-11T08:15:28.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -941,7 +940,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-22T15:44:40.019Z",
+      "collectedAt": "2026-12-22T21:21:49.039Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -964,7 +963,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/drama-25-year-old-man-allegedly-caught-in-bed-with-stepmothers-18-year-old-daughter/",
       "publishedAt": "2026-11-18T07:26:46.000Z",
-      "collectedAt": "2026-12-22T15:44:40.019Z",
+      "collectedAt": "2026-12-22T21:21:49.039Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -980,7 +979,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-22T15:44:47.125Z",
+    "generatedAt": "2026-12-22T21:22:33.920Z",
     "count": 41
   }
 }
