@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "d6c37020e309085a",
+      "title": "Kartong Fish Smokers and Dealers Seek Government Intervention Over Poor Working Conditions",
+      "summary": "By Seedy Jobe Fish smokers and seafood dealers in Kartong are calling on the government to improve working conditions at the community’s fish-processing site, citing inadequate smoking facilities, a lack of access to water, and the absence of a designated market as persistent ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/kartong-fish-smokers-and-dealers-seek-government-intervention-over-poor-working-conditions/",
+      "publishedAt": "2026-12-22T00:54:43.000Z",
+      "collectedAt": "2026-12-22T06:24:01.099Z",
+      "region": "west-coast",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "287ce3ae7f59a503",
+      "title": "Darboe Says UDP Has Never Encouraged Political Violence",
+      "summary": "By Fatou Sillah ANM Ousainu Darboe, leader of the United Democratic Party (UDP), has rejected claims that his party promotes political violence, saying it has consistently urged its supporters to conduct their political activities peacefully and responsibly. Mr. Darboe said th...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-says-udp-has-never-encouraged-political-violence/",
+      "publishedAt": "2026-12-21T23:15:44.000Z",
+      "collectedAt": "2026-12-22T06:24:01.099Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "327914b069a60037",
       "title": "PIU Operations Chief Urges Public to Provide Statements to Help Combat Gang Violence",
       "summary": "By Makutu Manneh Babou Jeng, Chief of Operations of the Police Intervention Unit (PIU), has commended members of the public for providing intelligence to the police but urged them to go a step further by giving formal statements to support investigations into gang-related viol...",
@@ -860,59 +908,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "94e413107f78697c",
-      "title": "Cham Jr. Says UNITE Eroded Barrow’s Support Base, but Alliance With UDP Would Not Have Secured Victory",
-      "summary": "By Seedy Jobe MC Cham Jr., campaign manager of UNITE, has said that his party’s participation in the presidential election significantly eroded President Adama Barrow’s traditional support base, dismissing suggestions that an alliance with the United Democratic Party (UDP) wou...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/cham-jr-says-unite-eroded-barrows-support-base-but-alliance-with-udp-would-not-have-secured-victory/",
-      "publishedAt": "2026-12-10T15:18:24.000Z",
-      "collectedAt": "2026-12-11T05:42:59.289Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "fb423395f6c5ea65",
-      "title": "Presidential Adviser Mballow Says Gambia Will Become ‘Supermarket of West Africa’ Under Barrow",
-      "summary": "By Makutu Manneh Presidential Adviser Saikou Mballow has expressed confidence that The Gambia will emerge as a major regional commercial and investment hub over the next five years under President Adama Barrow’s leadership, describing his vision for the country as the “superma...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/presidential-adviser-mballow-says-gambia-will-become-supermarket-of-west-africa-under-barrow/",
-      "publishedAt": "2026-12-09T22:27:32.000Z",
-      "collectedAt": "2026-12-10T10:17:42.141Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-21T22:57:37.494Z",
+    "generatedAt": "2026-12-22T06:24:05.156Z",
     "count": 38
   }
 }

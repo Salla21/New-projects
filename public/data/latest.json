@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "d6c37020e309085a",
+      "title": "Kartong Fish Smokers and Dealers Seek Government Intervention Over Poor Working Conditions",
+      "summary": "By Seedy Jobe Fish smokers and seafood dealers in Kartong are calling on the government to improve working conditions at the community’s fish-processing site, citing inadequate smoking facilities, a lack of access to water, and the absence of a designated market as persistent ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/kartong-fish-smokers-and-dealers-seek-government-intervention-over-poor-working-conditions/",
+      "publishedAt": "2026-12-22T00:54:43.000Z",
+      "collectedAt": "2026-12-22T06:24:01.099Z",
+      "region": "west-coast",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "287ce3ae7f59a503",
+      "title": "Darboe Says UDP Has Never Encouraged Political Violence",
+      "summary": "By Fatou Sillah ANM Ousainu Darboe, leader of the United Democratic Party (UDP), has rejected claims that his party promotes political violence, saying it has consistently urged its supporters to conduct their political activities peacefully and responsibly. Mr. Darboe said th...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-says-udp-has-never-encouraged-political-violence/",
+      "publishedAt": "2026-12-21T23:15:44.000Z",
+      "collectedAt": "2026-12-22T06:24:01.099Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "327914b069a60037",
       "title": "PIU Operations Chief Urges Public to Provide Statements to Help Combat Gang Violence",
       "summary": "By Makutu Manneh Babou Jeng, Chief of Operations of the Police Intervention Unit (PIU), has commended members of the public for providing intelligence to the police but urged them to go a step further by giving formal statements to support investigations into gang-related viol...",
@@ -2281,58 +2329,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "9bf139844c715a5e",
-      "title": "UNITE Youth President Says Barrow Is a Plurality President, Not a Minority President",
-      "summary": "By Fatou Sillah Tobaski Sibi, the National Youth President of UNITE, has defended the legitimacy of President Adama Barrow’s victory in the December 5 presidential election, arguing that he should be described as a plurality president rather than a minority president. Sibi sai...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/unite-youth-president-says-barrow-is-a-plurality-president-not-a-minority-president/",
-      "publishedAt": "2026-12-11T08:12:31.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "06d788d489b377ee",
-      "title": "Nominated NAM Accuses Opposition Commentators of Double Standards Over Barrow’s 39.3% Victory",
-      "summary": "By Fatou Sillah Nominated National Assembly Member Kebba Lang Fofana has accused opposition commentators of applying double standards in their criticism of President Adama Barrow’s victory in the December 5 presidential election, arguing that some of the same voices celebrated...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/nominated-nam-accuses-opposition-commentators-of-double-standards-over-barrows-39-3-victory/",
-      "publishedAt": "2026-12-10T15:34:45.000Z",
-      "collectedAt": "2026-12-11T05:42:59.289Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-21T22:57:37.494Z",
+    "generatedAt": "2026-12-22T06:24:05.156Z",
     "count": 100
   }
 }

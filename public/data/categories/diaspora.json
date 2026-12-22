@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "287ce3ae7f59a503",
+      "title": "Darboe Says UDP Has Never Encouraged Political Violence",
+      "summary": "By Fatou Sillah ANM Ousainu Darboe, leader of the United Democratic Party (UDP), has rejected claims that his party promotes political violence, saying it has consistently urged its supporters to conduct their political activities peacefully and responsibly. Mr. Darboe said th...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-says-udp-has-never-encouraged-political-violence/",
+      "publishedAt": "2026-12-21T23:15:44.000Z",
+      "collectedAt": "2026-12-22T06:24:01.099Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "0cdaf048942f2729",
       "title": "New diagnostic centre opens in Sukuta with free health screenings for 93 resident",
       "summary": "By Dawda Baldeh A new medical diagnostic centre has officially opened in Nema-Su, Sukuta, marking its launch by providing free health screenings to 93 residents. AZMURAZ Diagnostics inaugurated the facility in partnership with the Nurse Nyima Health & Wellness Foundation durin...",
@@ -363,34 +388,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "2a416e5b3ae3e375",
-      "title": "Seedy Njie Rejects EU Findings on Incumbency Advantage in 2026 Presidential Election",
-      "summary": "By Makutu Manneh Seedy Njie, deputy spokesperson of the ruling National People’s Party (NPP), has disputed the European Union Election Observation Mission’s assessment that The Gambia’s 2026 presidential election was undermined by an uneven playing field that favoured incumben...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/seedy-njie-rejects-eu-findings-on-incumbency-advantage-in-2026-presidential-election/",
-      "publishedAt": "2026-12-09T22:52:50.000Z",
-      "collectedAt": "2026-12-10T10:17:42.141Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-21T22:57:37.494Z",
+    "generatedAt": "2026-12-22T06:24:05.156Z",
     "count": 16
   }
 }

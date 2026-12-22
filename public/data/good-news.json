@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "d6c37020e309085a",
+      "title": "Kartong Fish Smokers and Dealers Seek Government Intervention Over Poor Working Conditions",
+      "summary": "By Seedy Jobe Fish smokers and seafood dealers in Kartong are calling on the government to improve working conditions at the community’s fish-processing site, citing inadequate smoking facilities, a lack of access to water, and the absence of a designated market as persistent ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/kartong-fish-smokers-and-dealers-seek-government-intervention-over-poor-working-conditions/",
+      "publishedAt": "2026-12-22T00:54:43.000Z",
+      "collectedAt": "2026-12-22T06:24:01.099Z",
+      "region": "west-coast",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "327914b069a60037",
       "title": "PIU Operations Chief Urges Public to Provide Statements to Help Combat Gang Violence",
       "summary": "By Makutu Manneh Babou Jeng, Chief of Operations of the Police Intervention Unit (PIU), has commended members of the public for providing intelligence to the police but urged them to go a step further by giving formal statements to support investigations into gang-related viol...",
@@ -587,58 +610,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "f059c0bc7bd0b81f",
-      "title": "NPP Deputy Campaign Manager Cham Credits Barrow’s Development Record for Election Victory",
-      "summary": "By Seedy Jobe Abdoulie Cham, deputy campaign manager of the National People’s Party (NPP), has attributed President Adama Barrow’s re-election largely to his development record, arguing that the president’s performance in office was the decisive factor in securing his victory....",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/npp-deputy-campaign-manager-cham-credits-barrows-development-record-for-election-victory/",
-      "publishedAt": "2026-12-10T11:59:28.000Z",
-      "collectedAt": "2026-12-11T05:42:59.289Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Admin",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "fb423395f6c5ea65",
-      "title": "Presidential Adviser Mballow Says Gambia Will Become ‘Supermarket of West Africa’ Under Barrow",
-      "summary": "By Makutu Manneh Presidential Adviser Saikou Mballow has expressed confidence that The Gambia will emerge as a major regional commercial and investment hub over the next five years under President Adama Barrow’s leadership, describing his vision for the country as the “superma...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/presidential-adviser-mballow-says-gambia-will-become-supermarket-of-west-africa-under-barrow/",
-      "publishedAt": "2026-12-09T22:27:32.000Z",
-      "collectedAt": "2026-12-10T10:17:42.141Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-21T22:57:37.494Z",
-    "count": 27
+    "generatedAt": "2026-12-22T06:24:05.156Z",
+    "count": 26
   }
 }
