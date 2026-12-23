@@ -9,7 +9,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-23T02:04:40.256Z",
+      "collectedAt": "2026-12-23T11:20:38.753Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -30,7 +30,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-23T02:04:40.256Z",
+      "collectedAt": "2026-12-23T11:20:38.753Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -53,7 +53,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-23T02:04:40.256Z",
+      "collectedAt": "2026-12-23T11:20:38.753Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -66,31 +66,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "5262e807ca0ba51c",
-      "title": "Does Bakau Have a N*de Beach? Mysterious Sign Sparks Curiosity",
-      "summary": "A mysterious sign spotted in Cape Point, Bakau, has raised eyebrows and sparked speculation over whether…\nThe post Does Bakau Have a N*de Beach? Mysterious Sign Sparks Curiosity appeared first on What's On Gambia.",
-      "sourceId": "whats-on-gambia",
-      "sourceName": "What's On Gambia",
-      "sourceUrl": "https://whatson-gambia.com/feed/",
-      "originalUrl": "https://whatson-gambia.com/does-bakau-have-a-nde-beach-mysterious-sign-sparks-curiosity/",
-      "publishedAt": "2026-11-25T08:31:56.000Z",
-      "collectedAt": "2026-12-23T02:04:40.256Z",
-      "region": "kanifing",
-      "categories": [],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Eddy Jatta",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T02:04:45.583Z",
-    "count": 4
+    "generatedAt": "2026-12-23T11:20:46.413Z",
+    "count": 3
   }
 }

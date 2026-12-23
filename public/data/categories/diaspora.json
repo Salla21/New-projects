@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "d865e85373c12dfe",
+      "title": "Country in Shock as Former Immigration Officer Exposes Alleged S3xually Harassment at GID",
+      "summary": "The country has been thrown into fresh controversy after a former immigration officer, Fatou Ceesay, publicly…\nThe post Country in Shock as Former Immigration Officer Exposes Alleged S3xually Harassment at GID appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/country-in-shock-as-former-immigration-officer-exposes-alleged-s3xually-harassment-at-gid/",
+      "publishedAt": "2026-12-23T08:55:38.000Z",
+      "collectedAt": "2026-12-23T11:20:38.753Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Eddy Jatta",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "2369ba79ec1ecc04",
       "title": "Former Immigration Officer Accuses Commandant of Retaliation; GID Launches Review",
       "summary": "By Makutu Manneh Fatou Ceesay, a former senior officer of the Gambia Immigration Department (GID), has accused the department’s Training School Commandant, Hatab Bojang, of abusing his authority to retaliate against her and her family after she allegedly rejected his romantic ...",
@@ -507,7 +530,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T02:04:45.583Z",
-    "count": 21
+    "generatedAt": "2026-12-23T11:20:46.413Z",
+    "count": 22
   }
 }

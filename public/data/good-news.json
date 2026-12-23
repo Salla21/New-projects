@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "debe8f60f3921133",
+      "title": "Pa Ebou’s ‘Deret’ Music Video Surpasses One Million YouTube Views",
+      "summary": "Gambian rising music star Pa Ebou is celebrating a major milestone as his hit song ‘Deret’…\nThe post Pa Ebou’s ‘Deret’ Music Video Surpasses One Million YouTube Views appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/pa-ebous-deret-music-video-surpasses-one-million-youtube-views/",
+      "publishedAt": "2026-12-23T08:57:23.000Z",
+      "collectedAt": "2026-12-23T11:20:38.753Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Lamin Saidy",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "2369ba79ec1ecc04",
       "title": "Former Immigration Officer Accuses Commandant of Retaliation; GID Launches Review",
       "summary": "By Makutu Manneh Fatou Ceesay, a former senior officer of the Gambia Immigration Department (GID), has accused the department’s Training School Commandant, Hatab Bojang, of abusing his authority to retaliate against her and her family after she allegedly rejected his romantic ...",
@@ -573,7 +594,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-23T02:04:40.256Z",
+      "collectedAt": "2026-12-23T11:20:38.753Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -589,7 +610,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T02:04:45.583Z",
-    "count": 25
+    "generatedAt": "2026-12-23T11:20:46.413Z",
+    "count": 26
   }
 }
