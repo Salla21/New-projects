@@ -1,6 +1,73 @@
 {
   "items": [
     {
+      "id": "5a9b8e56824681fe",
+      "title": "IMF Chief Commends The Gambia’s Leadership in Advancing Africa’s Economic Agenda",
+      "summary": "By Makutu Manneh Kristalina Georgieva, the managing director of the International Monetary Fund, has commended The Gambia for its leadership in advancing Africa’s economic priorities while calling for stronger domestic reforms, affordable financing, and greater private-sector ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/imf-chief-commends-the-gambias-leadership-in-advancing-africas-economic-agenda/",
+      "publishedAt": "2026-12-23T18:43:13.000Z",
+      "collectedAt": "2026-12-23T18:55:26.176Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "a536970f7c135131",
+      "title": "Gender Minister Says FGM Is Not a Religious Obligation as Gambia Launches New Strategy",
+      "summary": "By Seedy Jobe The Gambia has launched a new national strategy to reduce and ultimately eliminate female genital mutilation (FGM), intensifying efforts to protect women and girls from a deeply entrenched cultural practice that continues to pose serious health risks. Speaking in...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gender-minister-says-fgm-is-not-a-religious-obligation-as-gambia-launches-new-strategy/",
+      "publishedAt": "2026-12-23T18:35:21.000Z",
+      "collectedAt": "2026-12-23T18:55:26.176Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "f91a1734e4742f82",
+      "title": "IMF flags CBG rule breaches over emergency financing of Gambia’s power crisis",
+      "summary": "By Hadram Hydara The International Monetary Fund (IMF) has revealed that emergency financial assistance provided by the Central Bank of The Gambia to address the country’s electricity crisis breached programme targets and provisions of the Central Bank Act, raising concerns ab...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/imf-flags-cbg-rule-breaches-over-emergency-financing-of-gambias-power-crisis/",
+      "publishedAt": "2026-12-23T13:09:42.000Z",
+      "collectedAt": "2026-12-23T18:55:24.245Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "b6fa17f05f6a0469",
       "title": "Only rich semesters are in town",
       "summary": "The Gambia’s holiday season is proving to be a playground for the wealthy, as the rising…\nThe post Only rich semesters are in town appeared first on What's On Gambia.",
@@ -2090,77 +2157,6 @@
       "status": "published"
     },
     {
-      "id": "d88685f6d0488e25",
-      "title": "Keita Says United Labour Front Will Make Workers’ Demands Harder for Government to Ignore",
-      "summary": "By Seedy Jobe Isatou Keita, Vice President of the Federation of Labour Unions of The Gambia (FLUG), has called for a stronger and more unified labour movement, arguing that collective action would give workers greater bargaining power and make their demands harder for the gove...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/keita-says-united-labour-front-will-make-workers-demands-harder-for-government-to-ignore-2/",
-      "publishedAt": "2026-12-12T00:52:07.000Z",
-      "collectedAt": "2026-12-12T14:32:07.680Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "5091bf02f85603a4",
-      "title": "Keita Says United Labour Front Will Make Workers’ Demands Harder for Government to Ignore",
-      "summary": "By Seedy Jobe Isatou Keita, Vice President of the Federation of Labour Unions of The Gambia (FLUG), has called for a stronger and more unified labour movement, arguing that collective action would give workers greater bargaining power and make their demands harder for the gove...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/keita-says-united-labour-front-will-make-workers-demands-harder-for-government-to-ignore/",
-      "publishedAt": "2026-12-11T23:11:04.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Admin",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "b11e552a1ea21a76",
-      "title": "Gitteh Credits Bensouda’s Early Concession With Helping Avert Post-Election Tensions",
-      "summary": "By Fatou Sillah Ahmad Gitteh, Special Adviser to the Minister of Digital Economy and a senior member of the National People’s Party (NPP), has credited Unite leader Talib Ahmed Bensouda’s early concession with helping to preserve peace following The Gambia’s December 5 preside...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gitteh-credits-bensoudas-early-concession-with-helping-avert-post-election-tensions/",
-      "publishedAt": "2026-12-11T22:59:28.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "846a3899756b1f29",
       "title": "Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb",
       "summary": "Fast-rising Gambian musician Pa Ebou is making waves with his latest music video, Deret, which was…\nThe post Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb appeared first on What's On Gambia.",
@@ -2169,7 +2165,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-23T11:20:38.753Z",
+      "collectedAt": "2026-12-23T18:55:24.117Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2190,7 +2186,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-23T11:20:38.753Z",
+      "collectedAt": "2026-12-23T18:55:24.117Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2213,7 +2209,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-23T11:20:38.753Z",
+      "collectedAt": "2026-12-23T18:55:24.117Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2229,7 +2225,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T11:20:46.413Z",
+    "generatedAt": "2026-12-23T18:55:30.292Z",
     "count": 96
   }
 }

@@ -147,35 +147,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "b11e552a1ea21a76",
-      "title": "Gitteh Credits Bensouda’s Early Concession With Helping Avert Post-Election Tensions",
-      "summary": "By Fatou Sillah Ahmad Gitteh, Special Adviser to the Minister of Digital Economy and a senior member of the National People’s Party (NPP), has credited Unite leader Talib Ahmed Bensouda’s early concession with helping to preserve peace following The Gambia’s December 5 preside...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gitteh-credits-bensoudas-early-concession-with-helping-avert-post-election-tensions/",
-      "publishedAt": "2026-12-11T22:59:28.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T11:20:46.413Z",
-    "count": 7
+    "generatedAt": "2026-12-23T18:55:30.292Z",
+    "count": 6
   }
 }

@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "f91a1734e4742f82",
+      "title": "IMF flags CBG rule breaches over emergency financing of Gambia’s power crisis",
+      "summary": "By Hadram Hydara The International Monetary Fund (IMF) has revealed that emergency financial assistance provided by the Central Bank of The Gambia to address the country’s electricity crisis breached programme targets and provisions of the Central Bank Act, raising concerns ab...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/imf-flags-cbg-rule-breaches-over-emergency-financing-of-gambias-power-crisis/",
+      "publishedAt": "2026-12-23T13:09:42.000Z",
+      "collectedAt": "2026-12-23T18:55:24.245Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "2ae907811b436f2f",
       "title": "Brufut Diaspora Returns Home to Support Mothers and Newborns",
       "summary": "By Makutu Manneh For a group of Brufut natives living abroad, returning home this year was an opportunity to give back to the community, particularly to women navigating pregnancy and the early stages of motherhood. In partnership with the National Nutrition Agency (NaNA), the...",
@@ -814,31 +837,6 @@
       "status": "published"
     },
     {
-      "id": "b11e552a1ea21a76",
-      "title": "Gitteh Credits Bensouda’s Early Concession With Helping Avert Post-Election Tensions",
-      "summary": "By Fatou Sillah Ahmad Gitteh, Special Adviser to the Minister of Digital Economy and a senior member of the National People’s Party (NPP), has credited Unite leader Talib Ahmed Bensouda’s early concession with helping to preserve peace following The Gambia’s December 5 preside...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gitteh-credits-bensoudas-early-concession-with-helping-avert-post-election-tensions/",
-      "publishedAt": "2026-12-11T22:59:28.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -847,7 +845,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-23T11:20:38.753Z",
+      "collectedAt": "2026-12-23T18:55:24.117Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -863,7 +861,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T11:20:46.413Z",
+    "generatedAt": "2026-12-23T18:55:30.292Z",
     "count": 36
   }
 }

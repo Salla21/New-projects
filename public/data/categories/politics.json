@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "id": "a536970f7c135131",
+      "title": "Gender Minister Says FGM Is Not a Religious Obligation as Gambia Launches New Strategy",
+      "summary": "By Seedy Jobe The Gambia has launched a new national strategy to reduce and ultimately eliminate female genital mutilation (FGM), intensifying efforts to protect women and girls from a deeply entrenched cultural practice that continues to pose serious health risks. Speaking in...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gender-minister-says-fgm-is-not-a-religious-obligation-as-gambia-launches-new-strategy/",
+      "publishedAt": "2026-12-23T18:35:21.000Z",
+      "collectedAt": "2026-12-23T18:55:26.176Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "bf0b0dcece3738a0",
+      "title": "Juwara Faults Ruling Party and Opposition for Failing to Address Regionalism and Ethnic Politics",
+      "summary": "By Makutu Manneh Lamin Juwara, a political analyst, has accused both The Gambia’s ruling party and the opposition of failing to confront regionalism and ethnicity in the country’s politics, arguing that political leaders have neglected their responsibility to foster civic awar...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/juwara-faults-ruling-party-and-opposition-for-failing-to-address-regionalism-and-ethnic-politics/",
+      "publishedAt": "2026-12-23T18:03:46.000Z",
+      "collectedAt": "2026-12-23T18:55:26.176Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "34f9e5a343421e25",
       "title": "Lamin Ceesay Calls for More Educated and Competent Lawmakers in The Gambia",
       "summary": "By Fatou Sillah Lamin Ceesay, a United Democratic Party lawmaker representing Kiang West, has called on Gambians to elect more educated and competent representatives to the National Assembly, arguing that shortcomings in the expertise of some lawmakers have undermined Parliame...",
@@ -1602,77 +1648,6 @@
       "status": "published"
     },
     {
-      "id": "d88685f6d0488e25",
-      "title": "Keita Says United Labour Front Will Make Workers’ Demands Harder for Government to Ignore",
-      "summary": "By Seedy Jobe Isatou Keita, Vice President of the Federation of Labour Unions of The Gambia (FLUG), has called for a stronger and more unified labour movement, arguing that collective action would give workers greater bargaining power and make their demands harder for the gove...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/keita-says-united-labour-front-will-make-workers-demands-harder-for-government-to-ignore-2/",
-      "publishedAt": "2026-12-12T00:52:07.000Z",
-      "collectedAt": "2026-12-12T14:32:07.680Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "5091bf02f85603a4",
-      "title": "Keita Says United Labour Front Will Make Workers’ Demands Harder for Government to Ignore",
-      "summary": "By Seedy Jobe Isatou Keita, Vice President of the Federation of Labour Unions of The Gambia (FLUG), has called for a stronger and more unified labour movement, arguing that collective action would give workers greater bargaining power and make their demands harder for the gove...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/keita-says-united-labour-front-will-make-workers-demands-harder-for-government-to-ignore/",
-      "publishedAt": "2026-12-11T23:11:04.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Admin",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "b11e552a1ea21a76",
-      "title": "Gitteh Credits Bensouda’s Early Concession With Helping Avert Post-Election Tensions",
-      "summary": "By Fatou Sillah Ahmad Gitteh, Special Adviser to the Minister of Digital Economy and a senior member of the National People’s Party (NPP), has credited Unite leader Talib Ahmed Bensouda’s early concession with helping to preserve peace following The Gambia’s December 5 preside...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gitteh-credits-bensoudas-early-concession-with-helping-avert-post-election-tensions/",
-      "publishedAt": "2026-12-11T22:59:28.000Z",
-      "collectedAt": "2026-12-11T23:13:28.929Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -1681,7 +1656,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-23T11:20:38.753Z",
+      "collectedAt": "2026-12-23T18:55:24.117Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1697,7 +1672,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T11:20:46.413Z",
-    "count": 72
+    "generatedAt": "2026-12-23T18:55:30.292Z",
+    "count": 71
   }
 }

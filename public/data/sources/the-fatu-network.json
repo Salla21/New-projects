@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "f91a1734e4742f82",
+      "title": "IMF flags CBG rule breaches over emergency financing of Gambia’s power crisis",
+      "summary": "By Hadram Hydara The International Monetary Fund (IMF) has revealed that emergency financial assistance provided by the Central Bank of The Gambia to address the country’s electricity crisis breached programme targets and provisions of the Central Bank Act, raising concerns ab...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/imf-flags-cbg-rule-breaches-over-emergency-financing-of-gambias-power-crisis/",
+      "publishedAt": "2026-12-23T13:09:42.000Z",
+      "collectedAt": "2026-12-23T18:55:24.245Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "c4a47d49454477e6",
       "title": "GID Breaks Silence on Former Officer’s Allegations, Vows Accountability",
       "summary": "Written by: Dawda Daldeh The Gambia Immigration Department (GID) has responded to allegations made online by former immigration officer Fatou Ceesay concerning the institution and some of its serving officers. In a statement, the Department said it takes the allegations seriou...",
@@ -669,7 +692,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T11:20:46.413Z",
-    "count": 29
+    "generatedAt": "2026-12-23T18:55:30.292Z",
+    "count": 30
   }
 }

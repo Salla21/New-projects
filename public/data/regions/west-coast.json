@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "bf0b0dcece3738a0",
+      "title": "Juwara Faults Ruling Party and Opposition for Failing to Address Regionalism and Ethnic Politics",
+      "summary": "By Makutu Manneh Lamin Juwara, a political analyst, has accused both The Gambia’s ruling party and the opposition of failing to confront regionalism and ethnicity in the country’s politics, arguing that political leaders have neglected their responsibility to foster civic awar...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/juwara-faults-ruling-party-and-opposition-for-failing-to-address-regionalism-and-ethnic-politics/",
+      "publishedAt": "2026-12-23T18:03:46.000Z",
+      "collectedAt": "2026-12-23T18:55:26.176Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Admin",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "2ae907811b436f2f",
       "title": "Brufut Diaspora Returns Home to Support Mothers and Newborns",
       "summary": "By Makutu Manneh For a group of Brufut natives living abroad, returning home this year was an opportunity to give back to the community, particularly to women navigating pregnancy and the early stages of motherhood. In partnership with the National Nutrition Agency (NaNA), the...",
@@ -166,7 +189,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T11:20:46.413Z",
-    "count": 7
+    "generatedAt": "2026-12-23T18:55:30.292Z",
+    "count": 8
   }
 }
