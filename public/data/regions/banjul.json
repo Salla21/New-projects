@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "id": "60f7a359424d6cfc",
+      "title": "Gambia misses IMF tax revenue target by D268M as fiscal pressures mount",
+      "summary": "By Hadram Hydara The Gambian government fell D268 million short of its tax revenue target for the first nine months of 2026, according to the International Monetary Fund (IMF), which has warned that delays in economic reforms and growing spending pressures could undermine the ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambia-misses-imf-tax-revenue-target-by-d268m-as-fiscal-pressures-mount/",
+      "publishedAt": "2026-12-24T14:08:30.000Z",
+      "collectedAt": "2026-12-24T17:09:58.720Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "07f6a24a23850a10",
+      "title": "‘We are already citizens of Africa’: Diaspora advocates renew push for Gambian citizenship",
+      "summary": "By Dawda Baldeh ​African diaspora campaigners living in The Gambia have renewed calls for the government to create a dedicated citizenship pathway for descendants of enslaved Africans, arguing they should not face the same 15-year naturalisation requirement as other foreign na...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/we-are-already-citizens-of-africa-diaspora-advocates-renew-push-for-gambian-citizenship/",
+      "publishedAt": "2026-12-24T12:44:19.000Z",
+      "collectedAt": "2026-12-24T17:09:58.720Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f0a41998e6c72e2a",
       "title": "Kiang West Lawmaker Calls for Electoral Reforms Ahead of 2027 Elections",
       "summary": "By Fatou Sillah Lamin Ceesay, the National Assembly member for Kiang West, has called for sweeping electoral reforms ahead of The Gambia’s 2027 elections, warning that weaknesses in the country’s electoral system could undermine the credibility of future polls and erode public...",
@@ -2063,53 +2109,6 @@
       "status": "published"
     },
     {
-      "id": "db8dda55b035e1ec",
-      "title": "UDP’s Sulayman Saho Alleges Presidential Election Was Rigged Before Polling Day",
-      "summary": "By Seedy Jobe Sulayman Saho, the National Assembly member for Central Badibou and national organizing secretary of the United Democratic Party (UDP), has alleged that The Gambia’s December 5 presidential election was manipulated long before polling day, describing it as the mo...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/udps-sulayman-saho-alleges-presidential-election-was-rigged-before-polling-day/",
-      "publishedAt": "2026-12-12T17:15:50.000Z",
-      "collectedAt": "2026-12-13T06:20:52.243Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4c4026e9f46481a2",
-      "title": "Sonko Urges Opposition to Target National Assembly Majority to Balance Power and Advance Reforms",
-      "summary": "By Seedy Jobe Sheriffo Sonko, the transport councillor at the Brikama Area Council and a stalwart of the United Democratic Party (UDP), has called on Gambians to use the upcoming April parliamentary elections to shift the balance of power by giving the opposition control of th...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/sonko-urges-opposition-to-target-national-assembly-majority-to-balance-power-and-advance-reforms/",
-      "publishedAt": "2026-12-12T14:48:25.000Z",
-      "collectedAt": "2026-12-13T06:20:52.243Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "846a3899756b1f29",
       "title": "Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb",
       "summary": "Fast-rising Gambian musician Pa Ebou is making waves with his latest music video, Deret, which was…\nThe post Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb appeared first on What's On Gambia.",
@@ -2118,7 +2117,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-24T08:38:21.398Z",
+      "collectedAt": "2026-12-24T17:09:58.567Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2139,7 +2138,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-24T08:38:21.398Z",
+      "collectedAt": "2026-12-24T17:09:58.567Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2162,7 +2161,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-24T08:38:21.398Z",
+      "collectedAt": "2026-12-24T17:09:58.567Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2178,7 +2177,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T08:38:26.745Z",
+    "generatedAt": "2026-12-24T17:10:03.908Z",
     "count": 94
   }
 }

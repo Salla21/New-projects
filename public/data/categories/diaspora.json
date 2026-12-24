@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "07f6a24a23850a10",
+      "title": "‘We are already citizens of Africa’: Diaspora advocates renew push for Gambian citizenship",
+      "summary": "By Dawda Baldeh ​African diaspora campaigners living in The Gambia have renewed calls for the government to create a dedicated citizenship pathway for descendants of enslaved Africans, arguing they should not face the same 15-year naturalisation requirement as other foreign na...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/we-are-already-citizens-of-africa-diaspora-advocates-renew-push-for-gambian-citizenship/",
+      "publishedAt": "2026-12-24T12:44:19.000Z",
+      "collectedAt": "2026-12-24T17:09:58.720Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "d865e85373c12dfe",
       "title": "Country in Shock as Former Immigration Officer Exposes Alleged S3xually Harassment at GID",
       "summary": "The country has been thrown into fresh controversy after a former immigration officer, Fatou Ceesay, publicly…\nThe post Country in Shock as Former Immigration Officer Exposes Alleged S3xually Harassment at GID appeared first on What's On Gambia.",
@@ -530,7 +553,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T08:38:26.745Z",
-    "count": 22
+    "generatedAt": "2026-12-24T17:10:03.908Z",
+    "count": 23
   }
 }

@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "60f7a359424d6cfc",
+      "title": "Gambia misses IMF tax revenue target by D268M as fiscal pressures mount",
+      "summary": "By Hadram Hydara The Gambian government fell D268 million short of its tax revenue target for the first nine months of 2026, according to the International Monetary Fund (IMF), which has warned that delays in economic reforms and growing spending pressures could undermine the ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambia-misses-imf-tax-revenue-target-by-d268m-as-fiscal-pressures-mount/",
+      "publishedAt": "2026-12-24T14:08:30.000Z",
+      "collectedAt": "2026-12-24T17:09:58.720Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f91a1734e4742f82",
       "title": "IMF flags CBG rule breaches over emergency financing of Gambia’s power crisis",
       "summary": "By Hadram Hydara The International Monetary Fund (IMF) has revealed that emergency financial assistance provided by the Central Bank of The Gambia to address the country’s electricity crisis breached programme targets and provisions of the Central Bank Act, raising concerns ab...",
@@ -764,30 +787,6 @@
       "status": "published"
     },
     {
-      "id": "4c4026e9f46481a2",
-      "title": "Sonko Urges Opposition to Target National Assembly Majority to Balance Power and Advance Reforms",
-      "summary": "By Seedy Jobe Sheriffo Sonko, the transport councillor at the Brikama Area Council and a stalwart of the United Democratic Party (UDP), has called on Gambians to use the upcoming April parliamentary elections to shift the balance of power by giving the opposition control of th...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/sonko-urges-opposition-to-target-national-assembly-majority-to-balance-power-and-advance-reforms/",
-      "publishedAt": "2026-12-12T14:48:25.000Z",
-      "collectedAt": "2026-12-13T06:20:52.243Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -796,7 +795,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-24T08:38:21.398Z",
+      "collectedAt": "2026-12-24T17:09:58.567Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -812,7 +811,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T08:38:26.745Z",
+    "generatedAt": "2026-12-24T17:10:03.908Z",
     "count": 34
   }
 }

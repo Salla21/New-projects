@@ -94,57 +94,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "db8dda55b035e1ec",
-      "title": "UDP’s Sulayman Saho Alleges Presidential Election Was Rigged Before Polling Day",
-      "summary": "By Seedy Jobe Sulayman Saho, the National Assembly member for Central Badibou and national organizing secretary of the United Democratic Party (UDP), has alleged that The Gambia’s December 5 presidential election was manipulated long before polling day, describing it as the mo...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/udps-sulayman-saho-alleges-presidential-election-was-rigged-before-polling-day/",
-      "publishedAt": "2026-12-12T17:15:50.000Z",
-      "collectedAt": "2026-12-13T06:20:52.243Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4c4026e9f46481a2",
-      "title": "Sonko Urges Opposition to Target National Assembly Majority to Balance Power and Advance Reforms",
-      "summary": "By Seedy Jobe Sheriffo Sonko, the transport councillor at the Brikama Area Council and a stalwart of the United Democratic Party (UDP), has called on Gambians to use the upcoming April parliamentary elections to shift the balance of power by giving the opposition control of th...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/sonko-urges-opposition-to-target-national-assembly-majority-to-balance-power-and-advance-reforms/",
-      "publishedAt": "2026-12-12T14:48:25.000Z",
-      "collectedAt": "2026-12-13T06:20:52.243Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T08:38:26.745Z",
-    "count": 6
+    "generatedAt": "2026-12-24T17:10:03.908Z",
+    "count": 4
   }
 }

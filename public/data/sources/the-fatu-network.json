@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "id": "60f7a359424d6cfc",
+      "title": "Gambia misses IMF tax revenue target by D268M as fiscal pressures mount",
+      "summary": "By Hadram Hydara The Gambian government fell D268 million short of its tax revenue target for the first nine months of 2026, according to the International Monetary Fund (IMF), which has warned that delays in economic reforms and growing spending pressures could undermine the ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambia-misses-imf-tax-revenue-target-by-d268m-as-fiscal-pressures-mount/",
+      "publishedAt": "2026-12-24T14:08:30.000Z",
+      "collectedAt": "2026-12-24T17:09:58.720Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "07f6a24a23850a10",
+      "title": "‘We are already citizens of Africa’: Diaspora advocates renew push for Gambian citizenship",
+      "summary": "By Dawda Baldeh ​African diaspora campaigners living in The Gambia have renewed calls for the government to create a dedicated citizenship pathway for descendants of enslaved Africans, arguing they should not face the same 15-year naturalisation requirement as other foreign na...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/we-are-already-citizens-of-africa-diaspora-advocates-renew-push-for-gambian-citizenship/",
+      "publishedAt": "2026-12-24T12:44:19.000Z",
+      "collectedAt": "2026-12-24T17:09:58.720Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f91a1734e4742f82",
       "title": "IMF flags CBG rule breaches over emergency financing of Gambia’s power crisis",
       "summary": "By Hadram Hydara The International Monetary Fund (IMF) has revealed that emergency financial assistance provided by the Central Bank of The Gambia to address the country’s electricity crisis breached programme targets and provisions of the Central Bank Act, raising concerns ab...",
@@ -692,7 +738,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T08:38:26.745Z",
-    "count": 30
+    "generatedAt": "2026-12-24T17:10:03.908Z",
+    "count": 32
   }
 }

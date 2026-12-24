@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "id": "60f7a359424d6cfc",
+      "title": "Gambia misses IMF tax revenue target by D268M as fiscal pressures mount",
+      "summary": "By Hadram Hydara The Gambian government fell D268 million short of its tax revenue target for the first nine months of 2026, according to the International Monetary Fund (IMF), which has warned that delays in economic reforms and growing spending pressures could undermine the ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambia-misses-imf-tax-revenue-target-by-d268m-as-fiscal-pressures-mount/",
+      "publishedAt": "2026-12-24T14:08:30.000Z",
+      "collectedAt": "2026-12-24T17:09:58.720Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "07f6a24a23850a10",
+      "title": "‘We are already citizens of Africa’: Diaspora advocates renew push for Gambian citizenship",
+      "summary": "By Dawda Baldeh ​African diaspora campaigners living in The Gambia have renewed calls for the government to create a dedicated citizenship pathway for descendants of enslaved Africans, arguing they should not face the same 15-year naturalisation requirement as other foreign na...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/we-are-already-citizens-of-africa-diaspora-advocates-renew-push-for-gambian-citizenship/",
+      "publishedAt": "2026-12-24T12:44:19.000Z",
+      "collectedAt": "2026-12-24T17:09:58.720Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f0a41998e6c72e2a",
       "title": "Kiang West Lawmaker Calls for Electoral Reforms Ahead of 2027 Elections",
       "summary": "By Fatou Sillah Lamin Ceesay, the National Assembly member for Kiang West, has called for sweeping electoral reforms ahead of The Gambia’s 2027 elections, warning that weaknesses in the country’s electoral system could undermine the credibility of future polls and erode public...",
@@ -2272,57 +2318,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "ed075ad30585d5f6",
-      "title": "Beyond the Ballot and the Backway: Why Barrow Needs a Communication for Development Agenda",
-      "summary": "OPINION By Muhammed Lamin Drammeh The December 5 election results showed that President Adama Barrow secured 39.3 percent of the valid votes, while the other candidates collectively received 60.7 percent. That combined figure should not be interpreted as a single opposition ma...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/beyond-the-ballot-and-the-backway-why-barrow-needs-a-communication-for-development-agenda/",
-      "publishedAt": "2026-12-12T17:20:36.000Z",
-      "collectedAt": "2026-12-13T06:20:42.894Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "04eb8e01b4cb0c13",
-      "title": "UDP’s Musa Jammeh Urges Gambians to Rethink Political Choices Ahead of Parliamentary Elections",
-      "summary": "By Makutu Manneh Musa Jammeh, a member of the United Democratic Party (UDP), has urged Gambians to reconsider their political choices ahead of the upcoming parliamentary elections, calling for a stronger legislature capable of checking executive power and safeguarding the coun...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/udps-musa-jammeh-urges-gambians-to-rethink-political-choices-ahead-of-parliamentary-elections/",
-      "publishedAt": "2026-12-12T17:20:34.000Z",
-      "collectedAt": "2026-12-13T06:20:52.243Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T08:38:26.745Z",
+    "generatedAt": "2026-12-24T17:10:03.908Z",
     "count": 100
   }
 }
