@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "id": "f0a41998e6c72e2a",
+      "title": "Kiang West Lawmaker Calls for Electoral Reforms Ahead of 2027 Elections",
+      "summary": "By Fatou Sillah Lamin Ceesay, the National Assembly member for Kiang West, has called for sweeping electoral reforms ahead of The Gambia’s 2027 elections, warning that weaknesses in the country’s electoral system could undermine the credibility of future polls and erode public...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/kiang-west-lawmaker-calls-for-electoral-reforms-ahead-of-2027-elections/",
+      "publishedAt": "2026-12-24T00:32:11.000Z",
+      "collectedAt": "2026-12-24T08:38:22.636Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "8a2a34019ca86210",
+      "title": "Sulayman Saho Defends Third-Term Bid, Says Gambia Needs Experienced Lawmakers",
+      "summary": "By Fatou Sillah Sulayman Saho, the United Democratic Party’s National Assembly member for Central Badibou, has defended his decision to seek a third term in office, arguing that parliamentary experience is essential to strengthening legislative oversight and advancing The Gamb...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/sulayman-saho-defends-third-term-bid-says-gambia-needs-experienced-lawmakers/",
+      "publishedAt": "2026-12-23T19:51:01.000Z",
+      "collectedAt": "2026-12-24T08:38:22.636Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "5a9b8e56824681fe",
       "title": "IMF Chief Commends The Gambia’s Leadership in Advancing Africa’s Economic Agenda",
       "summary": "By Makutu Manneh Kristalina Georgieva, the managing director of the International Monetary Fund, has commended The Gambia for its leadership in advancing Africa’s economic priorities while calling for stronger domestic reforms, affordable financing, and greater private-sector ...",
@@ -2072,7 +2118,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-24T00:08:26.290Z",
+      "collectedAt": "2026-12-24T08:38:21.398Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2093,7 +2139,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-24T00:08:26.290Z",
+      "collectedAt": "2026-12-24T08:38:21.398Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2116,7 +2162,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-24T00:08:26.290Z",
+      "collectedAt": "2026-12-24T08:38:21.398Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2132,7 +2178,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T00:08:34.231Z",
-    "count": 92
+    "generatedAt": "2026-12-24T08:38:26.745Z",
+    "count": 94
   }
 }
