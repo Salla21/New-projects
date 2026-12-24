@@ -788,55 +788,6 @@
       "status": "published"
     },
     {
-      "id": "41aee8d11324aca8",
-      "title": "Mballow Attributes Barrow’s Narrow Victory to Low Voter Turnout, Not Rejection",
-      "summary": "By Seedy Jobe Presidential Adviser Saikou Mballow has attributed President Adama Barrow’s narrow victory in the December 5 presidential election to low voter turnout, rejecting suggestions that the results reflected a decline in public support for the incumbent. Speaking on Ke...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/mballow-attributes-barrows-narrow-victory-to-low-voter-turnout-not-rejection/",
-      "publishedAt": "2026-12-12T13:37:06.000Z",
-      "collectedAt": "2026-12-12T14:32:07.680Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "923e7599d763a6ae",
-      "title": "Farmers’ Union Welcomes D40 Groundnut Price, Calls for Smooth 2026–2027 Trade Season",
-      "summary": "By Seedy Jobe The National Farmers Union (NFU) of The Gambia has commended President Adama Barrow and his administration for setting the groundnut producer price at D40 per kilogram, equivalent to D40,000 per tonne, for the 2026–2027 groundnut trade season. In a statement sign...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/farmers-union-welcomes-d40-groundnut-price-calls-for-smooth-2026-2027-trade-season/",
-      "publishedAt": "2026-12-12T01:09:11.000Z",
-      "collectedAt": "2026-12-12T14:32:07.680Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Sally Tizzy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -845,7 +796,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-23T18:55:24.117Z",
+      "collectedAt": "2026-12-24T00:08:26.290Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -861,7 +812,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T18:55:30.292Z",
-    "count": 36
+    "generatedAt": "2026-12-24T00:08:34.231Z",
+    "count": 34
   }
 }

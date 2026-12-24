@@ -122,35 +122,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "41aee8d11324aca8",
-      "title": "Mballow Attributes Barrow’s Narrow Victory to Low Voter Turnout, Not Rejection",
-      "summary": "By Seedy Jobe Presidential Adviser Saikou Mballow has attributed President Adama Barrow’s narrow victory in the December 5 presidential election to low voter turnout, rejecting suggestions that the results reflected a decline in public support for the incumbent. Speaking on Ke...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/mballow-attributes-barrows-narrow-victory-to-low-voter-turnout-not-rejection/",
-      "publishedAt": "2026-12-12T13:37:06.000Z",
-      "collectedAt": "2026-12-12T14:32:07.680Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-23T18:55:30.292Z",
-    "count": 6
+    "generatedAt": "2026-12-24T00:08:34.231Z",
+    "count": 5
   }
 }
