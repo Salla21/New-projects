@@ -526,34 +526,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "04eb8e01b4cb0c13",
-      "title": "UDP’s Musa Jammeh Urges Gambians to Rethink Political Choices Ahead of Parliamentary Elections",
-      "summary": "By Makutu Manneh Musa Jammeh, a member of the United Democratic Party (UDP), has urged Gambians to reconsider their political choices ahead of the upcoming parliamentary elections, calling for a stronger legislature capable of checking executive power and safeguarding the coun...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/udps-musa-jammeh-urges-gambians-to-rethink-political-choices-ahead-of-parliamentary-elections/",
-      "publishedAt": "2026-12-12T17:20:34.000Z",
-      "collectedAt": "2026-12-13T06:20:52.243Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T17:10:03.908Z",
-    "count": 23
+    "generatedAt": "2026-12-24T22:42:14.922Z",
+    "count": 22
   }
 }

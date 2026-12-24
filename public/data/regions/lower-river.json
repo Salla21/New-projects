@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "2792c7f7013da599",
+      "title": "Mansakonko Area Council Chairman Says Football Has Evolved Into a Viable Industry",
+      "summary": "By Seedy Jobe Landing B. Sanneh, chairman of the Mansakonko Area Council, has hailed the inauguration of the Gambia Football Federation’s (GFF) regional headquarters in Soma as a significant milestone for the Lower River Region, saying football has evolved beyond entertainment...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/mansakonko-area-council-chairman-says-football-has-evolved-into-a-viable-industry/",
+      "publishedAt": "2026-12-24T17:42:47.000Z",
+      "collectedAt": "2026-12-24T22:42:10.774Z",
+      "region": "lower-river",
+      "categories": [
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e4e9737e598e9d5a",
       "title": "Darboe Praises Si-Kunda’s Political Resilience, Urges Jarra West to Support Change in Jarra Central",
       "summary": "By Seedy Jobe The Secretary General and leader of the United Democratic Party (UDP), ANM Ousainu Darboe, has commended the people of Si-Kunda for their longstanding loyalty to the party, urging supporters in Jarra West to extend their political mobilization efforts to neighbor...",
@@ -27,7 +50,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T17:10:03.908Z",
-    "count": 1
+    "generatedAt": "2026-12-24T22:42:14.922Z",
+    "count": 2
   }
 }

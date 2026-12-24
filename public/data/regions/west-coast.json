@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "13fe1b7c3e387cac",
+      "title": "‘I Was Shot in the Chest’: Brikama Victim Speaks Out After Minister Dismissed Reports of Live Ammunition",
+      "summary": "By Makutu Manneh A 20-year-old man who says he was shot in the chest during an incident involving the presidential convoy in Brikama on November 30 has spoken publicly about his ordeal, recounting how he underwent a medical procedure to remove a projectile lodged in his chest....",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/i-was-shot-in-the-chest-brikama-victim-speaks-out-after-minister-dismissed-reports-of-live-ammunition/",
+      "publishedAt": "2026-12-24T18:47:32.000Z",
+      "collectedAt": "2026-12-24T22:42:10.774Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "bf0b0dcece3738a0",
       "title": "Juwara Faults Ruling Party and Opposition for Failing to Address Regionalism and Ethnic Politics",
       "summary": "By Makutu Manneh Lamin Juwara, a political analyst, has accused both The Gambia’s ruling party and the opposition of failing to confront regionalism and ethnicity in the country’s politics, arguing that political leaders have neglected their responsibility to foster civic awar...",
@@ -163,33 +188,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "ed075ad30585d5f6",
-      "title": "Beyond the Ballot and the Backway: Why Barrow Needs a Communication for Development Agenda",
-      "summary": "OPINION By Muhammed Lamin Drammeh The December 5 election results showed that President Adama Barrow secured 39.3 percent of the valid votes, while the other candidates collectively received 60.7 percent. That combined figure should not be interpreted as a single opposition ma...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/beyond-the-ballot-and-the-backway-why-barrow-needs-a-communication-for-development-agenda/",
-      "publishedAt": "2026-12-12T17:20:36.000Z",
-      "collectedAt": "2026-12-13T06:20:42.894Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T17:10:03.908Z",
+    "generatedAt": "2026-12-24T22:42:14.922Z",
     "count": 8
   }
 }

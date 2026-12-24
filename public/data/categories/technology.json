@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "13fe1b7c3e387cac",
+      "title": "‘I Was Shot in the Chest’: Brikama Victim Speaks Out After Minister Dismissed Reports of Live Ammunition",
+      "summary": "By Makutu Manneh A 20-year-old man who says he was shot in the chest during an incident involving the presidential convoy in Brikama on November 30 has spoken publicly about his ordeal, recounting how he underwent a medical procedure to remove a projectile lodged in his chest....",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/i-was-shot-in-the-chest-brikama-victim-speaks-out-after-minister-dismissed-reports-of-live-ammunition/",
+      "publishedAt": "2026-12-24T18:47:32.000Z",
+      "collectedAt": "2026-12-24T22:42:10.774Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "67a0a375ccaae94f",
       "title": "Drammeh Identifies Human Factor as Major Cybersecurity Challenge as Gambia Marks Awareness Week",
       "summary": "By Seedy Jobe Sanusi Drammeh, Director of Cybersecurity at the Ministry of Communications and Digital Economy, has identified human behavior as a major vulnerability in cybersecurity, warning that even the most sophisticated security systems can be compromised when users lack ...",
@@ -125,7 +150,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T17:10:03.908Z",
-    "count": 5
+    "generatedAt": "2026-12-24T22:42:14.922Z",
+    "count": 6
   }
 }

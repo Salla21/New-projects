@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "2792c7f7013da599",
+      "title": "Mansakonko Area Council Chairman Says Football Has Evolved Into a Viable Industry",
+      "summary": "By Seedy Jobe Landing B. Sanneh, chairman of the Mansakonko Area Council, has hailed the inauguration of the Gambia Football Federation’s (GFF) regional headquarters in Soma as a significant milestone for the Lower River Region, saying football has evolved beyond entertainment...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/mansakonko-area-council-chairman-says-football-has-evolved-into-a-viable-industry/",
+      "publishedAt": "2026-12-24T17:42:47.000Z",
+      "collectedAt": "2026-12-24T22:42:10.774Z",
+      "region": "lower-river",
+      "categories": [
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "ad690c51db896955",
+      "title": "GFF President Says Decentralization Is About Returning Power to the People",
+      "summary": "By Seedy Jobe The president of the Gambia Football Federation (GFF), Kemo Ceesay, said on Thursday that the federation was committed to decentralizing football administration, describing the initiative as an effort to return power to the regions and bring the game closer to th...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gff-president-says-decentralization-is-about-returning-power-to-the-people/",
+      "publishedAt": "2026-12-24T17:38:44.000Z",
+      "collectedAt": "2026-12-24T22:42:10.774Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a69ecaa116097109",
       "title": "GFF President Outlines Governance Reforms and Decentralization Plans After 77 Working Days in Office",
       "summary": "By Seedy Jobe Kemo Ceesay, president of the Gambia Football Federation (GFF), has outlined a series of institutional and administrative reforms undertaken by his executive committee, pledging to build a more professional, transparent, and accountable governing body for Gambian...",
@@ -73,7 +120,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T17:10:03.908Z",
-    "count": 3
+    "generatedAt": "2026-12-24T22:42:14.922Z",
+    "count": 5
   }
 }

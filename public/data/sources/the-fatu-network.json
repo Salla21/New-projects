@@ -712,33 +712,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "ed075ad30585d5f6",
-      "title": "Beyond the Ballot and the Backway: Why Barrow Needs a Communication for Development Agenda",
-      "summary": "OPINION By Muhammed Lamin Drammeh The December 5 election results showed that President Adama Barrow secured 39.3 percent of the valid votes, while the other candidates collectively received 60.7 percent. That combined figure should not be interpreted as a single opposition ma...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/beyond-the-ballot-and-the-backway-why-barrow-needs-a-communication-for-development-agenda/",
-      "publishedAt": "2026-12-12T17:20:36.000Z",
-      "collectedAt": "2026-12-13T06:20:42.894Z",
-      "region": "west-coast",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T17:10:03.908Z",
-    "count": 32
+    "generatedAt": "2026-12-24T22:42:14.922Z",
+    "count": 31
   }
 }

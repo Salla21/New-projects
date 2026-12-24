@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "13fe1b7c3e387cac",
+      "title": "‘I Was Shot in the Chest’: Brikama Victim Speaks Out After Minister Dismissed Reports of Live Ammunition",
+      "summary": "By Makutu Manneh A 20-year-old man who says he was shot in the chest during an incident involving the presidential convoy in Brikama on November 30 has spoken publicly about his ordeal, recounting how he underwent a medical procedure to remove a projectile lodged in his chest....",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/i-was-shot-in-the-chest-brikama-victim-speaks-out-after-minister-dismissed-reports-of-live-ammunition/",
+      "publishedAt": "2026-12-24T18:47:32.000Z",
+      "collectedAt": "2026-12-24T22:42:10.774Z",
+      "region": "west-coast",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "cf18c572ef7dc883",
+      "title": "Pirang Stone Miners Appeal for Government Support Amid Harsh Working Conditions",
+      "summary": "By Fatou Sillah For more than half a century, stone quarrying has provided a source of livelihood for families in Pirang, Kombo East, helping workers feed their households and pay for their children’s education. But miners say a shortage of equipment, limited demand for their ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/pirang-stone-miners-appeal-for-government-support-amid-harsh-working-conditions/",
+      "publishedAt": "2026-12-24T17:33:18.000Z",
+      "collectedAt": "2026-12-24T22:42:10.774Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "60f7a359424d6cfc",
       "title": "Gambia misses IMF tax revenue target by D268M as fiscal pressures mount",
       "summary": "By Hadram Hydara The Gambian government fell D268 million short of its tax revenue target for the first nine months of 2026, according to the International Monetary Fund (IMF), which has warned that delays in economic reforms and growing spending pressures could undermine the ...",
@@ -795,7 +843,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-24T17:09:58.567Z",
+      "collectedAt": "2026-12-24T22:42:09.302Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -811,7 +859,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T17:10:03.908Z",
-    "count": 34
+    "generatedAt": "2026-12-24T22:42:14.922Z",
+    "count": 36
   }
 }
