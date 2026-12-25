@@ -760,81 +760,6 @@
       "status": "published"
     },
     {
-      "id": "aa630481f0da871b",
-      "title": "“Gambia, Hope Is Alive”: Darboe Tells Young Supporters at Pipeline Gathering",
-      "summary": "ANM Ousainu Darboe, UDP Leader By Seedy Jobe One week after the United Democratic Party’s (UDP) electoral defeat to President Adama Barrow, thousands of young supporters gathered at the Pipeline residence of party leader ANM Ousainu Darboe on Saturday for a Gen Z-led appreciat...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gambia-hope-is-alive-darboe-tells-young-supporters-at-pipeline-gathering/",
-      "publishedAt": "2026-12-13T19:48:56.000Z",
-      "collectedAt": "2026-12-13T23:40:15.335Z",
-      "region": "kanifing",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "cad4adb111af7696",
-      "title": "Darboe Challenges Gen Z to Secure 35 Parliamentary Seats for UDP in 2027",
-      "summary": "By Seedy Jobe The leader of the United Democratic Party (UDP), ANM Ousainu Darboe, has challenged young party supporters to secure at least 35 seats in the National Assembly in the April 2027 parliamentary elections, urging a new generation to carry forward the struggle for de...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-challenges-gen-z-to-secure-35-parliamentary-seats-for-udp-in-2027/",
-      "publishedAt": "2026-12-13T19:45:28.000Z",
-      "collectedAt": "2026-12-13T23:40:15.335Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "6a75cb373f411009",
-      "title": "Gitteh Says Emergence of Bensouda and Gibba Is a Wake-Up Call for NPP",
-      "summary": "By Fatou Sillah Ahmad Gitteh, Special Adviser to the Minister of Digital Economy and a senior member of the National People’s Party (NPP), has described the emergence of Talib Ahmed Bensouda and Almameh Gibba as a wake-up call for the governing party, urging it to pay closer a...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gitteh-says-emergence-of-bensouda-and-gibba-is-a-wake-up-call-for-npp/",
-      "publishedAt": "2026-12-12T17:55:22.000Z",
-      "collectedAt": "2026-12-13T06:20:52.243Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -843,7 +768,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-24T22:42:09.302Z",
+      "collectedAt": "2026-12-25T05:36:18.914Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -859,7 +784,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-24T22:42:14.922Z",
-    "count": 36
+    "generatedAt": "2026-12-25T05:36:23.959Z",
+    "count": 33
   }
 }
