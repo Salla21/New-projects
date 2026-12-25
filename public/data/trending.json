@@ -186,33 +186,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "07f6a24a23850a10",
-      "title": "‘We are already citizens of Africa’: Diaspora advocates renew push for Gambian citizenship",
-      "summary": "By Dawda Baldeh ​African diaspora campaigners living in The Gambia have renewed calls for the government to create a dedicated citizenship pathway for descendants of enslaved Africans, arguing they should not face the same 15-year naturalisation requirement as other foreign na...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/we-are-already-citizens-of-africa-diaspora-advocates-renew-push-for-gambian-citizenship/",
-      "publishedAt": "2026-12-24T12:44:19.000Z",
-      "collectedAt": "2026-12-24T17:09:58.720Z",
-      "region": "banjul",
-      "categories": [
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-25T05:36:23.959Z",
-    "count": 9
+    "generatedAt": "2026-12-25T13:30:05.398Z",
+    "count": 8
   }
 }
