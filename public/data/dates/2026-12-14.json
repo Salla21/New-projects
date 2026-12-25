@@ -207,33 +207,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "4d6ba396bf9d58dc",
-      "title": "Gambia’s Turnout Mystery… Why voter participation rises after general registration but falls after supplementary registration",
-      "summary": "By Marr Nyang, Founder & Executive Director, Gambia Participates The Gambia has a history of strong voter participation, particularly in presidential elections. The country recorded 90 per cent turnout in 2001, 83 per cent in 2011 and 89 per cent in 2021. However, an emerging ...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/gambias-turnout-mystery-why-voter-participation-rises-after-general-registration-but-falls-after-supplementary-registration/",
-      "publishedAt": "2026-12-14T10:31:52.000Z",
-      "collectedAt": "2026-12-14T13:39:37.771Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-25T19:42:18.373Z",
-    "count": 10
+    "generatedAt": "2026-12-25T23:51:09.991Z",
+    "count": 9
   }
 }
