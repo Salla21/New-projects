@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "54b94a7f71773efb",
+      "title": "Gambia Accepts D38 Million Chinese Grant to Establish Technical Training Center at USET",
+      "summary": "By Makutu Manneh The Gambia has formally accepted a D38 million grant from China to establish a technical training center at the University of Science, Engineering and Technology (USET), an initiative aimed at strengthening vocational education and equipping young Gambians wit...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gambia-accepts-d38-million-chinese-grant-to-establish-technical-training-center-at-uset/",
+      "publishedAt": "2026-12-25T19:36:26.000Z",
+      "collectedAt": "2026-12-25T19:42:14.249Z",
+      "region": "banjul",
+      "categories": [
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "13fe1b7c3e387cac",
       "title": "‘I Was Shot in the Chest’: Brikama Victim Speaks Out After Minister Dismissed Reports of Live Ammunition",
       "summary": "By Makutu Manneh A 20-year-old man who says he was shot in the chest during an incident involving the presidential convoy in Brikama on November 30 has spoken publicly about his ordeal, recounting how he underwent a medical procedure to remove a projectile lodged in his chest....",
@@ -125,7 +148,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-25T13:30:05.398Z",
-    "count": 5
+    "generatedAt": "2026-12-25T19:42:18.373Z",
+    "count": 6
   }
 }
