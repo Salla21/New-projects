@@ -738,52 +738,6 @@
       "status": "published"
     },
     {
-      "id": "b4ad215099a7f309",
-      "title": "Illegal timber concealed beneath groundnuts, Forestry Department reveals",
-      "summary": "Published by: The Fatu Network The Department of Forestry has revealed that some truck drivers are exploiting the ongoing groundnut trade season to illegally transport logs and timber from the provinces to the Kombos, concealing them beneath loads of groundnuts. According to t...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/illegal-timber-concealed-beneath-groundnuts-forestry-department-reveals/",
-      "publishedAt": "2026-12-14T18:29:29.000Z",
-      "collectedAt": "2026-12-15T11:19:06.721Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "aa330ddfa17e7105",
-      "title": "Made in The Gambia Initiative Generates D29 Million in Sales for Local Entrepreneurs",
-      "summary": "By Dawda Baldeh The dream of building a successful business often begins with a good idea, but for many young Gambian entrepreneurs, finding a market for their products remains one of the biggest challenges. Through its Made in The Gambia Initiative, Njie Charakh World Market ...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/made-in-the-gambia-initiative-generates-d29-million-in-sales-for-local-entrepreneurs/",
-      "publishedAt": "2026-12-14T13:23:35.000Z",
-      "collectedAt": "2026-12-14T13:39:37.771Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -792,7 +746,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-26T18:44:35.490Z",
+      "collectedAt": "2026-12-26T23:31:05.091Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -808,7 +762,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-26T18:44:40.811Z",
-    "count": 34
+    "generatedAt": "2026-12-26T23:31:13.065Z",
+    "count": 32
   }
 }
