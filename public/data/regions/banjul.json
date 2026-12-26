@@ -1,6 +1,75 @@
 {
   "items": [
     {
+      "id": "a0eb5f7f1b21dc73",
+      "title": "Mama Kandeh Urges Barrow’s Alliance to Build on Presidential Victory and Secure Parliamentary Majority",
+      "summary": "By Seedy Jobe Mama Kandeh, the leader of the Gambia Democratic Congress (GDC), has expressed gratitude to Gambians for re-electing President Adama Barrow, describing the victory as a collective achievement and urging supporters of the ruling alliance to intensify preparations ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/mama-kandeh-urges-barrows-alliance-to-build-on-presidential-victory-and-secure-parliamentary-majority/",
+      "publishedAt": "2026-12-26T18:02:58.000Z",
+      "collectedAt": "2026-12-26T18:44:36.722Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1756c4103a2d0767",
+      "title": "Samba Jallow Open to Fourth Term, Says Voters Should Decide Lawmakers’ Tenure",
+      "summary": "By Fatou Sillah Samba Jallow, the National Reconciliation Party (NRP) National Assembly Member for Niamina Dankunku, has expressed willingness to seek a fourth term if his party and constituents wish him to continue serving, while stopping short of formally declaring his candi...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/samba-jallow-open-to-fourth-term-says-voters-should-decide-lawmakers-tenure/",
+      "publishedAt": "2026-12-26T17:54:47.000Z",
+      "collectedAt": "2026-12-26T18:44:36.722Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "320c9c700672c2e1",
+      "title": "MC Cham Jr. Warns Against Concentration of Power in No-To-Alliance, Calls for Internal Democracy",
+      "summary": "By Seedy Jobe MC Cham Jr., the national campaign manager of UNITE, has cautioned against the concentration of power in the No-To Alliance Movement, arguing that political organizations must embrace democratic principles and build institutions that can survive beyond their indi...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/mc-cham-jr-warns-against-concentration-of-power-in-no-to-alliance-calls-for-internal-democracy/",
+      "publishedAt": "2026-12-26T17:50:07.000Z",
+      "collectedAt": "2026-12-26T18:44:36.722Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "54b94a7f71773efb",
       "title": "Gambia Accepts D38 Million Chinese Grant to Establish Technical Training Center at USET",
       "summary": "By Makutu Manneh The Gambia has formally accepted a D38 million grant from China to establish a technical training center at the University of Science, Engineering and Technology (USET), an initiative aimed at strengthening vocational education and equipping young Gambians wit...",
@@ -2065,7 +2134,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-26T12:48:15.908Z",
+      "collectedAt": "2026-12-26T18:44:35.490Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2086,7 +2155,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-26T12:48:15.908Z",
+      "collectedAt": "2026-12-26T18:44:35.490Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2109,7 +2178,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-26T12:48:15.908Z",
+      "collectedAt": "2026-12-26T18:44:35.490Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2125,7 +2194,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-26T12:48:20.915Z",
-    "count": 92
+    "generatedAt": "2026-12-26T18:44:40.811Z",
+    "count": 95
   }
 }

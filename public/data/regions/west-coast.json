@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "aaf9b97c03bf18b3",
+      "title": "Sonko Questions Recruitment Standards in Public Institutions, Urges Women’s Rights Advocates to Address Fatou Ceesay’s Case",
+      "summary": "By Seedy Jobe Sheriffo Sonko, the transport councillor at the Brikama Area Council (BAC), has raised concerns over the alleged recruitment of underage and unqualified personnel into The Gambia’s security services, warning that declining professional standards threaten the inte...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/sonko-questions-recruitment-standards-in-public-institutions-urges-womens-rights-advocates-to-address-fatou-ceesays-case/",
+      "publishedAt": "2026-12-26T17:40:24.000Z",
+      "collectedAt": "2026-12-26T18:44:36.722Z",
+      "region": "west-coast",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "13fe1b7c3e387cac",
       "title": "‘I Was Shot in the Chest’: Brikama Victim Speaks Out After Minister Dismissed Reports of Live Ammunition",
       "summary": "By Makutu Manneh A 20-year-old man who says he was shot in the chest during an incident involving the presidential convoy in Brikama on November 30 has spoken publicly about his ordeal, recounting how he underwent a medical procedure to remove a projectile lodged in his chest....",
@@ -191,7 +214,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-26T12:48:20.915Z",
-    "count": 8
+    "generatedAt": "2026-12-26T18:44:40.811Z",
+    "count": 9
   }
 }
