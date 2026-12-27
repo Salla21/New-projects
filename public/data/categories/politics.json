@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "id": "fe89f7c719c5a633",
+      "title": "UDP Youth President Opposes Alliance With UNITE Ahead of 2027 Parliamentary Elections",
+      "summary": "By Makutu Manneh Hagi Suwaneh, the national youth president of the United Democratic Party (UDP), has expressed opposition to a proposed electoral alliance between his party and UNITE ahead of the 2027 parliamentary elections, citing concerns over the latter’s political object...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/udp-youth-president-opposes-alliance-with-unite-ahead-of-2027-parliamentary-elections/",
+      "publishedAt": "2026-12-26T23:16:59.000Z",
+      "collectedAt": "2026-12-27T05:20:29.120Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "a48cad8690f6e2f8",
+      "title": "UDP Youth President Says Parliamentary Candidate Selection Will Be Open to All Aspirants",
+      "summary": "By Makutu Manneh Hagi Suwaneh, the National Youth President of the opposition United Democratic Party (UDP), has said the party will ensure a fair and transparent selection process for its candidates in the upcoming parliamentary elections, emphasizing that incumbent lawmakers...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/udp-youth-president-says-parliamentary-candidate-selection-will-be-open-to-all-aspirants/",
+      "publishedAt": "2026-12-26T23:09:31.000Z",
+      "collectedAt": "2026-12-27T05:20:29.120Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a0eb5f7f1b21dc73",
       "title": "Mama Kandeh Urges Barrow’s Alliance to Build on Presidential Victory and Secure Parliamentary Majority",
       "summary": "By Seedy Jobe Mama Kandeh, the leader of the Gambia Democratic Congress (GDC), has expressed gratitude to Gambians for re-electing President Adama Barrow, describing the victory as a collective achievement and urging supporters of the ruling alliance to intensify preparations ...",
@@ -1464,7 +1510,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-26T23:31:05.091Z",
+      "collectedAt": "2026-12-27T05:20:27.951Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1480,7 +1526,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-26T23:31:13.065Z",
-    "count": 63
+    "generatedAt": "2026-12-27T05:20:33.224Z",
+    "count": 65
   }
 }
