@@ -1,6 +1,74 @@
 {
   "items": [
     {
+      "id": "17ae792ca5ddef77",
+      "title": "APRC’s Badjan Predicts UDP Will Lose Most of Its Parliamentary Seats in April Elections",
+      "summary": "By Makutu Manneh Abdou Badjan of the Alliance for Patriotic Reorientation and Construction (APRC) has predicted that the United Democratic Party (UDP) will lose most of its parliamentary seats in the upcoming April elections, citing what he described as the party’s reluctance ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/aprcs-badjan-predicts-udp-will-lose-most-of-its-parliamentary-seats-in-april-elections/",
+      "publishedAt": "2026-12-27T17:41:51.000Z",
+      "collectedAt": "2026-12-27T18:47:36.122Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1394ccb97cda79e0",
+      "title": "GID Neither Confirms Nor Denies Fatou Ceesay’s Sexual Harassment Allegations, Refers Matter to Interior Ministry",
+      "summary": "By Makutu Manneh The Gambia Immigration Department (GID) has responded to a series of allegations made by Fatou Ceesay, a former immigration officer, neither confirming nor denying her claims of sexual harassment but referring the matter to the Ministry of Interior for an inde...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gid-neither-confirms-nor-denies-fatou-ceesays-sexual-harassment-allegations-refers-matter-to-interior-ministry/",
+      "publishedAt": "2026-12-27T17:32:40.000Z",
+      "collectedAt": "2026-12-27T18:47:36.122Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "002676b7b118e644",
+      "title": "Jarju Dismisses Internal Political Rivalries, Defends Jammeh’s Continued Role in No-To Alliance",
+      "summary": "By Seedy Jobe Kalifa E. Jarju, the former public relations officer of the No-To Alliance Movement, has said he was unperturbed by attempts to undermine his authority within the movement, insisting that he has little interest in competing for political positions. He also defend...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/jarju-dismisses-internal-political-rivalries-defends-jammehs-continued-role-in-no-to-alliance/",
+      "publishedAt": "2026-12-27T16:48:25.000Z",
+      "collectedAt": "2026-12-27T18:47:36.122Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "5f9c26b9258237df",
       "title": "Nianija Wants an NPP Lawmaker, Says NAM Amadou Camara",
       "summary": "By Dawda Baldeh National Assembly Member for Nianija, Amadou Camara, has reaffirmed his support for President Adama Barrow’s National People’s Party (NPP), saying his constituents want to be represented in parliament by a member of the ruling party. In a statement clarifying h...",
@@ -69,102 +137,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "a0eb5f7f1b21dc73",
-      "title": "Mama Kandeh Urges Barrow’s Alliance to Build on Presidential Victory and Secure Parliamentary Majority",
-      "summary": "By Seedy Jobe Mama Kandeh, the leader of the Gambia Democratic Congress (GDC), has expressed gratitude to Gambians for re-electing President Adama Barrow, describing the victory as a collective achievement and urging supporters of the ruling alliance to intensify preparations ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/mama-kandeh-urges-barrows-alliance-to-build-on-presidential-victory-and-secure-parliamentary-majority/",
-      "publishedAt": "2026-12-26T18:02:58.000Z",
-      "collectedAt": "2026-12-26T18:44:36.722Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "technology"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "1756c4103a2d0767",
-      "title": "Samba Jallow Open to Fourth Term, Says Voters Should Decide Lawmakers’ Tenure",
-      "summary": "By Fatou Sillah Samba Jallow, the National Reconciliation Party (NRP) National Assembly Member for Niamina Dankunku, has expressed willingness to seek a fourth term if his party and constituents wish him to continue serving, while stopping short of formally declaring his candi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/samba-jallow-open-to-fourth-term-says-voters-should-decide-lawmakers-tenure/",
-      "publishedAt": "2026-12-26T17:54:47.000Z",
-      "collectedAt": "2026-12-26T18:44:36.722Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "320c9c700672c2e1",
-      "title": "MC Cham Jr. Warns Against Concentration of Power in No-To-Alliance, Calls for Internal Democracy",
-      "summary": "By Seedy Jobe MC Cham Jr., the national campaign manager of UNITE, has cautioned against the concentration of power in the No-To Alliance Movement, arguing that political organizations must embrace democratic principles and build institutions that can survive beyond their indi...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/mc-cham-jr-warns-against-concentration-of-power-in-no-to-alliance-calls-for-internal-democracy/",
-      "publishedAt": "2026-12-26T17:50:07.000Z",
-      "collectedAt": "2026-12-26T18:44:36.722Z",
-      "region": "banjul",
-      "categories": [],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "aaf9b97c03bf18b3",
-      "title": "Sonko Questions Recruitment Standards in Public Institutions, Urges Women’s Rights Advocates to Address Fatou Ceesay’s Case",
-      "summary": "By Seedy Jobe Sheriffo Sonko, the transport councillor at the Brikama Area Council (BAC), has raised concerns over the alleged recruitment of underage and unqualified personnel into The Gambia’s security services, warning that declining professional standards threaten the inte...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/sonko-questions-recruitment-standards-in-public-institutions-urges-womens-rights-advocates-to-address-fatou-ceesays-case/",
-      "publishedAt": "2026-12-26T17:40:24.000Z",
-      "collectedAt": "2026-12-26T18:44:36.722Z",
-      "region": "west-coast",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T12:59:01.161Z",
-    "count": 7
+    "generatedAt": "2026-12-27T18:47:40.209Z",
+    "count": 6
   }
 }

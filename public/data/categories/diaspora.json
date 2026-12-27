@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "1394ccb97cda79e0",
+      "title": "GID Neither Confirms Nor Denies Fatou Ceesay’s Sexual Harassment Allegations, Refers Matter to Interior Ministry",
+      "summary": "By Makutu Manneh The Gambia Immigration Department (GID) has responded to a series of allegations made by Fatou Ceesay, a former immigration officer, neither confirming nor denying her claims of sexual harassment but referring the matter to the Ministry of Interior for an inde...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gid-neither-confirms-nor-denies-fatou-ceesays-sexual-harassment-allegations-refers-matter-to-interior-ministry/",
+      "publishedAt": "2026-12-27T17:32:40.000Z",
+      "collectedAt": "2026-12-27T18:47:36.122Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "07f6a24a23850a10",
       "title": "‘We are already citizens of Africa’: Diaspora advocates renew push for Gambian citizenship",
       "summary": "By Dawda Baldeh ​African diaspora campaigners living in The Gambia have renewed calls for the government to create a dedicated citizenship pathway for descendants of enslaved Africans, arguing they should not face the same 15-year naturalisation requirement as other foreign na...",
@@ -455,7 +478,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T12:59:01.161Z",
-    "count": 19
+    "generatedAt": "2026-12-27T18:47:40.209Z",
+    "count": 20
   }
 }

@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "17ae792ca5ddef77",
+      "title": "APRC’s Badjan Predicts UDP Will Lose Most of Its Parliamentary Seats in April Elections",
+      "summary": "By Makutu Manneh Abdou Badjan of the Alliance for Patriotic Reorientation and Construction (APRC) has predicted that the United Democratic Party (UDP) will lose most of its parliamentary seats in the upcoming April elections, citing what he described as the party’s reluctance ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/aprcs-badjan-predicts-udp-will-lose-most-of-its-parliamentary-seats-in-april-elections/",
+      "publishedAt": "2026-12-27T17:41:51.000Z",
+      "collectedAt": "2026-12-27T18:47:36.122Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a0eb5f7f1b21dc73",
       "title": "Mama Kandeh Urges Barrow’s Alliance to Build on Presidential Victory and Secure Parliamentary Majority",
       "summary": "By Seedy Jobe Mama Kandeh, the leader of the Gambia Democratic Congress (GDC), has expressed gratitude to Gambians for re-electing President Adama Barrow, describing the victory as a collective achievement and urging supporters of the ruling alliance to intensify preparations ...",
@@ -173,7 +197,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T12:59:01.161Z",
-    "count": 7
+    "generatedAt": "2026-12-27T18:47:40.209Z",
+    "count": 8
   }
 }

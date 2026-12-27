@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "17ae792ca5ddef77",
+      "title": "APRC’s Badjan Predicts UDP Will Lose Most of Its Parliamentary Seats in April Elections",
+      "summary": "By Makutu Manneh Abdou Badjan of the Alliance for Patriotic Reorientation and Construction (APRC) has predicted that the United Democratic Party (UDP) will lose most of its parliamentary seats in the upcoming April elections, citing what he described as the party’s reluctance ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/aprcs-badjan-predicts-udp-will-lose-most-of-its-parliamentary-seats-in-april-elections/",
+      "publishedAt": "2026-12-27T17:41:51.000Z",
+      "collectedAt": "2026-12-27T18:47:36.122Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "5f9c26b9258237df",
       "title": "Nianija Wants an NPP Lawmaker, Says NAM Amadou Camara",
       "summary": "By Dawda Baldeh National Assembly Member for Nianija, Amadou Camara, has reaffirmed his support for President Adama Barrow’s National People’s Party (NPP), saying his constituents want to be represented in parliament by a member of the ruling party. In a statement clarifying h...",
@@ -1480,22 +1504,22 @@
       "status": "published"
     },
     {
-      "id": "64087568a0104645",
-      "title": "Banjul North Lawmaker Says Majority of City’s Voters Rejected Barrow in Presidential Election",
-      "summary": "Hon. Momodou Lamin B Bah, NAM for Banjul North By Fatou Sillah Momodou Lamin B. Bah, the National Assembly Member for Banjul North, has defended the voting record of residents of the capital in the December 5 presidential election, arguing that a majority of the city’s voters ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/banjul-north-lawmaker-says-majority-of-citys-voters-rejected-barrow-in-presidential-election/",
-      "publishedAt": "2026-12-14T21:48:07.000Z",
-      "collectedAt": "2026-12-15T11:19:11.101Z",
+      "id": "2f7cf7a5d25eb273",
+      "title": "Jarrankas Launch Search for Missing National Assembly Member",
+      "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
+      "publishedAt": "2026-11-25T08:34:23.000Z",
+      "collectedAt": "2026-12-27T18:47:35.171Z",
       "region": "banjul",
       "categories": [
         "politics"
       ],
       "contentType": "article",
       "thumbnailUrl": null,
-      "author": "Fatou Sillah",
+      "author": "Aisha J",
       "language": "en",
       "isGoodNews": true,
       "isOfficialSource": false,
@@ -1504,7 +1528,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T12:59:01.161Z",
-    "count": 64
+    "generatedAt": "2026-12-27T18:47:40.209Z",
+    "count": 65
   }
 }
