@@ -1434,76 +1434,6 @@
       "status": "published"
     },
     {
-      "id": "dd56e81b493b7e81",
-      "title": "Gambia Law School Admits 80 New Lawyers to the Bar at 15th Admission Ceremony",
-      "summary": "By Makutu Manneh The General Legal Council and the Gambia Law School on Monday, December 14, 2026, formally admitted 80 new lawyers to the Bar, bringing the total number of lawyers admitted since the school’s establishment in 2011 to 857. The ceremony, the 15th of its kind, sa...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gambia-law-school-admits-80-new-lawyers-to-the-bar-at-15th-admission-ceremony/",
-      "publishedAt": "2026-12-15T04:03:34.000Z",
-      "collectedAt": "2026-12-15T11:19:11.101Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "cdc177f01b558441",
-      "title": "Sabally Defends Barrow’s Use of State Resources During Presidential Campaign",
-      "summary": "Momodou Sabally, Special Adviser To The President By Fatou Sillah Momodou Sabally, a special adviser to President Adama Barrow and national youth president of the National People’s Party (NPP), has defended the provision of government vehicles, fuel and security personnel to t...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/sabally-defends-barrows-use-of-state-resources-during-presidential-campaign/",
-      "publishedAt": "2026-12-14T22:21:50.000Z",
-      "collectedAt": "2026-12-15T11:19:11.101Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "2ad97ddc07c5055f",
-      "title": "Lands Ministry Receives Task Force Reports Identifying 12 Unaccounted Jammeh Properties",
-      "summary": "By Seedy Jobe The Ministry of Lands, Regional Government and Religious Affairs on Monday received three investigative reports on land allocations and administration since 2017, including findings that 12 properties linked to former  President Yahya Jammeh had not been accounte...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/lands-ministry-receives-task-force-reports-identifying-12-unaccounted-jammeh-properties/",
-      "publishedAt": "2026-12-14T22:14:24.000Z",
-      "collectedAt": "2026-12-15T11:19:11.101Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -1512,7 +1442,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-27T18:47:35.171Z",
+      "collectedAt": "2026-12-27T23:39:43.491Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1528,7 +1458,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T18:47:40.209Z",
-    "count": 65
+    "generatedAt": "2026-12-27T23:39:48.497Z",
+    "count": 62
   }
 }

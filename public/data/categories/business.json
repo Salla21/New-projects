@@ -715,30 +715,6 @@
       "status": "published"
     },
     {
-      "id": "2ad97ddc07c5055f",
-      "title": "Lands Ministry Receives Task Force Reports Identifying 12 Unaccounted Jammeh Properties",
-      "summary": "By Seedy Jobe The Ministry of Lands, Regional Government and Religious Affairs on Monday received three investigative reports on land allocations and administration since 2017, including findings that 12 properties linked to former  President Yahya Jammeh had not been accounte...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/lands-ministry-receives-task-force-reports-identifying-12-unaccounted-jammeh-properties/",
-      "publishedAt": "2026-12-14T22:14:24.000Z",
-      "collectedAt": "2026-12-15T11:19:11.101Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -747,7 +723,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-27T18:47:35.171Z",
+      "collectedAt": "2026-12-27T23:39:43.491Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -763,7 +739,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T18:47:40.209Z",
-    "count": 32
+    "generatedAt": "2026-12-27T23:39:48.497Z",
+    "count": 31
   }
 }
