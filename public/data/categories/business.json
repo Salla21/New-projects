@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "5f9c26b9258237df",
+      "title": "Nianija Wants an NPP Lawmaker, Says NAM Amadou Camara",
+      "summary": "By Dawda Baldeh National Assembly Member for Nianija, Amadou Camara, has reaffirmed his support for President Adama Barrow’s National People’s Party (NPP), saying his constituents want to be represented in parliament by a member of the ruling party. In a statement clarifying h...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/nianija-wants-an-npp-lawmaker-says-nam-amadou-camara/",
+      "publishedAt": "2026-12-27T11:27:18.000Z",
+      "collectedAt": "2026-12-27T12:58:56.061Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a0eb5f7f1b21dc73",
       "title": "Mama Kandeh Urges Barrow’s Alliance to Build on Presidential Victory and Secure Parliamentary Majority",
       "summary": "By Seedy Jobe Mama Kandeh, the leader of the Gambia Democratic Congress (GDC), has expressed gratitude to Gambians for re-electing President Adama Barrow, describing the victory as a collective achievement and urging supporters of the ruling alliance to intensify preparations ...",
@@ -713,56 +737,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "59344e60bdeac984",
-      "title": "FLUG Pushes for Labour Reforms, Calls for Workers to Reclaim May Day",
-      "summary": "By Seedy Jobe The Federation of Labour Unions of The Gambia (FLUG) has reaffirmed its commitment to uniting credible trade unions, strengthening workers’ representation and pressing the government and employers to address longstanding labour concerns, including minimum wages a...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/flug-pushes-for-labour-reforms-calls-for-workers-to-reclaim-may-day/",
-      "publishedAt": "2026-12-14T21:31:24.000Z",
-      "collectedAt": "2026-12-15T11:19:11.101Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "e72f4c552585b5a4",
-      "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
-      "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
-      "sourceId": "whats-on-gambia",
-      "sourceName": "What's On Gambia",
-      "sourceUrl": "https://whatson-gambia.com/feed/",
-      "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
-      "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-27T05:20:27.951Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Lamin Saidy",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T05:20:33.224Z",
-    "count": 32
+    "generatedAt": "2026-12-27T12:59:01.161Z",
+    "count": 31
   }
 }

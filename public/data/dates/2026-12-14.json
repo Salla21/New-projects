@@ -69,56 +69,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "59344e60bdeac984",
-      "title": "FLUG Pushes for Labour Reforms, Calls for Workers to Reclaim May Day",
-      "summary": "By Seedy Jobe The Federation of Labour Unions of The Gambia (FLUG) has reaffirmed its commitment to uniting credible trade unions, strengthening workers’ representation and pressing the government and employers to address longstanding labour concerns, including minimum wages a...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/flug-pushes-for-labour-reforms-calls-for-workers-to-reclaim-may-day/",
-      "publishedAt": "2026-12-14T21:31:24.000Z",
-      "collectedAt": "2026-12-15T11:19:11.101Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "7c0851c7584fa826",
-      "title": "Halifa Sallah Urges President Barrow Not to Complete Third Term",
-      "summary": "Hon. Halifa Sallah, PDOIS By Makutu Manneh Veteran Gambian politician Halifa Sallah has urged President Adama Barrow not to complete his third term in office, arguing that serving another five years would undermine the democratic principles that inspired the political change o...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/halifa-sallah-urges-president-barrow-not-to-complete-third-term/",
-      "publishedAt": "2026-12-14T21:24:13.000Z",
-      "collectedAt": "2026-12-15T11:19:11.101Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T05:20:33.224Z",
-    "count": 5
+    "generatedAt": "2026-12-27T12:59:01.161Z",
+    "count": 3
   }
 }

@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "5f9c26b9258237df",
+      "title": "Nianija Wants an NPP Lawmaker, Says NAM Amadou Camara",
+      "summary": "By Dawda Baldeh National Assembly Member for Nianija, Amadou Camara, has reaffirmed his support for President Adama Barrow’s National People’s Party (NPP), saying his constituents want to be represented in parliament by a member of the ruling party. In a statement clarifying h...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/nianija-wants-an-npp-lawmaker-says-nam-amadou-camara/",
+      "publishedAt": "2026-12-27T11:27:18.000Z",
+      "collectedAt": "2026-12-27T12:58:56.061Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "fe89f7c719c5a633",
       "title": "UDP Youth President Opposes Alliance With UNITE Ahead of 2027 Parliamentary Elections",
       "summary": "By Makutu Manneh Hagi Suwaneh, the national youth president of the United Democratic Party (UDP), has expressed opposition to a proposed electoral alliance between his party and UNITE ahead of the 2027 parliamentary elections, citing concerns over the latter’s political object...",
@@ -140,7 +164,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T05:20:33.224Z",
-    "count": 6
+    "generatedAt": "2026-12-27T12:59:01.161Z",
+    "count": 7
   }
 }

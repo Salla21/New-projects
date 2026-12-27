@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "5f9c26b9258237df",
+      "title": "Nianija Wants an NPP Lawmaker, Says NAM Amadou Camara",
+      "summary": "By Dawda Baldeh National Assembly Member for Nianija, Amadou Camara, has reaffirmed his support for President Adama Barrow’s National People’s Party (NPP), saying his constituents want to be represented in parliament by a member of the ruling party. In a statement clarifying h...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/nianija-wants-an-npp-lawmaker-says-nam-amadou-camara/",
+      "publishedAt": "2026-12-27T11:27:18.000Z",
+      "collectedAt": "2026-12-27T12:58:56.061Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "60f7a359424d6cfc",
       "title": "Gambia misses IMF tax revenue target by D268M as fiscal pressures mount",
       "summary": "By Hadram Hydara The Gambian government fell D268 million short of its tax revenue target for the first nine months of 2026, according to the International Monetary Fund (IMF), which has warned that delays in economic reforms and growing spending pressures could undermine the ...",
@@ -576,7 +600,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T05:20:33.224Z",
-    "count": 25
+    "generatedAt": "2026-12-27T12:59:01.161Z",
+    "count": 26
   }
 }

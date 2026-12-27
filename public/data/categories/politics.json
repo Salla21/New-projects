@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "5f9c26b9258237df",
+      "title": "Nianija Wants an NPP Lawmaker, Says NAM Amadou Camara",
+      "summary": "By Dawda Baldeh National Assembly Member for Nianija, Amadou Camara, has reaffirmed his support for President Adama Barrow’s National People’s Party (NPP), saying his constituents want to be represented in parliament by a member of the ruling party. In a statement clarifying h...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/nianija-wants-an-npp-lawmaker-says-nam-amadou-camara/",
+      "publishedAt": "2026-12-27T11:27:18.000Z",
+      "collectedAt": "2026-12-27T12:58:56.061Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "fe89f7c719c5a633",
       "title": "UDP Youth President Opposes Alliance With UNITE Ahead of 2027 Parliamentary Elections",
       "summary": "By Makutu Manneh Hagi Suwaneh, the national youth president of the United Democratic Party (UDP), has expressed opposition to a proposed electoral alliance between his party and UNITE ahead of the 2027 parliamentary elections, citing concerns over the latter’s political object...",
@@ -1477,56 +1501,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "7c0851c7584fa826",
-      "title": "Halifa Sallah Urges President Barrow Not to Complete Third Term",
-      "summary": "Hon. Halifa Sallah, PDOIS By Makutu Manneh Veteran Gambian politician Halifa Sallah has urged President Adama Barrow not to complete his third term in office, arguing that serving another five years would undermine the democratic principles that inspired the political change o...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/halifa-sallah-urges-president-barrow-not-to-complete-third-term/",
-      "publishedAt": "2026-12-14T21:24:13.000Z",
-      "collectedAt": "2026-12-15T11:19:11.101Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "2f7cf7a5d25eb273",
-      "title": "Jarrankas Launch Search for Missing National Assembly Member",
-      "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
-      "sourceId": "whats-on-gambia",
-      "sourceName": "What's On Gambia",
-      "sourceUrl": "https://whatson-gambia.com/feed/",
-      "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
-      "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-27T05:20:27.951Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Aisha J",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T05:20:33.224Z",
-    "count": 65
+    "generatedAt": "2026-12-27T12:59:01.161Z",
+    "count": 64
   }
 }
