@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "e165461d08be5a85",
+      "title": "President Barrow Warns Insults and Lawlessness Will Not Be Tolerated in Third Term",
+      "summary": "By Makutu Manneh President Adama Barrow warned on Sunday that his administration would take a tougher stance against insults and violations of the law over the next five years, declaring that the country’s transition period was over. Speaking at the National People’s Party (NP...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/president-barrow-warns-insults-and-lawlessness-will-not-be-tolerated-in-third-term/",
+      "publishedAt": "2026-12-28T02:12:35.000Z",
+      "collectedAt": "2026-12-28T05:51:16.702Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "17ae792ca5ddef77",
       "title": "APRC’s Badjan Predicts UDP Will Lose Most of Its Parliamentary Seats in April Elections",
       "summary": "By Makutu Manneh Abdou Badjan of the Alliance for Patriotic Reorientation and Construction (APRC) has predicted that the United Democratic Party (UDP) will lose most of its parliamentary seats in the upcoming April elections, citing what he described as the party’s reluctance ...",
@@ -2288,34 +2311,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "d08d943aa453a58b",
-      "title": "Diomaye bypasses Sonko-led Parliament again, forces through 2027 budget",
-      "summary": "Published by: The Fatu Network Senegalese President Bassirou Diomaye Faye on Monday enacted the country’s 2027 national budget by decree, bypassing the National Assembly led by his former ally, Ousmane Sonko, after lawmakers from Sonko’s PASTEF party rejected the budget last m...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/diomaye-bypasses-sonko-led-parliament-again-forces-through-2027-budget/",
-      "publishedAt": "2026-12-15T10:47:09.000Z",
-      "collectedAt": "2026-12-15T11:19:06.721Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T23:39:48.497Z",
+    "generatedAt": "2026-12-28T05:51:20.821Z",
     "count": 100
   }
 }
