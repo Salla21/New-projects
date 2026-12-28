@@ -296,34 +296,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "d08d943aa453a58b",
-      "title": "Diomaye bypasses Sonko-led Parliament again, forces through 2027 budget",
-      "summary": "Published by: The Fatu Network Senegalese President Bassirou Diomaye Faye on Monday enacted the country’s 2027 national budget by decree, bypassing the National Assembly led by his former ally, Ousmane Sonko, after lawmakers from Sonko’s PASTEF party rejected the budget last m...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/diomaye-bypasses-sonko-led-parliament-again-forces-through-2027-budget/",
-      "publishedAt": "2026-12-15T10:47:09.000Z",
-      "collectedAt": "2026-12-15T11:19:06.721Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T05:51:20.821Z",
-    "count": 14
+    "generatedAt": "2026-12-28T16:09:26.144Z",
+    "count": 13
   }
 }

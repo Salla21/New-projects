@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "d7e77aa497286ff7",
+      "title": "DOES THE GAMBIA APPLY THE SAME STANDARDS TO ALL VIOLATIONS OF NATIONAL SOVEREIGNTY?",
+      "summary": "Written by: Seringe S.T. Touray South Africa has condemned this morning’s US military attack on Cuba as an “act of aggression” and a violation of the United Nations Charter. The Gambian government has yet to issue a public response at the time of writing. In October, The Gambi...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/does-the-gambia-apply-the-same-standards-to-all-violations-of-national-sovereignty/",
+      "publishedAt": "2026-12-28T13:53:09.000Z",
+      "collectedAt": "2026-12-28T16:09:21.214Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4a9573e5281574c7",
+      "title": "LADY NJIE: BUILDING A RETAIL EMPIRE AND INVESTING IN YOUNG GAMBIAN TALENT",
+      "summary": "Written by: Dawda Baldeh What started with just over D10,000 has grown into a multimillion-dollar business, but for Sonna Niass Njie, founder and CEO of Lady Njie’s Collection, success is about more than making money. It is also about creating opportunities, empowering young p...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/lady-njie-building-a-retail-empire-and-investing-in-young-gambian-talent/",
+      "publishedAt": "2026-12-28T11:53:43.000Z",
+      "collectedAt": "2026-12-28T16:09:21.214Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e165461d08be5a85",
       "title": "President Barrow Warns Insults and Lawlessness Will Not Be Tolerated in Third Term",
       "summary": "By Makutu Manneh President Adama Barrow warned on Sunday that his administration would take a tougher stance against insults and violations of the law over the next five years, declaring that the country’s transition period was over. Speaking at the National People’s Party (NP...",
@@ -25,7 +69,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T05:51:20.821Z",
-    "count": 1
+    "generatedAt": "2026-12-28T16:09:26.144Z",
+    "count": 3
   }
 }

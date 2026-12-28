@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "4a9573e5281574c7",
+      "title": "LADY NJIE: BUILDING A RETAIL EMPIRE AND INVESTING IN YOUNG GAMBIAN TALENT",
+      "summary": "Written by: Dawda Baldeh What started with just over D10,000 has grown into a multimillion-dollar business, but for Sonna Niass Njie, founder and CEO of Lady Njie’s Collection, success is about more than making money. It is also about creating opportunities, empowering young p...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/lady-njie-building-a-retail-empire-and-investing-in-young-gambian-talent/",
+      "publishedAt": "2026-12-28T11:53:43.000Z",
+      "collectedAt": "2026-12-28T16:09:21.214Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a0eb5f7f1b21dc73",
       "title": "Mama Kandeh Urges Barrow’s Alliance to Build on Presidential Victory and Secure Parliamentary Majority",
       "summary": "By Seedy Jobe Mama Kandeh, the leader of the Gambia Democratic Congress (GDC), has expressed gratitude to Gambians for re-electing President Adama Barrow, describing the victory as a collective achievement and urging supporters of the ruling alliance to intensify preparations ...",
@@ -545,7 +568,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-28T05:51:15.678Z",
+      "collectedAt": "2026-12-28T16:09:20.936Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -561,7 +584,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T05:51:20.821Z",
-    "count": 24
+    "generatedAt": "2026-12-28T16:09:26.144Z",
+    "count": 25
   }
 }

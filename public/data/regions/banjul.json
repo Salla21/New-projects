@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "d7e77aa497286ff7",
+      "title": "DOES THE GAMBIA APPLY THE SAME STANDARDS TO ALL VIOLATIONS OF NATIONAL SOVEREIGNTY?",
+      "summary": "Written by: Seringe S.T. Touray South Africa has condemned this morning’s US military attack on Cuba as an “act of aggression” and a violation of the United Nations Charter. The Gambian government has yet to issue a public response at the time of writing. In October, The Gambi...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/does-the-gambia-apply-the-same-standards-to-all-violations-of-national-sovereignty/",
+      "publishedAt": "2026-12-28T13:53:09.000Z",
+      "collectedAt": "2026-12-28T16:09:21.214Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4a9573e5281574c7",
+      "title": "LADY NJIE: BUILDING A RETAIL EMPIRE AND INVESTING IN YOUNG GAMBIAN TALENT",
+      "summary": "Written by: Dawda Baldeh What started with just over D10,000 has grown into a multimillion-dollar business, but for Sonna Niass Njie, founder and CEO of Lady Njie’s Collection, success is about more than making money. It is also about creating opportunities, empowering young p...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/lady-njie-building-a-retail-empire-and-investing-in-young-gambian-talent/",
+      "publishedAt": "2026-12-28T11:53:43.000Z",
+      "collectedAt": "2026-12-28T16:09:21.214Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e165461d08be5a85",
       "title": "President Barrow Warns Insults and Lawlessness Will Not Be Tolerated in Third Term",
       "summary": "By Makutu Manneh President Adama Barrow warned on Sunday that his administration would take a tougher stance against insults and violations of the law over the next five years, declaring that the country’s transition period was over. Speaking at the National People’s Party (NP...",
@@ -2032,30 +2076,6 @@
       "status": "published"
     },
     {
-      "id": "d08d943aa453a58b",
-      "title": "Diomaye bypasses Sonko-led Parliament again, forces through 2027 budget",
-      "summary": "Published by: The Fatu Network Senegalese President Bassirou Diomaye Faye on Monday enacted the country’s 2027 national budget by decree, bypassing the National Assembly led by his former ally, Ousmane Sonko, after lawmakers from Sonko’s PASTEF party rejected the budget last m...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/diomaye-bypasses-sonko-led-parliament-again-forces-through-2027-budget/",
-      "publishedAt": "2026-12-15T10:47:09.000Z",
-      "collectedAt": "2026-12-15T11:19:06.721Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "846a3899756b1f29",
       "title": "Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb",
       "summary": "Fast-rising Gambian musician Pa Ebou is making waves with his latest music video, Deret, which was…\nThe post Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb appeared first on What's On Gambia.",
@@ -2064,7 +2084,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-28T05:51:15.678Z",
+      "collectedAt": "2026-12-28T16:09:20.936Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2085,7 +2105,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-28T05:51:15.678Z",
+      "collectedAt": "2026-12-28T16:09:20.936Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2108,7 +2128,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-28T05:51:15.678Z",
+      "collectedAt": "2026-12-28T16:09:20.936Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2124,7 +2144,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T05:51:20.821Z",
-    "count": 92
+    "generatedAt": "2026-12-28T16:09:26.144Z",
+    "count": 93
   }
 }

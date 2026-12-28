@@ -1433,30 +1433,6 @@
       "status": "published"
     },
     {
-      "id": "d08d943aa453a58b",
-      "title": "Diomaye bypasses Sonko-led Parliament again, forces through 2027 budget",
-      "summary": "Published by: The Fatu Network Senegalese President Bassirou Diomaye Faye on Monday enacted the country’s 2027 national budget by decree, bypassing the National Assembly led by his former ally, Ousmane Sonko, after lawmakers from Sonko’s PASTEF party rejected the budget last m...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/diomaye-bypasses-sonko-led-parliament-again-forces-through-2027-budget/",
-      "publishedAt": "2026-12-15T10:47:09.000Z",
-      "collectedAt": "2026-12-15T11:19:06.721Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -1465,7 +1441,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-28T05:51:15.678Z",
+      "collectedAt": "2026-12-28T16:09:20.936Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1481,7 +1457,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T05:51:20.821Z",
-    "count": 63
+    "generatedAt": "2026-12-28T16:09:26.144Z",
+    "count": 62
   }
 }

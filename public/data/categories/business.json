@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "4a9573e5281574c7",
+      "title": "LADY NJIE: BUILDING A RETAIL EMPIRE AND INVESTING IN YOUNG GAMBIAN TALENT",
+      "summary": "Written by: Dawda Baldeh What started with just over D10,000 has grown into a multimillion-dollar business, but for Sonna Niass Njie, founder and CEO of Lady Njie’s Collection, success is about more than making money. It is also about creating opportunities, empowering young p...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/lady-njie-building-a-retail-empire-and-investing-in-young-gambian-talent/",
+      "publishedAt": "2026-12-28T11:53:43.000Z",
+      "collectedAt": "2026-12-28T16:09:21.214Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "5f9c26b9258237df",
       "title": "Nianija Wants an NPP Lawmaker, Says NAM Amadou Camara",
       "summary": "By Dawda Baldeh National Assembly Member for Nianija, Amadou Camara, has reaffirmed his support for President Adama Barrow’s National People’s Party (NPP), saying his constituents want to be represented in parliament by a member of the ruling party. In a statement clarifying h...",
@@ -691,30 +714,6 @@
       "status": "published"
     },
     {
-      "id": "d08d943aa453a58b",
-      "title": "Diomaye bypasses Sonko-led Parliament again, forces through 2027 budget",
-      "summary": "Published by: The Fatu Network Senegalese President Bassirou Diomaye Faye on Monday enacted the country’s 2027 national budget by decree, bypassing the National Assembly led by his former ally, Ousmane Sonko, after lawmakers from Sonko’s PASTEF party rejected the budget last m...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/diomaye-bypasses-sonko-led-parliament-again-forces-through-2027-budget/",
-      "publishedAt": "2026-12-15T10:47:09.000Z",
-      "collectedAt": "2026-12-15T11:19:06.721Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -723,7 +722,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-28T05:51:15.678Z",
+      "collectedAt": "2026-12-28T16:09:20.936Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -739,7 +738,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T05:51:20.821Z",
+    "generatedAt": "2026-12-28T16:09:26.144Z",
     "count": 31
   }
 }
