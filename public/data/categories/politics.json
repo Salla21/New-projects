@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "a583f61e972dc3bd",
+      "title": "SONKO REVEALS ALLEGED 200 MILLION CFA FRANC MONTHLY BRIBE OFFER, TRIGGERING INVESTIGATION",
+      "summary": "Written by: Seringe S.T. Touray Senegal’s former prime minister and current National Assembly president Ousmane Sonko has disclosed that he was approached twice while in government with an offer of 200 million CFA francs a month in exchange for securing the passage of a law, a...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/sonko-reveals-alleged-200-million-cfa-franc-monthly-bribe-offer-triggering-investigation/",
+      "publishedAt": "2026-12-29T12:48:27.000Z",
+      "collectedAt": "2026-12-29T17:51:32.596Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "830ef57f953bb315",
       "title": "Alhagie Mbow Challenges Case for Legislative Term Limits, Citing Lack of Evidence",
       "summary": "By Fatou Sillah Alhagie Mbow, the National Assembly member for Upper Saloum, has questioned growing calls for a two-term limit for lawmakers, arguing that proponents have yet to present compelling evidence that longer legislative tenures are detrimental to the country’s intere...",
@@ -1347,7 +1370,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-29T09:21:54.355Z",
+      "collectedAt": "2026-12-29T17:51:32.503Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1363,7 +1386,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T09:21:59.256Z",
-    "count": 58
+    "generatedAt": "2026-12-29T17:51:37.471Z",
+    "count": 59
   }
 }

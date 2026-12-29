@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "a2d2bc4368aec934",
+      "title": "FOUR KILLED AS PLANE SCHEDULED TO PICK UP JAY-JAY OKOCHA CRASHES IN NIGERIA",
+      "summary": "Written by: Seringe S.T. Touray Four crew members were killed and a female co-pilot was rescued alive after an aircraft scheduled to pick up Nigerian football legend Jay-Jay Okocha and his friends crashed near an airport in Owerri, southeastern Nigeria, on Monday night. The ai...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/four-killed-as-plane-scheduled-to-pick-up-jay-jay-okocha-crashes-in-nigeria/",
+      "publishedAt": "2026-12-29T12:32:42.000Z",
+      "collectedAt": "2026-12-29T17:51:32.596Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "3185bd9af86278e2",
       "title": "Serrekunda Market Vendors Lament Rising Prices and Worsening Living Conditions",
       "summary": "By Seedy Jobe Vendors at Serrekunda Market have expressed growing concern over the rising cost of basic commodities and deteriorating living conditions in The Gambia, citing unemployment, high taxes, currency depreciation, and the escalating cost of doing business. During a vi...",
@@ -650,7 +674,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-29T09:21:54.355Z",
+      "collectedAt": "2026-12-29T17:51:32.503Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -666,7 +690,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T09:21:59.256Z",
-    "count": 28
+    "generatedAt": "2026-12-29T17:51:37.471Z",
+    "count": 29
   }
 }

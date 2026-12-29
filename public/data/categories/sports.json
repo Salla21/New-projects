@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "a2d2bc4368aec934",
+      "title": "FOUR KILLED AS PLANE SCHEDULED TO PICK UP JAY-JAY OKOCHA CRASHES IN NIGERIA",
+      "summary": "Written by: Seringe S.T. Touray Four crew members were killed and a female co-pilot was rescued alive after an aircraft scheduled to pick up Nigerian football legend Jay-Jay Okocha and his friends crashed near an airport in Owerri, southeastern Nigeria, on Monday night. The ai...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/four-killed-as-plane-scheduled-to-pick-up-jay-jay-okocha-crashes-in-nigeria/",
+      "publishedAt": "2026-12-29T12:32:42.000Z",
+      "collectedAt": "2026-12-29T17:51:32.596Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "2792c7f7013da599",
       "title": "Mansakonko Area Council Chairman Says Football Has Evolved Into a Viable Industry",
       "summary": "By Seedy Jobe Landing B. Sanneh, chairman of the Mansakonko Area Council, has hailed the inauguration of the Gambia Football Federation’s (GFF) regional headquarters in Soma as a significant milestone for the Lower River Region, saying football has evolved beyond entertainment...",
@@ -97,7 +121,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T09:21:59.256Z",
-    "count": 4
+    "generatedAt": "2026-12-29T17:51:37.471Z",
+    "count": 5
   }
 }
