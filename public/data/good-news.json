@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "0b0b8b76b778f120",
+      "title": "Women in Liberation and Leadership Questions Independence of Interior Ministry Probe Into GID Allegations, Calls for NHRC Investigation",
+      "summary": "By Makutu Manneh Women in Liberation and Leadership (WILL) has raised concerns over the decision to refer allegations of sexual harassment at the Gambia Immigration Department (GID) to the Ministry of Interior for investigation, urging the government to instead entrust the mat...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/women-in-liberation-and-leadership-questions-independence-of-interior-ministry-probe-into-gid-allegations-calls-for-nhrc-investigation/",
+      "publishedAt": "2026-12-28T19:23:06.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4a9573e5281574c7",
       "title": "LADY NJIE: BUILDING A RETAIL EMPIRE AND INVESTING IN YOUNG GAMBIAN TALENT",
       "summary": "Written by: Dawda Baldeh What started with just over D10,000 has grown into a multimillion-dollar business, but for Sonna Niass Njie, founder and CEO of Lady Njie’s Collection, success is about more than making money. It is also about creating opportunities, empowering young p...",
@@ -568,7 +591,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-28T16:09:20.936Z",
+      "collectedAt": "2026-12-29T01:43:11.571Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -584,7 +607,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T16:09:26.144Z",
-    "count": 25
+    "generatedAt": "2026-12-29T01:43:16.566Z",
+    "count": 26
   }
 }

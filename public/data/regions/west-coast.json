@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "9781ee3fa8c2eb0a",
+      "title": "GAMPOST Managing Director Lamin Cham Removed After 30 Years in Public Service",
+      "summary": "By Makutu Manneh Lamin Cham, the managing director of the Gambia Postal Services Corporation (GAMPOST), has been relieved of his duties after three decades in public service, with no official reason given for his removal. Kerr Fatou has learned that Mr. Cham received a letter ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gampost-managing-director-lamin-cham-removed-after-30-years-in-public-service/",
+      "publishedAt": "2026-12-28T21:04:30.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "west-coast",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "aaf9b97c03bf18b3",
       "title": "Sonko Questions Recruitment Standards in Public Institutions, Urges Women’s Rights Advocates to Address Fatou Ceesay’s Case",
       "summary": "By Seedy Jobe Sheriffo Sonko, the transport councillor at the Brikama Area Council (BAC), has raised concerns over the alleged recruitment of underage and unqualified personnel into The Gambia’s security services, warning that declining professional standards threaten the inte...",
@@ -214,7 +235,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T16:09:26.144Z",
-    "count": 9
+    "generatedAt": "2026-12-29T01:43:16.566Z",
+    "count": 10
   }
 }

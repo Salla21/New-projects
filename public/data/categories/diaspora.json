@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "b1b1a06b11f62929",
+      "title": "Minister Drammeh Says NPP Sweep of Seven URR Seats Would Advance Barrow’s Development Agenda",
+      "summary": "By Makutu Manneh Musa Drammeh, the minister of fisheries and water resources and national president of the ruling National People’s Party (NPP), has said that securing all seven parliamentary seats in the Upper River Region (URR) would enable President Adama Barrow to pursue h...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/minister-drammeh-says-npp-sweep-of-seven-urr-seats-would-advance-barrows-development-agenda/",
+      "publishedAt": "2026-12-28T20:01:55.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "upper-river",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "0b0b8b76b778f120",
+      "title": "Women in Liberation and Leadership Questions Independence of Interior Ministry Probe Into GID Allegations, Calls for NHRC Investigation",
+      "summary": "By Makutu Manneh Women in Liberation and Leadership (WILL) has raised concerns over the decision to refer allegations of sexual harassment at the Gambia Immigration Department (GID) to the Ministry of Interior for investigation, urging the government to instead entrust the mat...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/women-in-liberation-and-leadership-questions-independence-of-interior-ministry-probe-into-gid-allegations-calls-for-nhrc-investigation/",
+      "publishedAt": "2026-12-28T19:23:06.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "1394ccb97cda79e0",
       "title": "GID Neither Confirms Nor Denies Fatou Ceesay’s Sexual Harassment Allegations, Refers Matter to Interior Ministry",
       "summary": "By Makutu Manneh The Gambia Immigration Department (GID) has responded to a series of allegations made by Fatou Ceesay, a former immigration officer, neither confirming nor denying her claims of sexual harassment but referring the matter to the Ministry of Interior for an inde...",
@@ -478,7 +525,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T16:09:26.144Z",
-    "count": 20
+    "generatedAt": "2026-12-29T01:43:16.566Z",
+    "count": 22
   }
 }

@@ -1,6 +1,117 @@
 {
   "items": [
     {
+      "id": "5559be76a7a7be04",
+      "title": "Dr. Bojang Calls for Stronger Medicine Verification, Warns Barcodes Alone Cannot Guarantee Safety",
+      "summary": "By Seedy Jobe Dr. Abdoulie Bojang has called for stronger pharmaceutical verification and consumer protection mechanisms in The Gambia, warning that barcodes and QR codes on medicine packaging alone cannot establish whether a product is genuine, safe, or properly regulated. In...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/dr-bojang-calls-for-stronger-medicine-verification-warns-barcodes-alone-cannot-guarantee-safety/",
+      "publishedAt": "2026-12-28T22:27:41.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "6e5f4abb927b2031",
+      "title": "Police Pledge Heightened Security Ahead of New Year Celebrations",
+      "summary": "By Seedy Jobe The Gambia Police Force has assured the public of enhanced security measures nationwide, particularly in the Greater Banjul Area, ahead of the New Year celebrations. Speaking in an interview with GRTS Television on Monday, Police Public Relations Officer Modou Mu...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/police-pledge-heightened-security-ahead-of-new-year-celebrations/",
+      "publishedAt": "2026-12-28T20:58:03.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "830ef57f953bb315",
+      "title": "Alhagie Mbow Challenges Case for Legislative Term Limits, Citing Lack of Evidence",
+      "summary": "By Fatou Sillah Alhagie Mbow, the National Assembly member for Upper Saloum, has questioned growing calls for a two-term limit for lawmakers, arguing that proponents have yet to present compelling evidence that longer legislative tenures are detrimental to the country’s intere...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/alhagie-mbow-challenges-case-for-legislative-term-limits-citing-lack-of-evidence/",
+      "publishedAt": "2026-12-28T20:52:56.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "e420fbd5a49dfe5c",
+      "title": "Gambia Bar Association Threatens Court Boycott Over Delay in Hearing Challenge to Chief Justice’s Appointment",
+      "summary": "By Fatou Sillah The Gambia Bar Association (GBA) has threatened to boycott all court proceedings beginning January 11, 2027, unless its case concerning a constitutional challenge to the appointment of Chief Justice Edrissa M.O. Faal is addressed. Speaking at a press conference...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gambia-bar-association-threatens-court-boycott-over-legal-challenge-to-chief-justices-appointment/",
+      "publishedAt": "2026-12-28T20:42:05.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "0b0b8b76b778f120",
+      "title": "Women in Liberation and Leadership Questions Independence of Interior Ministry Probe Into GID Allegations, Calls for NHRC Investigation",
+      "summary": "By Makutu Manneh Women in Liberation and Leadership (WILL) has raised concerns over the decision to refer allegations of sexual harassment at the Gambia Immigration Department (GID) to the Ministry of Interior for investigation, urging the government to instead entrust the mat...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/women-in-liberation-and-leadership-questions-independence-of-interior-ministry-probe-into-gid-allegations-calls-for-nhrc-investigation/",
+      "publishedAt": "2026-12-28T19:23:06.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "d7e77aa497286ff7",
       "title": "DOES THE GAMBIA APPLY THE SAME STANDARDS TO ALL VIOLATIONS OF NATIONAL SOVEREIGNTY?",
       "summary": "Written by: Seringe S.T. Touray South Africa has condemned this morning’s US military attack on Cuba as an “act of aggression” and a violation of the United Nations Charter. The Gambian government has yet to issue a public response at the time of writing. In October, The Gambi...",
@@ -2032,50 +2143,6 @@
       "status": "published"
     },
     {
-      "id": "b3b9b0f4e3cf728b",
-      "title": "Gambian-born Ebrima Tunkara named among FIFA’s 10 standout stars of the U-17 World Cup",
-      "summary": "Published by: The Fatu Network FIFA on Monday named 16-year-old Gambian-born Barcelona wonderkid Ebrima Tunkara among ten players who impressed at the 2026 FIFA U-17 World Cup in Qatar. The attacking midfielder registered six goals and one assist in seven matches for Spain, fi...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/gambian-born-ebrima-tunkara-named-among-fifas-10-standout-stars-of-the-u-17-world-cup/",
-      "publishedAt": "2026-12-15T13:06:23.000Z",
-      "collectedAt": "2026-12-16T05:50:43.450Z",
-      "region": "banjul",
-      "categories": [
-        "sports"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "c292ef9581081042",
-      "title": "Cornerstone Foundation Donates D40m Worth of Medical Equipment to EFSTH",
-      "summary": "Written by: Dawda Baldeh The Cornerstone Foundation has donated medical equipment and essential healthcare supplies worth D40 million to the Edward Francis Small Teaching Hospital (EFSTH) to strengthen healthcare delivery, particularly maternal and child health services in The...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/cornerstone-foundation-donates-d40m-worth-of-medical-equipment-to-efsth/",
-      "publishedAt": "2026-12-15T12:43:51.000Z",
-      "collectedAt": "2026-12-16T05:50:43.450Z",
-      "region": "banjul",
-      "categories": [],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "846a3899756b1f29",
       "title": "Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb",
       "summary": "Fast-rising Gambian musician Pa Ebou is making waves with his latest music video, Deret, which was…\nThe post Fans Applaud Pa Ebou’s ‘Deret’ as Views Continue to Climb appeared first on What's On Gambia.",
@@ -2084,7 +2151,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/fans-applaud-pa-ebous-deret-as-views-continue-to-climb/",
       "publishedAt": "2026-11-25T08:35:42.000Z",
-      "collectedAt": "2026-12-28T16:09:20.936Z",
+      "collectedAt": "2026-12-29T01:43:11.571Z",
       "region": "banjul",
       "categories": [],
       "contentType": "article",
@@ -2105,7 +2172,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-28T16:09:20.936Z",
+      "collectedAt": "2026-12-29T01:43:11.571Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -2128,7 +2195,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-28T16:09:20.936Z",
+      "collectedAt": "2026-12-29T01:43:11.571Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2144,7 +2211,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T16:09:26.144Z",
-    "count": 93
+    "generatedAt": "2026-12-29T01:43:16.566Z",
+    "count": 96
   }
 }

@@ -1,22 +1,23 @@
 {
   "items": [
     {
-      "id": "8457e5123203693b",
-      "title": "Gibba Alleges Barrow Engaged in Nighttime Rituals in Basse, Challenges Him to Deny Claims",
-      "summary": "By Seedy Jobe The No-To Alliance presidential candidate, Almameh Gibba, has challenged President Adama Barrow’s account of his extended stay in Basse during his campaign tour, alleging that the president participated in traditional nighttime rituals in the area. Speaking at a ...",
+      "id": "b1b1a06b11f62929",
+      "title": "Minister Drammeh Says NPP Sweep of Seven URR Seats Would Advance Barrow’s Development Agenda",
+      "summary": "By Makutu Manneh Musa Drammeh, the minister of fisheries and water resources and national president of the ruling National People’s Party (NPP), has said that securing all seven parliamentary seats in the Upper River Region (URR) would enable President Adama Barrow to pursue h...",
       "sourceId": "kerr-fatou",
       "sourceName": "Kerr Fatou",
       "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gibba-alleges-barrow-engaged-in-nighttime-rituals-in-basse-challenges-him-to-deny-claims/",
-      "publishedAt": "2026-11-30T13:23:34.000Z",
-      "collectedAt": "2026-11-30T15:08:53.670Z",
+      "originalUrl": "https://www.kerrfatou.com/minister-drammeh-says-npp-sweep-of-seven-urr-seats-would-advance-barrows-development-agenda/",
+      "publishedAt": "2026-12-28T20:01:55.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
       "region": "upper-river",
       "categories": [
-        "politics"
+        "politics",
+        "diaspora"
       ],
       "contentType": "article",
       "thumbnailUrl": null,
-      "author": "Seedy Jobe",
+      "author": "Makutu Manneh",
       "language": "en",
       "isGoodNews": false,
       "isOfficialSource": false,
@@ -25,7 +26,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-12T14:32:11.762Z",
+    "generatedAt": "2026-12-29T01:43:16.566Z",
     "count": 1
   }
 }

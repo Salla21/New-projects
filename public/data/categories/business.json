@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "3185bd9af86278e2",
+      "title": "Serrekunda Market Vendors Lament Rising Prices and Worsening Living Conditions",
+      "summary": "By Seedy Jobe Vendors at Serrekunda Market have expressed growing concern over the rising cost of basic commodities and deteriorating living conditions in The Gambia, citing unemployment, high taxes, currency depreciation, and the escalating cost of doing business. During a vi...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/serrekunda-market-vendors-lament-rising-prices-and-worsening-living-conditions/",
+      "publishedAt": "2026-12-28T20:46:21.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "kanifing",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4a9573e5281574c7",
       "title": "LADY NJIE: BUILDING A RETAIL EMPIRE AND INVESTING IN YOUNG GAMBIAN TALENT",
       "summary": "Written by: Dawda Baldeh What started with just over D10,000 has grown into a multimillion-dollar business, but for Sonna Niass Njie, founder and CEO of Lady Njie’s Collection, success is about more than making money. It is also about creating opportunities, empowering young p...",
@@ -722,7 +745,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-28T16:09:20.936Z",
+      "collectedAt": "2026-12-29T01:43:11.571Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -738,7 +761,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T16:09:26.144Z",
-    "count": 31
+    "generatedAt": "2026-12-29T01:43:16.566Z",
+    "count": 32
   }
 }

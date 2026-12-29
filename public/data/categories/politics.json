@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "830ef57f953bb315",
+      "title": "Alhagie Mbow Challenges Case for Legislative Term Limits, Citing Lack of Evidence",
+      "summary": "By Fatou Sillah Alhagie Mbow, the National Assembly member for Upper Saloum, has questioned growing calls for a two-term limit for lawmakers, arguing that proponents have yet to present compelling evidence that longer legislative tenures are detrimental to the country’s intere...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/alhagie-mbow-challenges-case-for-legislative-term-limits-citing-lack-of-evidence/",
+      "publishedAt": "2026-12-28T20:52:56.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "e420fbd5a49dfe5c",
+      "title": "Gambia Bar Association Threatens Court Boycott Over Delay in Hearing Challenge to Chief Justice’s Appointment",
+      "summary": "By Fatou Sillah The Gambia Bar Association (GBA) has threatened to boycott all court proceedings beginning January 11, 2027, unless its case concerning a constitutional challenge to the appointment of Chief Justice Edrissa M.O. Faal is addressed. Speaking at a press conference...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gambia-bar-association-threatens-court-boycott-over-legal-challenge-to-chief-justices-appointment/",
+      "publishedAt": "2026-12-28T20:42:05.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "b1b1a06b11f62929",
+      "title": "Minister Drammeh Says NPP Sweep of Seven URR Seats Would Advance Barrow’s Development Agenda",
+      "summary": "By Makutu Manneh Musa Drammeh, the minister of fisheries and water resources and national president of the ruling National People’s Party (NPP), has said that securing all seven parliamentary seats in the Upper River Region (URR) would enable President Adama Barrow to pursue h...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/minister-drammeh-says-npp-sweep-of-seven-urr-seats-would-advance-barrows-development-agenda/",
+      "publishedAt": "2026-12-28T20:01:55.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "upper-river",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e165461d08be5a85",
       "title": "President Barrow Warns Insults and Lawlessness Will Not Be Tolerated in Third Term",
       "summary": "By Makutu Manneh President Adama Barrow warned on Sunday that his administration would take a tougher stance against insults and violations of the law over the next five years, declaring that the country’s transition period was over. Speaking at the National People’s Party (NP...",
@@ -1441,7 +1511,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-28T16:09:20.936Z",
+      "collectedAt": "2026-12-29T01:43:11.571Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1457,7 +1527,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T16:09:26.144Z",
-    "count": 62
+    "generatedAt": "2026-12-29T01:43:16.566Z",
+    "count": 65
   }
 }

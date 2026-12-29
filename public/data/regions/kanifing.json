@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "3185bd9af86278e2",
+      "title": "Serrekunda Market Vendors Lament Rising Prices and Worsening Living Conditions",
+      "summary": "By Seedy Jobe Vendors at Serrekunda Market have expressed growing concern over the rising cost of basic commodities and deteriorating living conditions in The Gambia, citing unemployment, high taxes, currency depreciation, and the escalating cost of doing business. During a vi...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/serrekunda-market-vendors-lament-rising-prices-and-worsening-living-conditions/",
+      "publishedAt": "2026-12-28T20:46:21.000Z",
+      "collectedAt": "2026-12-29T01:43:12.495Z",
+      "region": "kanifing",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e4f5b80365a6e8e7",
       "title": "KMC Holds General Council Meeting – Confirms Acting Mayor and Elects New Deputy Mayor",
       "summary": "The General Council of the Kanifing Municipal Council (KMC) convened a meeting today, Tuesday, 15 December 2026, at the Council Chambers to deliberate on the following agenda items: In accordance with the provisions of the Local Government Act, members formally confirmed Madam...",
@@ -23,7 +46,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T16:09:26.144Z",
-    "count": 1
+    "generatedAt": "2026-12-29T01:43:16.566Z",
+    "count": 2
   }
 }

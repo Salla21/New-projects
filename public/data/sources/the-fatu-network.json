@@ -573,54 +573,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "b3b9b0f4e3cf728b",
-      "title": "Gambian-born Ebrima Tunkara named among FIFA’s 10 standout stars of the U-17 World Cup",
-      "summary": "Published by: The Fatu Network FIFA on Monday named 16-year-old Gambian-born Barcelona wonderkid Ebrima Tunkara among ten players who impressed at the 2026 FIFA U-17 World Cup in Qatar. The attacking midfielder registered six goals and one assist in seven matches for Spain, fi...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/gambian-born-ebrima-tunkara-named-among-fifas-10-standout-stars-of-the-u-17-world-cup/",
-      "publishedAt": "2026-12-15T13:06:23.000Z",
-      "collectedAt": "2026-12-16T05:50:43.450Z",
-      "region": "banjul",
-      "categories": [
-        "sports"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "c292ef9581081042",
-      "title": "Cornerstone Foundation Donates D40m Worth of Medical Equipment to EFSTH",
-      "summary": "Written by: Dawda Baldeh The Cornerstone Foundation has donated medical equipment and essential healthcare supplies worth D40 million to the Edward Francis Small Teaching Hospital (EFSTH) to strengthen healthcare delivery, particularly maternal and child health services in The...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/cornerstone-foundation-donates-d40m-worth-of-medical-equipment-to-efsth/",
-      "publishedAt": "2026-12-15T12:43:51.000Z",
-      "collectedAt": "2026-12-16T05:50:43.450Z",
-      "region": "banjul",
-      "categories": [],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-28T16:09:26.144Z",
-    "count": 27
+    "generatedAt": "2026-12-29T01:43:16.566Z",
+    "count": 25
   }
 }
