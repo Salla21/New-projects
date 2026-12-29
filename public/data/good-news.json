@@ -489,100 +489,6 @@
       "status": "published"
     },
     {
-      "id": "9def75c2790dc340",
-      "title": "From a Struggling Network to 98 % Nationwide Coverage: The Remarkable Transformation of Comium",
-      "summary": "From approximately 8,000 users to over 1.1 million active subscribers Comium’s revival under Monty Mobile demonstrates the power of investment, innovation and a commitment to The Gambia. There was a time when the future of Comium was uncertain. The company was struggling to su...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/from-a-struggling-network-to-98-nationwide-coverage-the-remarkable-transformation-of-comium/",
-      "publishedAt": "2026-12-15T21:15:22.000Z",
-      "collectedAt": "2026-12-16T05:50:43.450Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "af56f7841a2588b0",
-      "title": "Lands Minister Says Investigations Into Jammeh’s Assets Are Far From Over",
-      "summary": "By Seedy Jobe The Minister of Lands, Regional Government and Religious Affairs, Hamat N.K. Bah, has said investigations into the assets of former President Yahya Jammeh are far from over, as the government continues to uncover previously unaccounted properties. Bah made the re...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/lands-minister-says-investigations-into-jammehs-assets-are-far-from-over/",
-      "publishedAt": "2026-12-15T18:37:43.000Z",
-      "collectedAt": "2026-12-16T05:50:47.827Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "be28b1848f87191a",
-      "title": "UDP Supporter Modou Kanyi, Known as ‘Typical Badibunka’, Reportedly Arrested Over Brikama SSP Incident",
-      "summary": "Written by: Dawda Baldeh Modou Kanyi, a social media activist popularly known as ‘Typical Badibunka’ and a staunch supporter of the opposition United Democratic Party (UDP), has reportedly been arrested by officers of the Special Investigation Unit (SIU) in connection with the...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/udp-supporter-modou-kanyi-known-as-typical-badibunka-reportedly-arrested-over-brikama-ssp-incident/",
-      "publishedAt": "2026-12-15T18:34:33.000Z",
-      "collectedAt": "2026-12-16T05:50:43.450Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "ce3cdbd4ff074562",
-      "title": "Youth Minister Highlights Success of Enterprise Fund as 30 Entrepreneurs Receive D2.6 Million",
-      "summary": "By Seedy Jobe The Minister of Youth and Sports, Bakary Y. Badjie, has highlighted the impact of the Youth Enterprise Fund, as the government disburses D2.6 million in grants to 30 young entrepreneurs across The Gambia. Speaking in an interview with GRTS on Tuesday, Badjie said...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/youth-minister-highlights-success-of-enterprise-fund-as-30-entrepreneurs-receive-d2-6-million/",
-      "publishedAt": "2026-12-15T17:57:49.000Z",
-      "collectedAt": "2026-12-16T05:50:47.827Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -591,7 +497,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-29T01:43:11.571Z",
+      "collectedAt": "2026-12-29T09:21:54.355Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -607,7 +513,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T01:43:16.566Z",
-    "count": 26
+    "generatedAt": "2026-12-29T09:21:59.256Z",
+    "count": 22
   }
 }

@@ -1665,103 +1665,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "cc95aa862d03a53d",
-      "title": "National Assembly Passes Bill to Modernise Parliamentary Powers and Privileges",
-      "summary": "By Fatou Sillah The National Assembly on Tuesday passed the National Assembly (Powers and Privileges) Bill, 2026, aimed at modernizing the legal framework governing the powers, privileges, and immunities of the legislature, its members, committees, and officers. The bill, pass...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/national-assembly-passes-bill-to-modernise-parliamentary-powers-and-privileges/",
-      "publishedAt": "2026-12-15T19:22:00.000Z",
-      "collectedAt": "2026-12-16T05:50:47.827Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "af56f7841a2588b0",
-      "title": "Lands Minister Says Investigations Into Jammeh’s Assets Are Far From Over",
-      "summary": "By Seedy Jobe The Minister of Lands, Regional Government and Religious Affairs, Hamat N.K. Bah, has said investigations into the assets of former President Yahya Jammeh are far from over, as the government continues to uncover previously unaccounted properties. Bah made the re...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/lands-minister-says-investigations-into-jammehs-assets-are-far-from-over/",
-      "publishedAt": "2026-12-15T18:37:43.000Z",
-      "collectedAt": "2026-12-16T05:50:47.827Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "6506120bb7859dde",
-      "title": "UNITE Campaign Manager Rules Out Alliance With UDP Ahead of Parliamentary Elections",
-      "summary": "By Seedy Jobe MC Cham Jr., the national campaign manager of the UNITE Movement for Change, has ruled out an electoral alliance with the United Democratic Party (UDP) ahead of the forthcoming National Assembly elections, citing unresolved political differences between the two p...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/unite-campaign-manager-rules-out-alliance-with-udp-ahead-of-parliamentary-elections/",
-      "publishedAt": "2026-12-15T18:26:24.000Z",
-      "collectedAt": "2026-12-16T05:50:47.827Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Admin",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "ce3cdbd4ff074562",
-      "title": "Youth Minister Highlights Success of Enterprise Fund as 30 Entrepreneurs Receive D2.6 Million",
-      "summary": "By Seedy Jobe The Minister of Youth and Sports, Bakary Y. Badjie, has highlighted the impact of the Youth Enterprise Fund, as the government disburses D2.6 million in grants to 30 young entrepreneurs across The Gambia. Speaking in an interview with GRTS on Tuesday, Badjie said...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/youth-minister-highlights-success-of-enterprise-fund-as-30-entrepreneurs-receive-d2-6-million/",
-      "publishedAt": "2026-12-15T17:57:49.000Z",
-      "collectedAt": "2026-12-16T05:50:47.827Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T01:43:16.566Z",
-    "count": 76
+    "generatedAt": "2026-12-29T09:21:59.256Z",
+    "count": 72
   }
 }
