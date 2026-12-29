@@ -1,6 +1,77 @@
 {
   "items": [
     {
+      "id": "a05b8f9d16087dd0",
+      "title": "Teacher and Farmer Omar Manjang Urges Young Gambians to Embrace Agriculture",
+      "summary": "By Fatou Sillah Omar Manjang, a teacher and farmer, has called on young Gambians to embrace agriculture as a viable career and business opportunity, emphasizing the sector’s potential to create jobs, generate income, and strengthen the country’s food security. Speaking in an i...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/teacher-and-farmer-omar-manjang-urges-young-gambians-to-embrace-agriculture/",
+      "publishedAt": "2026-12-29T19:34:59.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "11955439d86264b8",
+      "title": "Black Market Currency Trading Threatens Licensed Forex Bureaus in The Gambia, Association President Warns",
+      "summary": "By Fatou Sillah The president of the Association of Licensed Forex Bureaus in The Gambia has warned that the growing influence of the informal foreign exchange market is threatening the survival of regulated currency dealers, raising concerns about financial oversight and the ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/black-market-currency-trading-threatens-licensed-forex-bureaus-in-the-gambia-association-president-warns/",
+      "publishedAt": "2026-12-29T18:03:29.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1f00f3cf91c3c14d",
+      "title": "Transport Union Urges Government to Regulate Tuk-Tuks Amid Rising Tensions With Taxi Drivers",
+      "summary": "By Seedy Jobe The General Transport Union (GTU) has called on the Gambian government to urgently regulate the commercial operation of tricycles, commonly known as Tuk-Tuks, warning that escalating tensions between their operators and licensed taxi drivers could threaten public...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/transport-union-urges-government-to-regulate-tuk-tuks-amid-rising-tensions-with-taxi-drivers/",
+      "publishedAt": "2026-12-29T17:59:44.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a2d2bc4368aec934",
       "title": "FOUR KILLED AS PLANE SCHEDULED TO PICK UP JAY-JAY OKOCHA CRASHES IN NIGERIA",
       "summary": "Written by: Seringe S.T. Touray Four crew members were killed and a female co-pilot was rescued alive after an aircraft scheduled to pick up Nigerian football legend Jay-Jay Okocha and his friends crashed near an airport in Owerri, southeastern Nigeria, on Monday night. The ai...",
@@ -642,30 +713,6 @@
       "status": "published"
     },
     {
-      "id": "72602ced1a760871",
-      "title": "Agriculture Minister Says Gambia Aims to Achieve Rice Self-Sufficiency by 2030",
-      "summary": "By Fatou Sillah The Minister of Agriculture, Demba Sabally, has said the Gambia aims to achieve rice self-sufficiency by 2030 as part of the government’s broader efforts to reduce dependence on imports and strengthen national food security. Sabally made the remarks while addre...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/agriculture-minister-says-gambia-aims-to-achieve-rice-self-sufficiency-by-2030/",
-      "publishedAt": "2026-12-15T21:30:42.000Z",
-      "collectedAt": "2026-12-16T05:50:47.827Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "e72f4c552585b5a4",
       "title": "Senegalese Man Collapses in Street After Girlfriend Dumps Him!",
       "summary": "A Senegalese young man has become the subject of online ridicule after reportedly collapsing in the…\nThe post Senegalese Man Collapses in Street After Girlfriend Dumps Him! appeared first on What's On Gambia.",
@@ -674,7 +721,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/senegalese-man-collapses-in-street-after-girlfriend-dumps-him/",
       "publishedAt": "2026-11-25T08:33:18.000Z",
-      "collectedAt": "2026-12-29T17:51:32.503Z",
+      "collectedAt": "2026-12-29T23:22:50.340Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -690,7 +737,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T17:51:37.471Z",
-    "count": 29
+    "generatedAt": "2026-12-29T23:22:55.367Z",
+    "count": 31
   }
 }

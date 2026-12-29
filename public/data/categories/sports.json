@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "fb5d6e9115122c38",
+      "title": "GFF Inaugurates Standing Committees, Ceesay Urges Members to Put Football Above Personal Interests",
+      "summary": "By Seedy Jobe The Gambia Football Federation (GFF) on Monday inaugurated its statutory standing committees, with its president, Kemo Ceesay, calling on newly appointed members to prioritize the development of Gambian football over personal interests and institutional allegianc...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gff-inaugurates-standing-committees-ceesay-urges-members-to-put-football-above-personal-interests/",
+      "publishedAt": "2026-12-29T18:07:48.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a2d2bc4368aec934",
       "title": "FOUR KILLED AS PLANE SCHEDULED TO PICK UP JAY-JAY OKOCHA CRASHES IN NIGERIA",
       "summary": "Written by: Seringe S.T. Touray Four crew members were killed and a female co-pilot was rescued alive after an aircraft scheduled to pick up Nigerian football legend Jay-Jay Okocha and his friends crashed near an airport in Owerri, southeastern Nigeria, on Monday night. The ai...",
@@ -121,7 +145,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T17:51:37.471Z",
-    "count": 5
+    "generatedAt": "2026-12-29T23:22:55.367Z",
+    "count": 6
   }
 }

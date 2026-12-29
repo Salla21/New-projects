@@ -1,6 +1,77 @@
 {
   "items": [
     {
+      "id": "f465943ea439307b",
+      "title": "Political Analyst Juwara Urges Barrow to Enforce Law and Order Without Political Bias",
+      "summary": "By Makutu Manneh Lamin Juwara, a political analyst, has urged President Adama Barrow to ensure that his administration’s pledge to curb insults and lawlessness is enforced impartially, warning that selective enforcement could undermine public confidence in the government’s com...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-urges-barrow-to-enforce-law-and-order-without-political-bias/",
+      "publishedAt": "2026-12-29T18:12:19.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "fb5d6e9115122c38",
+      "title": "GFF Inaugurates Standing Committees, Ceesay Urges Members to Put Football Above Personal Interests",
+      "summary": "By Seedy Jobe The Gambia Football Federation (GFF) on Monday inaugurated its statutory standing committees, with its president, Kemo Ceesay, calling on newly appointed members to prioritize the development of Gambian football over personal interests and institutional allegianc...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gff-inaugurates-standing-committees-ceesay-urges-members-to-put-football-above-personal-interests/",
+      "publishedAt": "2026-12-29T18:07:48.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "11955439d86264b8",
+      "title": "Black Market Currency Trading Threatens Licensed Forex Bureaus in The Gambia, Association President Warns",
+      "summary": "By Fatou Sillah The president of the Association of Licensed Forex Bureaus in The Gambia has warned that the growing influence of the informal foreign exchange market is threatening the survival of regulated currency dealers, raising concerns about financial oversight and the ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/black-market-currency-trading-threatens-licensed-forex-bureaus-in-the-gambia-association-president-warns/",
+      "publishedAt": "2026-12-29T18:03:29.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a583f61e972dc3bd",
       "title": "SONKO REVEALS ALLEGED 200 MILLION CFA FRANC MONTHLY BRIBE OFFER, TRIGGERING INVESTIGATION",
       "summary": "Written by: Seringe S.T. Touray Senegal’s former prime minister and current National Assembly president Ousmane Sonko has disclosed that he was approached twice while in government with an offer of 200 million CFA francs a month in exchange for securing the passage of a law, a...",
@@ -1338,30 +1409,6 @@
       "status": "published"
     },
     {
-      "id": "72602ced1a760871",
-      "title": "Agriculture Minister Says Gambia Aims to Achieve Rice Self-Sufficiency by 2030",
-      "summary": "By Fatou Sillah The Minister of Agriculture, Demba Sabally, has said the Gambia aims to achieve rice self-sufficiency by 2030 as part of the government’s broader efforts to reduce dependence on imports and strengthen national food security. Sabally made the remarks while addre...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/agriculture-minister-says-gambia-aims-to-achieve-rice-self-sufficiency-by-2030/",
-      "publishedAt": "2026-12-15T21:30:42.000Z",
-      "collectedAt": "2026-12-16T05:50:47.827Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "2f7cf7a5d25eb273",
       "title": "Jarrankas Launch Search for Missing National Assembly Member",
       "summary": "Residents of Jarra East are calling for answers over the whereabouts of their National Assembly Member,…\nThe post Jarrankas Launch Search for Missing National Assembly Member appeared first on What's On Gambia.",
@@ -1370,7 +1417,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/jarrankas-launch-search-for-missing-national-assembly-member/",
       "publishedAt": "2026-11-25T08:34:23.000Z",
-      "collectedAt": "2026-12-29T17:51:32.503Z",
+      "collectedAt": "2026-12-29T23:22:50.340Z",
       "region": "banjul",
       "categories": [
         "politics"
@@ -1386,7 +1433,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T17:51:37.471Z",
-    "count": 59
+    "generatedAt": "2026-12-29T23:22:55.367Z",
+    "count": 61
   }
 }

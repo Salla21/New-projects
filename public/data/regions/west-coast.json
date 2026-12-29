@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "f465943ea439307b",
+      "title": "Political Analyst Juwara Urges Barrow to Enforce Law and Order Without Political Bias",
+      "summary": "By Makutu Manneh Lamin Juwara, a political analyst, has urged President Adama Barrow to ensure that his administration’s pledge to curb insults and lawlessness is enforced impartially, warning that selective enforcement could undermine public confidence in the government’s com...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-urges-barrow-to-enforce-law-and-order-without-political-bias/",
+      "publishedAt": "2026-12-29T18:12:19.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "west-coast",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "9781ee3fa8c2eb0a",
       "title": "GAMPOST Managing Director Lamin Cham Removed After 30 Years in Public Service",
       "summary": "By Makutu Manneh Lamin Cham, the managing director of the Gambia Postal Services Corporation (GAMPOST), has been relieved of his duties after three decades in public service, with no official reason given for his removal. Kerr Fatou has learned that Mr. Cham received a letter ...",
@@ -211,7 +234,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T17:51:37.471Z",
-    "count": 9
+    "generatedAt": "2026-12-29T23:22:55.367Z",
+    "count": 10
   }
 }

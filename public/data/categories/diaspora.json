@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "ab2bb0f1b46f032c",
+      "title": "IOM and Partners Mark International Migrants Day With Coastal Cleanup in The Gambia",
+      "summary": "By Seedy Jobe The International Organization for Migration (IOM) in The Gambia marked International Migrants Day on Tuesday, December 29, with a beach cleanup and environmental awareness campaign, highlighting the links between migration, climate change, and environmental cons...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/iom-and-partners-mark-international-migrants-day-with-coastal-cleanup-in-the-gambia/",
+      "publishedAt": "2026-12-29T19:28:55.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "0416d5331856a597",
+      "title": "Four Suspected Smugglers Arrested as Gambia Immigration Department Intercepts 114 Would-Be Migrants",
+      "summary": "By Makutu Manneh The Gambia Immigration Department has arrested four suspected migrant smugglers and intercepted 114 would-be migrants in a series of coordinated security operations targeting irregular migration along the country’s coastal and border communities, the departmen...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/four-suspected-smugglers-arrested-as-gambia-immigration-department-intercepts-114-would-be-migrants/",
+      "publishedAt": "2026-12-29T18:16:12.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "1f00f3cf91c3c14d",
+      "title": "Transport Union Urges Government to Regulate Tuk-Tuks Amid Rising Tensions With Taxi Drivers",
+      "summary": "By Seedy Jobe The General Transport Union (GTU) has called on the Gambian government to urgently regulate the commercial operation of tricycles, commonly known as Tuk-Tuks, warning that escalating tensions between their operators and licensed taxi drivers could threaten public...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/transport-union-urges-government-to-regulate-tuk-tuks-amid-rising-tensions-with-taxi-drivers/",
+      "publishedAt": "2026-12-29T17:59:44.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "b1b1a06b11f62929",
       "title": "Minister Drammeh Says NPP Sweep of Seven URR Seats Would Advance Barrow’s Development Agenda",
       "summary": "By Makutu Manneh Musa Drammeh, the minister of fisheries and water resources and national president of the ruling National People’s Party (NPP), has said that securing all seven parliamentary seats in the Upper River Region (URR) would enable President Adama Barrow to pursue h...",
@@ -525,7 +595,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T17:51:37.471Z",
-    "count": 22
+    "generatedAt": "2026-12-29T23:22:55.367Z",
+    "count": 25
   }
 }

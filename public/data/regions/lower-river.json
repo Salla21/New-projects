@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "c016496092745416",
+      "title": "Soil Health Decline Threatens Groundnut Farming in The Gambia, Expert Warns",
+      "summary": "By Seedy Jobe Ebrima Jarra, a food systems expert and executive director of Soil Solution The Gambia, has called for the declaration of a national soil health emergency, warning that declining agricultural productivity is undermining farmers’ livelihoods and deepening rural po...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/soil-health-decline-threatens-groundnut-farming-in-the-gambia-expert-warns/",
+      "publishedAt": "2026-12-29T17:53:47.000Z",
+      "collectedAt": "2026-12-29T23:22:51.287Z",
+      "region": "lower-river",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "2792c7f7013da599",
       "title": "Mansakonko Area Council Chairman Says Football Has Evolved Into a Viable Industry",
       "summary": "By Seedy Jobe Landing B. Sanneh, chairman of the Mansakonko Area Council, has hailed the inauguration of the Gambia Football Federation’s (GFF) regional headquarters in Soma as a significant milestone for the Lower River Region, saying football has evolved beyond entertainment...",
@@ -50,7 +71,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T17:51:37.471Z",
-    "count": 2
+    "generatedAt": "2026-12-29T23:22:55.367Z",
+    "count": 3
   }
 }
