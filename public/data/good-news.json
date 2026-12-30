@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "218d0030cb913ea8",
+      "title": "Darboe Urges Journalists to Uphold Integrity as He Receives The Standard’s Gambian of the Year Award",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the longtime leader of The Gambia’s main opposition party, warned journalists on Wednesday against trading professional integrity for fleeting online popularity or political patronage, using an award ceremony to deliver a wide-ranging defense ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-journalists-to-uphold-integrity-as-he-receives-the-standards-gambian-of-the-year-award/",
+      "publishedAt": "2026-12-30T20:41:04.000Z",
+      "collectedAt": "2026-12-30T20:41:36.559Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "35ef0c246163637c",
+      "title": "Interior Ministry Establishes Panel to Investigate Sexual Harassment Allegations Against GID Training School Commandant",
+      "summary": "By Makutu Manneh The Ministry of Interior has established a joint investigative panel to examine allegations of sexual harassment brought by Fatou Ceesay, a former Senior Assistant Immigration Control Officer, against Hatab Bojang, the commandant of the Gambia Immigration Depa...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/interior-ministry-establishes-panel-to-investigate-sexual-harassment-allegations-against-gid-training-school-commandant/",
+      "publishedAt": "2026-12-30T20:14:13.000Z",
+      "collectedAt": "2026-12-30T20:41:36.559Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "fb5d6e9115122c38",
       "title": "GFF Inaugurates Standing Committees, Ceesay Urges Members to Put Football Above Personal Interests",
       "summary": "By Seedy Jobe The Gambia Football Federation (GFF) on Monday inaugurated its statutory standing committees, with its president, Kemo Ceesay, calling on newly appointed members to prioritize the development of Gambian football over personal interests and institutional allegianc...",
@@ -439,33 +486,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "8ce5efcc19cd1f33",
-      "title": "SENEGAL INVESTIGATES 37 BILLION CFA FRANC SCANDAL OVER RURAL ELECTRICITY PROJECT",
-      "summary": "Written by: Seringe S.T. Touray Senegalese authorities have expanded investigations into the suspected misuse of 37 billion CFA francs (approximately US$60 million or D4.4 billion) intended to provide electricity to rural communities across the country. The money was paid in a...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/senegal-investigates-37-billion-cfa-franc-scandal-over-rural-electricity-project/",
-      "publishedAt": "2026-12-16T21:32:03.000Z",
-      "collectedAt": "2026-12-16T23:56:44.526Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T13:59:49.236Z",
-    "count": 20
+    "generatedAt": "2026-12-30T20:41:40.646Z",
+    "count": 21
   }
 }

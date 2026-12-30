@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "b4fbff3e053fc553",
+      "title": "Political Analyst Juwara Urges Voters to Replace NAMs Campaigning on Milling Machines and Football Tournaments",
+      "summary": "By Makutu Manneh Lamin Juwara, a political analyst, has urged Gambian voters to replace National Assembly members seeking re-election on the strength of providing milling machines, organizing football tournaments, or facilitating infrastructure projects, arguing that such camp...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-urges-voters-to-replace-nams-campaigning-on-milling-machines-and-football-tournaments/",
+      "publishedAt": "2026-12-30T20:07:37.000Z",
+      "collectedAt": "2026-12-30T20:41:36.559Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "0d47efd42c83d945",
       "title": "Woman Seeks Help to Meet Modou Barrow After Naming Newborn Son After Football Star",
       "summary": "A young Gambian woman is appealing for help to fulfil a special wish: meeting international footballer…\nThe post Woman Seeks Help to Meet Modou Barrow After Naming Newborn Son After Football Star appeared first on What's On Gambia.",
@@ -169,7 +193,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T13:59:49.236Z",
-    "count": 7
+    "generatedAt": "2026-12-30T20:41:40.646Z",
+    "count": 8
   }
 }

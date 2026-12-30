@@ -547,78 +547,6 @@
       "status": "published"
     },
     {
-      "id": "6d10ddb23a02aea0",
-      "title": "Darboe Pays Tribute to Supporters After 30 Years, Says Their Patriotism Surpasses His Own",
-      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), paid tribute on Wednesday to those who have stood by him throughout his three decades in politics, saying their patriotism and aspirations for The Gambia surpass his own. Speak...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-pays-tribute-to-supporters-after-30-years-says-their-patriotism-surpasses-his-own/",
-      "publishedAt": "2026-12-17T18:26:01.000Z",
-      "collectedAt": "2026-12-17T18:55:38.400Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "6b95a15a64fb0d02",
-      "title": "GAMBIANS TO TRAVEL ACROSS ECOWAS COUNTRIES WITHOUT PASSPORTS FROM JANUARY 1ST",
-      "summary": "Published by: The Fatu Network Gambians holding a valid ECOWAS National Biometric Identity Card will be able to travel across all 12 ECOWAS member states without a passport from January 1st, 2027. The decision was reaffirmed by West African leaders during the 70th Ordinary Ses...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/gambians-to-travel-across-ecowas-countries-without-passports-from-january-1st/",
-      "publishedAt": "2026-12-17T11:19:16.000Z",
-      "collectedAt": "2026-12-17T12:47:23.173Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "8f88e505a6e9bbcb",
-      "title": "Trade Ministry Warns Against Unlicensed Recruitment Agency Over D85,000 Job Fees",
-      "summary": "By Makutu Manneh The Ministry of Trade, Industry, Regional Integration, and Employment has warned the public against dealing with TODÉ Recruitment Agency Company Ltd. Gambia, accusing the company of operating without a license, unlawfully demanding money from job seekers and u...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trade-ministry-warns-against-unlicensed-recruitment-agency-over-d85000-job-fees/",
-      "publishedAt": "2026-12-16T18:45:31.000Z",
-      "collectedAt": "2026-12-16T23:56:49.528Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "48c24b33d6fa9df2",
       "title": "Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party",
       "summary": "Semesters currently spending their holidays in the country are reportedly set to get an opportunity to…\nThe post Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party appeared first on What's On Gambia.",
@@ -627,7 +555,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/semesters-to-meet-home-based-girls-at-new-years-eve-pool-party/",
       "publishedAt": "2026-12-16T04:51:38.000Z",
-      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "collectedAt": "2026-12-30T20:41:35.469Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -650,7 +578,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/father-languishes-in-mile-2-prison-for-five-years-over-alleged-rpe-of-daughter-as-family-cries-foul/",
       "publishedAt": "2026-12-16T04:50:20.000Z",
-      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "collectedAt": "2026-12-30T20:41:35.469Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -673,7 +601,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/essas-pharmacy-shut-down-by-high-court-over-alleged-child-maintenance-arrears/",
       "publishedAt": "2026-12-16T04:47:53.000Z",
-      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "collectedAt": "2026-12-30T20:41:35.469Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -689,7 +617,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T13:59:49.236Z",
-    "count": 29
+    "generatedAt": "2026-12-30T20:41:40.646Z",
+    "count": 26
   }
 }

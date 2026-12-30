@@ -1,76 +1,6 @@
 {
   "items": [
     {
-      "id": "8ce5efcc19cd1f33",
-      "title": "SENEGAL INVESTIGATES 37 BILLION CFA FRANC SCANDAL OVER RURAL ELECTRICITY PROJECT",
-      "summary": "Written by: Seringe S.T. Touray Senegalese authorities have expanded investigations into the suspected misuse of 37 billion CFA francs (approximately US$60 million or D4.4 billion) intended to provide electricity to rural communities across the country. The money was paid in a...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/senegal-investigates-37-billion-cfa-franc-scandal-over-rural-electricity-project/",
-      "publishedAt": "2026-12-16T21:32:03.000Z",
-      "collectedAt": "2026-12-16T23:56:44.526Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "1d56eefd68dd4e44",
-      "title": "GDC to Contest Parliamentary and Local Government Elections Despite Alliance With NPP",
-      "summary": "By Fatou Sillah The Gambia Democratic Congress (GDC) will contest the upcoming parliamentary and local government elections despite its alliance with the governing National People’s Party (NPP), the party’s press secretary, Sheikhna Faal, has said, underscoring its intention t...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gdc-to-contest-parliamentary-and-local-government-elections-despite-alliance-with-npp/",
-      "publishedAt": "2026-12-16T21:01:50.000Z",
-      "collectedAt": "2026-12-16T23:56:49.528Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "8f88e505a6e9bbcb",
-      "title": "Trade Ministry Warns Against Unlicensed Recruitment Agency Over D85,000 Job Fees",
-      "summary": "By Makutu Manneh The Ministry of Trade, Industry, Regional Integration, and Employment has warned the public against dealing with TODÉ Recruitment Agency Company Ltd. Gambia, accusing the company of operating without a license, unlawfully demanding money from job seekers and u...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/trade-ministry-warns-against-unlicensed-recruitment-agency-over-d85000-job-fees/",
-      "publishedAt": "2026-12-16T18:45:31.000Z",
-      "collectedAt": "2026-12-16T23:56:49.528Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
       "id": "48c24b33d6fa9df2",
       "title": "Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party",
       "summary": "Semesters currently spending their holidays in the country are reportedly set to get an opportunity to…\nThe post Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party appeared first on What's On Gambia.",
@@ -79,7 +9,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/semesters-to-meet-home-based-girls-at-new-years-eve-pool-party/",
       "publishedAt": "2026-12-16T04:51:38.000Z",
-      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "collectedAt": "2026-12-30T20:41:35.469Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -102,7 +32,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/father-languishes-in-mile-2-prison-for-five-years-over-alleged-rpe-of-daughter-as-family-cries-foul/",
       "publishedAt": "2026-12-16T04:50:20.000Z",
-      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "collectedAt": "2026-12-30T20:41:35.469Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -125,7 +55,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/essas-pharmacy-shut-down-by-high-court-over-alleged-child-maintenance-arrears/",
       "publishedAt": "2026-12-16T04:47:53.000Z",
-      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "collectedAt": "2026-12-30T20:41:35.469Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -141,7 +71,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T13:59:49.236Z",
-    "count": 6
+    "generatedAt": "2026-12-30T20:41:40.646Z",
+    "count": 3
   }
 }

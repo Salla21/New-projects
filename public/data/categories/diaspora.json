@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "218d0030cb913ea8",
+      "title": "Darboe Urges Journalists to Uphold Integrity as He Receives The Standard’s Gambian of the Year Award",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the longtime leader of The Gambia’s main opposition party, warned journalists on Wednesday against trading professional integrity for fleeting online popularity or political patronage, using an award ceremony to deliver a wide-ranging defense ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-journalists-to-uphold-integrity-as-he-receives-the-standards-gambian-of-the-year-award/",
+      "publishedAt": "2026-12-30T20:41:04.000Z",
+      "collectedAt": "2026-12-30T20:41:36.559Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "35ef0c246163637c",
+      "title": "Interior Ministry Establishes Panel to Investigate Sexual Harassment Allegations Against GID Training School Commandant",
+      "summary": "By Makutu Manneh The Ministry of Interior has established a joint investigative panel to examine allegations of sexual harassment brought by Fatou Ceesay, a former Senior Assistant Immigration Control Officer, against Hatab Bojang, the commandant of the Gambia Immigration Depa...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/interior-ministry-establishes-panel-to-investigate-sexual-harassment-allegations-against-gid-training-school-commandant/",
+      "publishedAt": "2026-12-30T20:14:13.000Z",
+      "collectedAt": "2026-12-30T20:41:36.559Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "ab2bb0f1b46f032c",
       "title": "IOM and Partners Mark International Migrants Day With Coastal Cleanup in The Gambia",
       "summary": "By Seedy Jobe The International Organization for Migration (IOM) in The Gambia marked International Migrants Day on Tuesday, December 29, with a beach cleanup and environmental awareness campaign, highlighting the links between migration, climate change, and environmental cons...",
@@ -518,35 +565,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "6d10ddb23a02aea0",
-      "title": "Darboe Pays Tribute to Supporters After 30 Years, Says Their Patriotism Surpasses His Own",
-      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), paid tribute on Wednesday to those who have stood by him throughout his three decades in politics, saying their patriotism and aspirations for The Gambia surpass his own. Speak...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-pays-tribute-to-supporters-after-30-years-says-their-patriotism-surpasses-his-own/",
-      "publishedAt": "2026-12-17T18:26:01.000Z",
-      "collectedAt": "2026-12-17T18:55:38.400Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T13:59:49.236Z",
-    "count": 23
+    "generatedAt": "2026-12-30T20:41:40.646Z",
+    "count": 24
   }
 }

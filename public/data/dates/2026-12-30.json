@@ -1,6 +1,98 @@
 {
   "items": [
     {
+      "id": "218d0030cb913ea8",
+      "title": "Darboe Urges Journalists to Uphold Integrity as He Receives The Standard’s Gambian of the Year Award",
+      "summary": "By Seedy Jobe ANM Ousainu Darboe, the longtime leader of The Gambia’s main opposition party, warned journalists on Wednesday against trading professional integrity for fleeting online popularity or political patronage, using an award ceremony to deliver a wide-ranging defense ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-urges-journalists-to-uphold-integrity-as-he-receives-the-standards-gambian-of-the-year-award/",
+      "publishedAt": "2026-12-30T20:41:04.000Z",
+      "collectedAt": "2026-12-30T20:41:36.559Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "35ef0c246163637c",
+      "title": "Interior Ministry Establishes Panel to Investigate Sexual Harassment Allegations Against GID Training School Commandant",
+      "summary": "By Makutu Manneh The Ministry of Interior has established a joint investigative panel to examine allegations of sexual harassment brought by Fatou Ceesay, a former Senior Assistant Immigration Control Officer, against Hatab Bojang, the commandant of the Gambia Immigration Depa...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/interior-ministry-establishes-panel-to-investigate-sexual-harassment-allegations-against-gid-training-school-commandant/",
+      "publishedAt": "2026-12-30T20:14:13.000Z",
+      "collectedAt": "2026-12-30T20:41:36.559Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "b4fbff3e053fc553",
+      "title": "Political Analyst Juwara Urges Voters to Replace NAMs Campaigning on Milling Machines and Football Tournaments",
+      "summary": "By Makutu Manneh Lamin Juwara, a political analyst, has urged Gambian voters to replace National Assembly members seeking re-election on the strength of providing milling machines, organizing football tournaments, or facilitating infrastructure projects, arguing that such camp...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-urges-voters-to-replace-nams-campaigning-on-milling-machines-and-football-tournaments/",
+      "publishedAt": "2026-12-30T20:07:37.000Z",
+      "collectedAt": "2026-12-30T20:41:36.559Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "494c4fef5eceb2d5",
+      "title": "One Missing After Gambia Navy Rescues Migrants From Capsized Boat at Faraba Bolong",
+      "summary": "By Makutu Manneh One person remains missing after a boat carrying suspected would-be migrants capsized near Faraba Bolong in the West Coast Region, prompting a search-and-rescue operation by the Gambia Navy on December 27, 2026. In a statement, the Gambia Armed Forces (GAF) sa...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/one-missing-after-gambia-navy-rescues-migrants-from-capsized-boat-at-faraba-bolong/",
+      "publishedAt": "2026-12-30T20:03:20.000Z",
+      "collectedAt": "2026-12-30T20:41:36.559Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "5ba38da7cc840ee3",
       "title": "Before You Miss Court: A Word to Gambian Lawyers",
       "summary": "Opinion By Sarjo Barrow, Esq. On January 11, lawyers across The Gambia may have to make a hard choice. The Gambia Bar Association (GBA) says it will boycott all courts from that day if its demands are not met (Askanwi, Dec. 28, 2026). I understand why. Its constitutional suit ...",
@@ -114,7 +206,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T13:59:49.236Z",
-    "count": 5
+    "generatedAt": "2026-12-30T20:41:40.646Z",
+    "count": 9
   }
 }
