@@ -1734,81 +1734,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "e4e9737e598e9d5a",
-      "title": "Darboe Praises Si-Kunda’s Political Resilience, Urges Jarra West to Support Change in Jarra Central",
-      "summary": "By Seedy Jobe The Secretary General and leader of the United Democratic Party (UDP), ANM Ousainu Darboe, has commended the people of Si-Kunda for their longstanding loyalty to the party, urging supporters in Jarra West to extend their political mobilization efforts to neighbor...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-praises-si-kundas-political-resilience-urges-jarra-west-to-support-change-in-jarra-central/",
-      "publishedAt": "2026-12-16T17:00:53.000Z",
-      "collectedAt": "2026-12-16T23:56:49.528Z",
-      "region": "lower-river",
-      "categories": [
-        "politics",
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4c0321e2df2d22dd",
-      "title": "Sanyang Highlights Achievements, Invites Latrikunda Sabiji Residents to Assess His Record",
-      "summary": "By Seedy Jobe Yaya Menteng Sanyang, the National Assembly Member for Latrikunda Sabiji, has outlined his achievements since leaving his civil engineering career at the Organisation of Islamic Cooperation (OIC) to serve the constituency, inviting residents to assess his perform...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/sanyang-highlights-achievements-invites-latrikunda-sabiji-residents-to-assess-his-record/",
-      "publishedAt": "2026-12-16T16:48:43.000Z",
-      "collectedAt": "2026-12-16T17:00:20.898Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "184b0c91a75b2d06",
-      "title": "Gambia Police Raise Alarm Over Minors’ Involvement in Gang-Related Crime",
-      "summary": "By Makutu Manneh The Gambia Police Force (GPF) has expressed concern over the reported involvement of minors in gang-related criminal activities, urging parents and guardians to exercise greater supervision over their children, particularly at night. The warning follows the ar...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/gambia-police-raise-alarm-over-minors-involvement-in-gang-related-crime/",
-      "publishedAt": "2026-12-16T16:33:31.000Z",
-      "collectedAt": "2026-12-16T17:00:20.898Z",
-      "region": "banjul",
-      "categories": [
-        "business"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T23:22:55.367Z",
-    "count": 78
+    "generatedAt": "2026-12-30T05:54:43.811Z",
+    "count": 75
   }
 }

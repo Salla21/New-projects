@@ -503,33 +503,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "22aca8bd1926d41d",
-      "title": "ECOWAS calls for implementation of ECOMIG withdrawal following Barrow’s appeal",
-      "summary": "Published by: The Fatu Network ECOWAS leaders have called for the implementation of the exit strategy of the ECOWAS Mission in The Gambia (ECOMIG), following President Adama Barrow’s call for a “carefully coordinated, gradual, and conditions-based transition” of the mission at...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/ecowas-calls-for-implementation-of-ecomig-withdrawal-following-barrows-appeal/",
-      "publishedAt": "2026-12-16T12:35:00.000Z",
-      "collectedAt": "2026-12-16T17:00:07.908Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-29T23:22:55.367Z",
-    "count": 23
+    "generatedAt": "2026-12-30T05:54:43.811Z",
+    "count": 22
   }
 }
