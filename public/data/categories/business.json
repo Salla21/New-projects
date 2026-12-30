@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "62cae5778a46b6eb",
+      "title": "Police Hunt Young Man Over Alleged S3xual Relationship with 17-Year-Old British Girl",
+      "summary": "Police are reportedly hunting a young Gambian man whose identity has been withheld following allegations that…\nThe post Police Hunt Young Man Over Alleged S3xual Relationship with 17-Year-Old British Girl appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/police-hunt-young-man-over-alleged-s3xual-relationship-with-17-year-old-british-girl/",
+      "publishedAt": "2026-12-30T08:30:21.000Z",
+      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Gainde",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a05b8f9d16087dd0",
       "title": "Teacher and Farmer Omar Manjang Urges Young Gambians to Embrace Agriculture",
       "summary": "By Fatou Sillah Omar Manjang, a teacher and farmer, has called on young Gambians to embrace agriculture as a viable career and business opportunity, emphasizing the sector’s potential to create jobs, generate income, and strengthen the country’s food security. Speaking in an i...",
@@ -594,10 +617,79 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
+    },
+    {
+      "id": "48c24b33d6fa9df2",
+      "title": "Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party",
+      "summary": "Semesters currently spending their holidays in the country are reportedly set to get an opportunity to…\nThe post Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/semesters-to-meet-home-based-girls-at-new-years-eve-pool-party/",
+      "publishedAt": "2026-12-16T04:51:38.000Z",
+      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Lamin Saidy",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "f997a92ee61b1cea",
+      "title": "FATHER languishes in Mile 2 Prison for five years over alleged r*pe of daughter as family cries foul",
+      "summary": "A father has reportedly spent more than five years behind bars at Mile 2 Central Prison…\nThe post FATHER languishes in Mile 2 Prison for five years over alleged r*pe of daughter as family cries foul appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/father-languishes-in-mile-2-prison-for-five-years-over-alleged-rpe-of-daughter-as-family-cries-foul/",
+      "publishedAt": "2026-12-16T04:50:20.000Z",
+      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Lamin Saidy",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "0e8260861723aceb",
+      "title": "Essa’s Pharmacy Shut Down by High Court Over Alleged Child Maintenance Arrears",
+      "summary": "A prominent pharmacist, Essa Camara, was left shocked after officials from the Sheriff Division reportedly shut…\nThe post Essa’s Pharmacy Shut Down by High Court Over Alleged Child Maintenance Arrears appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/essas-pharmacy-shut-down-by-high-court-over-alleged-child-maintenance-arrears/",
+      "publishedAt": "2026-12-16T04:47:53.000Z",
+      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Eddy Jatta",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T05:54:43.811Z",
-    "count": 25
+    "generatedAt": "2026-12-30T13:59:49.236Z",
+    "count": 29
   }
 }

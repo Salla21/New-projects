@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "5ba38da7cc840ee3",
+      "title": "Before You Miss Court: A Word to Gambian Lawyers",
+      "summary": "Opinion By Sarjo Barrow, Esq. On January 11, lawyers across The Gambia may have to make a hard choice. The Gambia Bar Association (GBA) says it will boycott all courts from that day if its demands are not met (Askanwi, Dec. 28, 2026). I understand why. Its constitutional suit ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/before-you-miss-court-a-word-to-gambian-lawyers/",
+      "publishedAt": "2026-12-30T13:08:22.000Z",
+      "collectedAt": "2026-12-30T13:59:44.453Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "0d47efd42c83d945",
+      "title": "Woman Seeks Help to Meet Modou Barrow After Naming Newborn Son After Football Star",
+      "summary": "A young Gambian woman is appealing for help to fulfil a special wish: meeting international footballer…\nThe post Woman Seeks Help to Meet Modou Barrow After Naming Newborn Son After Football Star appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/woman-seeks-help-to-meet-modou-barrow-after-naming-newborn-son-after-football-star/",
+      "publishedAt": "2026-12-30T08:27:03.000Z",
+      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Lamin Saidy",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f465943ea439307b",
       "title": "Political Analyst Juwara Urges Barrow to Enforce Law and Order Without Political Bias",
       "summary": "By Makutu Manneh Lamin Juwara, a political analyst, has urged President Adama Barrow to ensure that his administration’s pledge to curb insults and lawlessness is enforced impartially, warning that selective enforcement could undermine public confidence in the government’s com...",
@@ -65,6 +112,29 @@
       "contentType": "article",
       "thumbnailUrl": null,
       "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "b23419de0914b77a",
+      "title": "GAMBIAN LAWYERS THREATEN TO BOYCOTT ALL COURTS NATIONWIDE FROM JANUARY 11",
+      "summary": "By Seringe S.T. Touray The Gambia Bar Association (GBA) has threatened to withdraw its members’ services from all courts nationwide from January 11, 2027, if its demands over the continued delay in hearing its constitutional challenge to the appointment of Chief Justice Edriss...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambian-lawyers-threaten-to-boycott-all-courts-nationwide-from-january-11/",
+      "publishedAt": "2026-12-29T13:46:08.000Z",
+      "collectedAt": "2026-12-30T13:59:44.453Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
       "language": "en",
       "isGoodNews": false,
       "isOfficialSource": false,
@@ -1315,7 +1385,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T05:54:43.811Z",
-    "count": 56
+    "generatedAt": "2026-12-30T13:59:49.236Z",
+    "count": 59
   }
 }

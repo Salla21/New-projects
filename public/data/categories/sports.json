@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "0d47efd42c83d945",
+      "title": "Woman Seeks Help to Meet Modou Barrow After Naming Newborn Son After Football Star",
+      "summary": "A young Gambian woman is appealing for help to fulfil a special wish: meeting international footballer…\nThe post Woman Seeks Help to Meet Modou Barrow After Naming Newborn Son After Football Star appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/woman-seeks-help-to-meet-modou-barrow-after-naming-newborn-son-after-football-star/",
+      "publishedAt": "2026-12-30T08:27:03.000Z",
+      "collectedAt": "2026-12-30T13:59:44.370Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Lamin Saidy",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "fb5d6e9115122c38",
       "title": "GFF Inaugurates Standing Committees, Ceesay Urges Members to Put Football Above Personal Interests",
       "summary": "By Seedy Jobe The Gambia Football Federation (GFF) on Monday inaugurated its statutory standing committees, with its president, Kemo Ceesay, calling on newly appointed members to prioritize the development of Gambian football over personal interests and institutional allegianc...",
@@ -145,7 +169,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T05:54:43.811Z",
-    "count": 6
+    "generatedAt": "2026-12-30T13:59:49.236Z",
+    "count": 7
   }
 }

@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "id": "5ba38da7cc840ee3",
+      "title": "Before You Miss Court: A Word to Gambian Lawyers",
+      "summary": "Opinion By Sarjo Barrow, Esq. On January 11, lawyers across The Gambia may have to make a hard choice. The Gambia Bar Association (GBA) says it will boycott all courts from that day if its demands are not met (Askanwi, Dec. 28, 2026). I understand why. Its constitutional suit ...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/before-you-miss-court-a-word-to-gambian-lawyers/",
+      "publishedAt": "2026-12-30T13:08:22.000Z",
+      "collectedAt": "2026-12-30T13:59:44.453Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "b23419de0914b77a",
+      "title": "GAMBIAN LAWYERS THREATEN TO BOYCOTT ALL COURTS NATIONWIDE FROM JANUARY 11",
+      "summary": "By Seringe S.T. Touray The Gambia Bar Association (GBA) has threatened to withdraw its members’ services from all courts nationwide from January 11, 2027, if its demands over the continued delay in hearing its constitutional challenge to the appointment of Chief Justice Edriss...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambian-lawyers-threaten-to-boycott-all-courts-nationwide-from-january-11/",
+      "publishedAt": "2026-12-29T13:46:08.000Z",
+      "collectedAt": "2026-12-30T13:59:44.453Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "a583f61e972dc3bd",
       "title": "SONKO REVEALS ALLEGED 200 MILLION CFA FRANC MONTHLY BRIBE OFFER, TRIGGERING INVESTIGATION",
       "summary": "Written by: Seringe S.T. Touray Senegal’s former prime minister and current National Assembly president Ousmane Sonko has disclosed that he was approached twice while in government with an offer of 200 million CFA francs a month in exchange for securing the passage of a law, a...",
@@ -506,7 +552,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T05:54:43.811Z",
-    "count": 22
+    "generatedAt": "2026-12-30T13:59:49.236Z",
+    "count": 24
   }
 }
