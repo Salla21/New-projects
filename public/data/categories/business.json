@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "bd6f626672ba12da",
+      "title": "SONKO NAMES PRESIDENT DIOMAYE’S BROTHER IN ALLEGED 200 MILLION CFA FRANC MONTHLY BRIBE OFFER",
+      "summary": "By: Seringe S.T. Touray Senegal’s former prime minister and current National Assembly president Ousmane Sonko has reportedly identified Mansour Faye, the brother of President Bassirou Diomaye Faye, as the man who allegedly offered him 200 million CFA francs a month in exchange...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/sonko-names-president-diomayes-brother-in-alleged-200-million-cfa-franc-monthly-bribe-offer/",
+      "publishedAt": "2026-12-31T10:39:31.000Z",
+      "collectedAt": "2026-12-31T12:06:13.843Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seringe S.T. Touray",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "d62934f1a1327750",
       "title": "NAFAA Leader Says Lack of Economic Opportunities Is Driving Gambians to Risk Their Lives at Sea",
       "summary": "By Fatou Sillah Ousainou Allen, the leader of the National Alliance for Accelerated Advancement, has characterized Gambians undertaking irregular migration routes to Europe—known locally as the “Backway”—as economic migrants, arguing that a scarcity of domestic opportunity and...",
@@ -579,7 +603,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/semesters-to-meet-home-based-girls-at-new-years-eve-pool-party/",
       "publishedAt": "2026-12-16T04:51:38.000Z",
-      "collectedAt": "2026-12-31T02:23:55.224Z",
+      "collectedAt": "2026-12-31T12:06:13.737Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -602,7 +626,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/father-languishes-in-mile-2-prison-for-five-years-over-alleged-rpe-of-daughter-as-family-cries-foul/",
       "publishedAt": "2026-12-16T04:50:20.000Z",
-      "collectedAt": "2026-12-31T02:23:55.224Z",
+      "collectedAt": "2026-12-31T12:06:13.737Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -625,7 +649,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/essas-pharmacy-shut-down-by-high-court-over-alleged-child-maintenance-arrears/",
       "publishedAt": "2026-12-16T04:47:53.000Z",
-      "collectedAt": "2026-12-31T02:23:55.224Z",
+      "collectedAt": "2026-12-31T12:06:13.737Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -641,7 +665,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T02:24:00.356Z",
-    "count": 27
+    "generatedAt": "2026-12-31T12:06:18.762Z",
+    "count": 28
   }
 }

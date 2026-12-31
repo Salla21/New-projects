@@ -565,34 +565,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "fb6bdcf49e643825",
-      "title": "Darboe Alleges One Individual Signed as Presiding Officer for More Than 11 Polling Stations",
-      "summary": "By Seedy Jobe Ousainu Darboe, the leader of the United Democratic Party (UDP), said on Thursday that a preliminary review of the December 5 presidential election had uncovered instances in which a single individual appeared to have signed result slips as the presiding officer ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-alleges-one-individual-signed-as-presiding-officer-for-more-than-11-polling-stations/",
-      "publishedAt": "2026-12-18T00:31:19.000Z",
-      "collectedAt": "2026-12-18T04:57:09.165Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T02:24:00.356Z",
-    "count": 25
+    "generatedAt": "2026-12-31T12:06:18.762Z",
+    "count": 24
   }
 }
