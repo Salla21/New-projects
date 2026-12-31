@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "d62934f1a1327750",
+      "title": "NAFAA Leader Says Lack of Economic Opportunities Is Driving Gambians to Risk Their Lives at Sea",
+      "summary": "By Fatou Sillah Ousainou Allen, the leader of the National Alliance for Accelerated Advancement, has characterized Gambians undertaking irregular migration routes to Europe—known locally as the “Backway”—as economic migrants, arguing that a scarcity of domestic opportunity and...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/nafaa-leader-says-lack-of-economic-opportunities-is-driving-gambians-to-risk-their-lives-at-sea/",
+      "publishedAt": "2026-12-30T20:50:56.000Z",
+      "collectedAt": "2026-12-31T02:23:56.288Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "62cae5778a46b6eb",
       "title": "Police Hunt Young Man Over Alleged S3xual Relationship with 17-Year-Old British Girl",
       "summary": "Police are reportedly hunting a young Gambian man whose identity has been withheld following allegations that…\nThe post Police Hunt Young Man Over Alleged S3xual Relationship with 17-Year-Old British Girl appeared first on What's On Gambia.",
@@ -555,7 +579,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/semesters-to-meet-home-based-girls-at-new-years-eve-pool-party/",
       "publishedAt": "2026-12-16T04:51:38.000Z",
-      "collectedAt": "2026-12-30T20:41:35.469Z",
+      "collectedAt": "2026-12-31T02:23:55.224Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -578,7 +602,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/father-languishes-in-mile-2-prison-for-five-years-over-alleged-rpe-of-daughter-as-family-cries-foul/",
       "publishedAt": "2026-12-16T04:50:20.000Z",
-      "collectedAt": "2026-12-30T20:41:35.469Z",
+      "collectedAt": "2026-12-31T02:23:55.224Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -601,7 +625,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/essas-pharmacy-shut-down-by-high-court-over-alleged-child-maintenance-arrears/",
       "publishedAt": "2026-12-16T04:47:53.000Z",
-      "collectedAt": "2026-12-30T20:41:35.469Z",
+      "collectedAt": "2026-12-31T02:23:55.224Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -617,7 +641,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T20:41:40.646Z",
-    "count": 26
+    "generatedAt": "2026-12-31T02:24:00.356Z",
+    "count": 27
   }
 }

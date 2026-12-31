@@ -459,33 +459,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "1cc917fbbf013edc",
-      "title": "GFC alleges widespread election irregularities, vote alteration",
-      "summary": "By Dawda Baldeh ​The Gambia First Coalition (GFC), led by the United Democratic Party (UDP), has alleged widespread irregularities in the December 5 presidential election, citing altered result forms covering more than 151,000 votes, voter inducement and disenfranchisement. Ad...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/gfc-alleges-widespread-election-irregularities-vote-alteration/",
-      "publishedAt": "2026-12-17T21:04:27.000Z",
-      "collectedAt": "2026-12-17T23:30:18.359Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T20:41:40.646Z",
-    "count": 21
+    "generatedAt": "2026-12-31T02:24:00.356Z",
+    "count": 20
   }
 }

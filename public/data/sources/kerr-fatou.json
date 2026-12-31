@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "f46a83b6bbb85a43",
+      "title": "‘No One More Deserving’: Sheriff Bojang Explains Darboe’s Gambian of the Year Award",
+      "summary": "By Seedy Jobe In a ceremony marked by reflection on journalistic tradition and political history, The Standard newspaper on Tuesday honored two of The Gambia’s most prominent public figures—the veteran opposition leader Ousainu Darboe and the businessman and philanthropist Sal...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/no-one-more-deserving-sheriff-bojang-explains-darboes-gambian-of-the-year-award/",
+      "publishedAt": "2026-12-30T21:12:17.000Z",
+      "collectedAt": "2026-12-31T02:23:56.288Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "d62934f1a1327750",
+      "title": "NAFAA Leader Says Lack of Economic Opportunities Is Driving Gambians to Risk Their Lives at Sea",
+      "summary": "By Fatou Sillah Ousainou Allen, the leader of the National Alliance for Accelerated Advancement, has characterized Gambians undertaking irregular migration routes to Europe—known locally as the “Backway”—as economic migrants, arguing that a scarcity of domestic opportunity and...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/nafaa-leader-says-lack-of-economic-opportunities-is-driving-gambians-to-risk-their-lives-at-sea/",
+      "publishedAt": "2026-12-30T20:50:56.000Z",
+      "collectedAt": "2026-12-31T02:23:56.288Z",
+      "region": "banjul",
+      "categories": [
+        "business",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "218d0030cb913ea8",
       "title": "Darboe Urges Journalists to Uphold Integrity as He Receives The Standard’s Gambian of the Year Award",
       "summary": "By Seedy Jobe ANM Ousainu Darboe, the longtime leader of The Gambia’s main opposition party, warned journalists on Wednesday against trading professional integrity for fleeting online popularity or political patronage, using an award ceremony to deliver a wide-ranging defense ...",
@@ -1684,80 +1732,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "d715ed3cd28d8224",
-      "title": "UNITE’s Abdoulie Bojang Says Some Voters Admire UDP but Fear Entrusting It With Power",
-      "summary": "By Fatou Sillah Abdoulie Bojang, a senior member of the UNITE Party, said some Gambian voters sympathize with the United Democratic Party (UDP) but remain reluctant to entrust it with political power, citing concerns about how the party would exercise authority if elected. Ref...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/unites-abdoulie-bojang-says-some-voters-admire-udp-but-fear-entrusting-it-with-power/",
-      "publishedAt": "2026-12-17T19:10:17.000Z",
-      "collectedAt": "2026-12-17T23:30:38.356Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4ad52f175cd8c6fb",
-      "title": "Darboe Seeks National Assembly Majority to Check Barrow’s Power, Questions Kanyi’s Arrest",
-      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), has outlined a strategy to secure a parliamentary majority in the upcoming National Assembly elections, saying the party intends to position itself as a political force that Pr...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-seeks-national-assembly-majority-to-check-barrows-power-questions-kanyis-arrest/",
-      "publishedAt": "2026-12-17T19:02:39.000Z",
-      "collectedAt": "2026-12-17T23:30:38.356Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "38f961560ccb108b",
-      "title": "NHRC Chair Urges Firm Action Against Hate Speech Following Presidential Election",
-      "summary": "By Fatou Sillah Emmanuel Daniel Joof, chairman of the National Human Rights Commission (NHRC), has called on the government and political leaders to take a firm stand against hate speech and inflammatory rhetoric following The Gambia’s 2026 presidential election, urging greate...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/nhrc-chair-urges-firm-action-against-hate-speech-following-presidential-election/",
-      "publishedAt": "2026-12-17T18:55:12.000Z",
-      "collectedAt": "2026-12-17T18:55:38.400Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-30T20:41:40.646Z",
-    "count": 76
+    "generatedAt": "2026-12-31T02:24:00.356Z",
+    "count": 75
   }
 }
