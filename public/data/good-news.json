@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "effc45ee00c5ca34",
+      "title": "Gambia Adopts International Financial Reporting Standards, Sets 2029 Deadline for Compliance",
+      "summary": "By Mama A. Touray The Gambia has adopted international financial reporting and auditing standards in a move aimed at improving financial transparency, strengthening accountability and boosting investor confidence, with mandatory implementation set to begin in January 2029. The...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambia-adopts-international-financial-reporting-standards-sets-2029-deadline-for-compliance/",
+      "publishedAt": "2026-12-31T14:10:03.000Z",
+      "collectedAt": "2026-12-31T20:52:17.087Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "f46a83b6bbb85a43",
       "title": "‘No One More Deserving’: Sheriff Bojang Explains Darboe’s Gambian of the Year Award",
       "summary": "By Seedy Jobe In a ceremony marked by reflection on journalistic tradition and political history, The Standard newspaper on Tuesday honored two of The Gambia’s most prominent public figures—the veteran opposition leader Ousainu Darboe and the businessman and philanthropist Sal...",
@@ -490,7 +513,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T12:06:18.762Z",
-    "count": 21
+    "generatedAt": "2026-12-31T20:52:21.900Z",
+    "count": 22
   }
 }

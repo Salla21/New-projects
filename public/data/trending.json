@@ -1,6 +1,100 @@
 {
   "items": [
     {
+      "id": "02da90d7efedff3e",
+      "title": "Gitteh Says Comium-Sonatel Deal Is Illegal, Must Be Reversed",
+      "summary": "By Seedy Jobe Ahmad Gitteh, special adviser to the minister of communications and digital economy, said on Thursday that the reported sale of a stake in Comium to Senegalese telecommunications giant Sonatel was illegal, arguing that the transaction lacked the requisite ministe...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gitteh-says-comium-sonatel-deal-is-illegal-must-be-reversed/",
+      "publishedAt": "2026-12-31T20:48:32.000Z",
+      "collectedAt": "2026-12-31T20:52:17.853Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "cad1000bf4a72e5b",
+      "title": "Transport Union Vows to Resist Senegambia Bridge Toll Hike, Demands Government Justification",
+      "summary": "By Makutu Manneh The General Transport Union (GTU) has vowed to resist a proposed increase in toll charges at the Senegambia Bridge until the government provides a clear justification for the higher rates and adequately addresses the union’s concerns. The decision was reached ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/transport-union-vows-to-resist-senegambia-bridge-toll-hike-demands-government-justification/",
+      "publishedAt": "2026-12-31T20:40:35.000Z",
+      "collectedAt": "2026-12-31T20:52:17.853Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "162d710f345b65a6",
+      "title": "‘We Are More Than Ready for Them’: Police Warn Oryx Gang Ahead of New Year Celebrations",
+      "summary": "By Seedy Jobe The Gambia Police Force has issued a stern warning to the so-called Oryx Gang following reported threats to disrupt New Year celebrations, assuring the public that security measures have been strengthened nationwide to ensure a peaceful festive period. Speaking o...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/we-are-more-than-ready-for-them-police-warn-oryx-gang-ahead-of-new-year-celebrations/",
+      "publishedAt": "2026-12-31T19:21:24.000Z",
+      "collectedAt": "2026-12-31T20:52:17.853Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "effc45ee00c5ca34",
+      "title": "Gambia Adopts International Financial Reporting Standards, Sets 2029 Deadline for Compliance",
+      "summary": "By Mama A. Touray The Gambia has adopted international financial reporting and auditing standards in a move aimed at improving financial transparency, strengthening accountability and boosting investor confidence, with mandatory implementation set to begin in January 2029. The...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambia-adopts-international-financial-reporting-standards-sets-2029-deadline-for-compliance/",
+      "publishedAt": "2026-12-31T14:10:03.000Z",
+      "collectedAt": "2026-12-31T20:52:17.087Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4ccceb15622252c9",
       "title": "Turo Darboe Donates D301,500 to Christian Council in Show of Religious Unity",
       "summary": "By Dawda Baldeh Gambian philanthropist Modou Turo Darboe has donated cash and food items worth D301,500 to the Christian Council, in a gesture praised as a demonstration of religious tolerance and national unity. Darboe, Chief Executive Officer of the Vision Development Founda...",
@@ -135,149 +229,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "d62934f1a1327750",
-      "title": "NAFAA Leader Says Lack of Economic Opportunities Is Driving Gambians to Risk Their Lives at Sea",
-      "summary": "By Fatou Sillah Ousainou Allen, the leader of the National Alliance for Accelerated Advancement, has characterized Gambians undertaking irregular migration routes to Europe—known locally as the “Backway”—as economic migrants, arguing that a scarcity of domestic opportunity and...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/nafaa-leader-says-lack-of-economic-opportunities-is-driving-gambians-to-risk-their-lives-at-sea/",
-      "publishedAt": "2026-12-30T20:50:56.000Z",
-      "collectedAt": "2026-12-31T02:23:56.288Z",
-      "region": "banjul",
-      "categories": [
-        "business",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "218d0030cb913ea8",
-      "title": "Darboe Urges Journalists to Uphold Integrity as He Receives The Standard’s Gambian of the Year Award",
-      "summary": "By Seedy Jobe ANM Ousainu Darboe, the longtime leader of The Gambia’s main opposition party, warned journalists on Wednesday against trading professional integrity for fleeting online popularity or political patronage, using an award ceremony to deliver a wide-ranging defense ...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-urges-journalists-to-uphold-integrity-as-he-receives-the-standards-gambian-of-the-year-award/",
-      "publishedAt": "2026-12-30T20:41:04.000Z",
-      "collectedAt": "2026-12-30T20:41:36.559Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "35ef0c246163637c",
-      "title": "Interior Ministry Establishes Panel to Investigate Sexual Harassment Allegations Against GID Training School Commandant",
-      "summary": "By Makutu Manneh The Ministry of Interior has established a joint investigative panel to examine allegations of sexual harassment brought by Fatou Ceesay, a former Senior Assistant Immigration Control Officer, against Hatab Bojang, the commandant of the Gambia Immigration Depa...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/interior-ministry-establishes-panel-to-investigate-sexual-harassment-allegations-against-gid-training-school-commandant/",
-      "publishedAt": "2026-12-30T20:14:13.000Z",
-      "collectedAt": "2026-12-30T20:41:36.559Z",
-      "region": "banjul",
-      "categories": [
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "b4fbff3e053fc553",
-      "title": "Political Analyst Juwara Urges Voters to Replace NAMs Campaigning on Milling Machines and Football Tournaments",
-      "summary": "By Makutu Manneh Lamin Juwara, a political analyst, has urged Gambian voters to replace National Assembly members seeking re-election on the strength of providing milling machines, organizing football tournaments, or facilitating infrastructure projects, arguing that such camp...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/political-analyst-juwara-urges-voters-to-replace-nams-campaigning-on-milling-machines-and-football-tournaments/",
-      "publishedAt": "2026-12-30T20:07:37.000Z",
-      "collectedAt": "2026-12-30T20:41:36.559Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "sports"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "494c4fef5eceb2d5",
-      "title": "One Missing After Gambia Navy Rescues Migrants From Capsized Boat at Faraba Bolong",
-      "summary": "By Makutu Manneh One person remains missing after a boat carrying suspected would-be migrants capsized near Faraba Bolong in the West Coast Region, prompting a search-and-rescue operation by the Gambia Navy on December 27, 2026. In a statement, the Gambia Armed Forces (GAF) sa...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/one-missing-after-gambia-navy-rescues-migrants-from-capsized-boat-at-faraba-bolong/",
-      "publishedAt": "2026-12-30T20:03:20.000Z",
-      "collectedAt": "2026-12-30T20:41:36.559Z",
-      "region": "banjul",
-      "categories": [],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Makutu Manneh",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "5ba38da7cc840ee3",
-      "title": "Before You Miss Court: A Word to Gambian Lawyers",
-      "summary": "Opinion By Sarjo Barrow, Esq. On January 11, lawyers across The Gambia may have to make a hard choice. The Gambia Bar Association (GBA) says it will boycott all courts from that day if its demands are not met (Askanwi, Dec. 28, 2026). I understand why. Its constitutional suit ...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/before-you-miss-court-a-word-to-gambian-lawyers/",
-      "publishedAt": "2026-12-30T13:08:22.000Z",
-      "collectedAt": "2026-12-30T13:59:44.453Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T12:06:18.762Z",
-    "count": 12
+    "generatedAt": "2026-12-31T20:52:21.900Z",
+    "count": 10
   }
 }

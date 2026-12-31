@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "02da90d7efedff3e",
+      "title": "Gitteh Says Comium-Sonatel Deal Is Illegal, Must Be Reversed",
+      "summary": "By Seedy Jobe Ahmad Gitteh, special adviser to the minister of communications and digital economy, said on Thursday that the reported sale of a stake in Comium to Senegalese telecommunications giant Sonatel was illegal, arguing that the transaction lacked the requisite ministe...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gitteh-says-comium-sonatel-deal-is-illegal-must-be-reversed/",
+      "publishedAt": "2026-12-31T20:48:32.000Z",
+      "collectedAt": "2026-12-31T20:52:17.853Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "17ae792ca5ddef77",
       "title": "APRC’s Badjan Predicts UDP Will Lose Most of Its Parliamentary Seats in April Elections",
       "summary": "By Makutu Manneh Abdou Badjan of the Alliance for Patriotic Reorientation and Construction (APRC) has predicted that the United Democratic Party (UDP) will lose most of its parliamentary seats in the upcoming April elections, citing what he described as the party’s reluctance ...",
@@ -197,7 +222,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T12:06:18.762Z",
-    "count": 8
+    "generatedAt": "2026-12-31T20:52:21.900Z",
+    "count": 9
   }
 }

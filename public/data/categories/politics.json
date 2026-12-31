@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "02da90d7efedff3e",
+      "title": "Gitteh Says Comium-Sonatel Deal Is Illegal, Must Be Reversed",
+      "summary": "By Seedy Jobe Ahmad Gitteh, special adviser to the minister of communications and digital economy, said on Thursday that the reported sale of a stake in Comium to Senegalese telecommunications giant Sonatel was illegal, arguing that the transaction lacked the requisite ministe...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gitteh-says-comium-sonatel-deal-is-illegal-must-be-reversed/",
+      "publishedAt": "2026-12-31T20:48:32.000Z",
+      "collectedAt": "2026-12-31T20:52:17.853Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business",
+        "technology"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4ccceb15622252c9",
       "title": "Turo Darboe Donates D301,500 to Christian Council in Show of Religious Unity",
       "summary": "By Dawda Baldeh Gambian philanthropist Modou Turo Darboe has donated cash and food items worth D301,500 to the Christian Council, in a gesture praised as a demonstration of religious tolerance and national unity. Darboe, Chief Executive Officer of the Vision Development Founda...",
@@ -1173,126 +1198,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "0dd7bb20d6eef8ca",
-      "title": "Foni Jarrol Lawmaker Says No To Alliance Contested Presidential Election With Less Than D600,000",
-      "summary": "By Fatou Sillah Kebba Toumanding Sanneh, the National Assembly member for Foni Jarrol and a senior figure in the No To Alliance Movement, said the movement contested the 2026 presidential election with less than D600,000 in its campaign account, relying largely on grassroots c...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/foni-jarrol-lawmaker-says-no-to-alliance-contested-presidential-election-with-less-than-d600000/",
-      "publishedAt": "2026-12-18T18:22:17.000Z",
-      "collectedAt": "2026-12-18T18:45:33.619Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "1fd130489a4f141e",
-      "title": "Ndegen Jobe Calls for an Inclusive Government That Reflects Gambia’s Demographic Realities",
-      "summary": "By Seedy Jobe Ndegen Jobe, executive director of the Centre for Inclusive Security Government, has called on President Adama Barrow to form a government that reflects the demographic realities of The Gambia, arguing that meaningful inclusion must go beyond symbolic appointment...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/ndegen-jobe-calls-for-an-inclusive-government-that-reflects-gambias-demographic-realities/",
-      "publishedAt": "2026-12-18T17:39:00.000Z",
-      "collectedAt": "2026-12-18T18:45:33.619Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "c9e46735dd48923c",
-      "title": "Keita Urges Barrow to Appoint More Women to Cabinet, Says Competence Must Guide Selections",
-      "summary": "By Seedy Jobe Isatou Keita, president of the Gambia Press Union (GPU), has called on President Adama Barrow to appoint more women to his next cabinet, arguing that efforts to achieve gender balance in government must be rooted in recognition of women’s qualifications, competen...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/keita-urges-barrow-to-appoint-more-women-to-cabinet-says-competence-must-guide-selections/",
-      "publishedAt": "2026-12-18T15:32:51.000Z",
-      "collectedAt": "2026-12-18T18:45:33.619Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "9db46657e8da4f37",
-      "title": "Can WHO be fixed? The candidate offering deadlines instead of promises",
-      "summary": "By Hadram Hydara Most candidates seeking to lead the World Health Organization offer a vision. Dr Gevorg Tamamyan is offering deadlines. In a field dominated by former ministers, senior diplomats and WHO veterans, Botswana’s nominee has built his campaign around an unusually s...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/can-who-be-fixed-the-candidate-offering-deadlines-instead-of-promises/",
-      "publishedAt": "2026-12-18T12:21:45.000Z",
-      "collectedAt": "2026-12-18T12:26:02.876Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "3fc9245b88e6b2d1",
-      "title": "Beyond the Journey: IGDMM Calls for Human-Centered Migration Governance on International Migrants’ Day",
-      "summary": "PRESS RELEASE On International Migrants’ Day 2026, marked under the global theme “Beyond the Journey,” the Institute for Governance, Development, Migration & Mobilities (IGDMM) is calling on governments, development partners, and communities to look past border statistics and ...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/beyond-the-journey-igdmm-calls-for-human-centered-migration-governance-on-international-migrants-day/",
-      "publishedAt": "2026-12-18T10:58:00.000Z",
-      "collectedAt": "2026-12-18T12:26:02.876Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T12:06:18.762Z",
-    "count": 55
+    "generatedAt": "2026-12-31T20:52:21.900Z",
+    "count": 51
   }
 }

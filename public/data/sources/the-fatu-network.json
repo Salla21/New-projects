@@ -1,6 +1,29 @@
 {
   "items": [
     {
+      "id": "effc45ee00c5ca34",
+      "title": "Gambia Adopts International Financial Reporting Standards, Sets 2029 Deadline for Compliance",
+      "summary": "By Mama A. Touray The Gambia has adopted international financial reporting and auditing standards in a move aimed at improving financial transparency, strengthening accountability and boosting investor confidence, with mandatory implementation set to begin in January 2029. The...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/gambia-adopts-international-financial-reporting-standards-sets-2029-deadline-for-compliance/",
+      "publishedAt": "2026-12-31T14:10:03.000Z",
+      "collectedAt": "2026-12-31T20:52:17.087Z",
+      "region": "banjul",
+      "categories": [
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": true,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "4ccceb15622252c9",
       "title": "Turo Darboe Donates D301,500 to Christian Council in Show of Religious Unity",
       "summary": "By Dawda Baldeh Gambian philanthropist Modou Turo Darboe has donated cash and food items worth D301,500 to the Christian Council, in a gesture praised as a demonstration of religious tolerance and national unity. Darboe, Chief Executive Officer of the Vision Development Founda...",
@@ -524,57 +547,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "9db46657e8da4f37",
-      "title": "Can WHO be fixed? The candidate offering deadlines instead of promises",
-      "summary": "By Hadram Hydara Most candidates seeking to lead the World Health Organization offer a vision. Dr Gevorg Tamamyan is offering deadlines. In a field dominated by former ministers, senior diplomats and WHO veterans, Botswana’s nominee has built his campaign around an unusually s...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/can-who-be-fixed-the-candidate-offering-deadlines-instead-of-promises/",
-      "publishedAt": "2026-12-18T12:21:45.000Z",
-      "collectedAt": "2026-12-18T12:26:02.876Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "3fc9245b88e6b2d1",
-      "title": "Beyond the Journey: IGDMM Calls for Human-Centered Migration Governance on International Migrants’ Day",
-      "summary": "PRESS RELEASE On International Migrants’ Day 2026, marked under the global theme “Beyond the Journey,” the Institute for Governance, Development, Migration & Mobilities (IGDMM) is calling on governments, development partners, and communities to look past border statistics and ...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/beyond-the-journey-igdmm-calls-for-human-centered-migration-governance-on-international-migrants-day/",
-      "publishedAt": "2026-12-18T10:58:00.000Z",
-      "collectedAt": "2026-12-18T12:26:02.876Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T12:06:18.762Z",
-    "count": 25
+    "generatedAt": "2026-12-31T20:52:21.900Z",
+    "count": 24
   }
 }
