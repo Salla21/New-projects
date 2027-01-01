@@ -1640,79 +1640,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "a1a618a50c22a8d2",
-      "title": "Serrekunda West Lawmaker Says National Assembly Members Face No Term Limits",
-      "summary": "By Seedy Jobe Madi Ceesay, the National Assembly member for Serrekunda West, has said that Gambian lawmakers, like the president, are not subject to term limits and can remain in office for as long as they retain the confidence of voters. Speaking in an interview with SM Media...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/serrekunda-west-lawmaker-says-national-assembly-members-face-no-term-limits/",
-      "publishedAt": "2026-12-19T23:48:59.000Z",
-      "collectedAt": "2026-12-20T00:40:42.968Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "4f78ba2dc292f975",
-      "title": "UNITE’s Deputy Leader Urges Parties to Prioritize Competence in Parliamentary Elections",
-      "summary": "By Seedy Jobe Neneh Freda Gomez, UNITE’s deputy party leader for governance and public policy, has called on political parties to prioritize competence and a demonstrated commitment to public service when selecting candidates for the upcoming National Assembly elections. Speak...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/unites-deputy-leader-urges-parties-to-prioritize-competence-in-parliamentary-elections/",
-      "publishedAt": "2026-12-19T23:46:13.000Z",
-      "collectedAt": "2026-12-20T00:40:42.968Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "5727dbcaeccd3f2b",
-      "title": "UDP Youth President Urges Opposition to Look Beyond Presidency, Focus on Parliamentary Elections",
-      "summary": "By Seedy Jobe Hagi Suwaneh, the national youth president of the United Democratic Party (UDP), has urged opposition parties to look beyond the presidency and focus on securing a stronger presence in the National Assembly, arguing that effective governance extends beyond contro...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/udp-youth-president-urges-opposition-to-look-beyond-presidency-focus-on-parliamentary-elections/",
-      "publishedAt": "2026-12-19T23:41:21.000Z",
-      "collectedAt": "2026-12-20T00:40:42.968Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seedy Jobe",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2027-01-01T02:35:50.387Z",
-    "count": 74
+    "generatedAt": "2027-01-01T12:29:58.920Z",
+    "count": 71
   }
 }
