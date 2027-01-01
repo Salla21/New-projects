@@ -207,34 +207,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "8278af1e88dea6a3",
-      "title": "Lamin Manneh Says Some UDP Members Believe Party Did Not Lose 2026 Presidential Election",
-      "summary": "By Fatou Sillah Lamin Manneh, the United Democratic Party’s deputy senior administrative secretary for external affairs, said that some members of the party remain unconvinced that it lost the 2026 presidential election, despite its leader, Ousainou Darboe, conceding defeat. S...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/lamin-manneh-says-some-udp-members-believe-party-did-not-lose-2026-presidential-election/",
-      "publishedAt": "2026-12-19T23:50:43.000Z",
-      "collectedAt": "2026-12-20T00:40:42.968Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2027-01-01T12:29:58.920Z",
-    "count": 10
+    "generatedAt": "2027-01-01T21:15:18.994Z",
+    "count": 9
   }
 }

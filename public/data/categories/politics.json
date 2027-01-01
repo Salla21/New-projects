@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "8d1b07f1ea81a922",
+      "title": "Ebrima Dibba Says UNITE Will Contest All Future Elections, Dismisses Doubts Over Party’s Future",
+      "summary": "By Fatou Sillah Ebrima Dibba, the national president of UNITE Party, has reaffirmed the party’s commitment to remaining an active force in Gambian politics, saying it will contest all future elections and was not established solely to participate in the 2026 presidential race....",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/ebrima-dibba-says-unite-will-contest-all-future-elections-dismisses-doubts-over-partys-future/",
+      "publishedAt": "2027-01-01T19:54:11.000Z",
+      "collectedAt": "2027-01-01T21:15:14.916Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "4b7030b6c2ae2c02",
+      "title": "Madi MK Ceesay Rules Out Third Term, Announces Return to Journalism",
+      "summary": "By Fatou Sillah Madi MK Ceesay, the National Assembly member for Serekunda West, has announced that he will not seek re-election in the 2027 parliamentary elections, bringing an end to a decade of legislative service and reaffirming a commitment he made following his re-electi...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/madi-mk-ceesay-rules-out-third-term-announces-return-to-journalism/",
+      "publishedAt": "2027-01-01T17:02:17.000Z",
+      "collectedAt": "2027-01-01T21:15:14.916Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "cae8bbd289e8c48e",
+      "title": "GRA Chief Urges Greater Tax Compliance in 2027, Calls for Reduced Reliance on Foreign Aid",
+      "summary": "By Fatou Sillah The Commissioner General of the Gambia Revenue Authority (GRA), Yankuba Darboe, has called on taxpayers and businesses operating in The Gambia to strengthen their tax compliance in 2027, emphasizing the importance of domestic revenue mobilization in financing n...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/gra-chief-urges-greater-tax-compliance-in-2027-calls-for-reduced-reliance-on-foreign-aid/",
+      "publishedAt": "2027-01-01T16:56:12.000Z",
+      "collectedAt": "2027-01-01T21:15:14.916Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "e11140f2c8d7537e",
       "title": "Who Gets to Retire With Dignity? The Gambia’s Unequal Pension System",
       "summary": "OPINION By Sarjo Barrow, Esq. Before voting on April 10, 2027, ask the candidates a question that concerns every working family: What will I receive when I retire, and what will you? The presidential election is behind us. We campaigned, traveled, argued, and sometimes fell ou...",
@@ -1104,34 +1174,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "8278af1e88dea6a3",
-      "title": "Lamin Manneh Says Some UDP Members Believe Party Did Not Lose 2026 Presidential Election",
-      "summary": "By Fatou Sillah Lamin Manneh, the United Democratic Party’s deputy senior administrative secretary for external affairs, said that some members of the party remain unconvinced that it lost the 2026 presidential election, despite its leader, Ousainou Darboe, conceding defeat. S...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/lamin-manneh-says-some-udp-members-believe-party-did-not-lose-2026-presidential-election/",
-      "publishedAt": "2026-12-19T23:50:43.000Z",
-      "collectedAt": "2026-12-20T00:40:42.968Z",
-      "region": "west-coast",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2027-01-01T12:29:58.920Z",
-    "count": 48
+    "generatedAt": "2027-01-01T21:15:18.994Z",
+    "count": 50
   }
 }
