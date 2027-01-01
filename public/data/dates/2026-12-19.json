@@ -115,34 +115,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "45ee7bb74e694b06",
-      "title": "Darboe Denies Bensouda Influenced His Decision to Concede Election Defeat",
-      "summary": "By Fatou Sillah Ousainou Darboe, leader of the United Democratic Party, has dismissed suggestions that Talib Ahmed Bensouda influenced his decision to concede defeat in The Gambia’s 2026 presidential election, saying he reached the decision independently after reviewing the re...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-denies-bensouda-influenced-his-decision-to-concede-election-defeat/",
-      "publishedAt": "2026-12-19T23:28:32.000Z",
-      "collectedAt": "2026-12-20T00:40:42.968Z",
-      "region": "banjul",
-      "categories": [
-        "politics",
-        "diaspora"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Fatou Sillah",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T20:52:21.900Z",
-    "count": 6
+    "generatedAt": "2027-01-01T02:35:50.387Z",
+    "count": 5
   }
 }

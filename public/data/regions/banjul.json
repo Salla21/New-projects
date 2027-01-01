@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "e5a82b6f67649957",
+      "title": "Barrow Thanks Gambians for Third-Term Mandate, Calls for National Unity in New Year Address",
+      "summary": "By Makutu Manneh President Adama Barrow expressed gratitude to Gambians for electing him to a third term, using his New Year’s address to call for national reconciliation and unity while pledging to build on his administration’s development agenda over the next five years. In ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/barrow-thanks-gambians-for-third-term-mandate-calls-for-national-unity-in-new-year-address/",
+      "publishedAt": "2026-12-31T22:46:32.000Z",
+      "collectedAt": "2027-01-01T02:35:46.278Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "a1b8df927f4eed7e",
+      "title": "Darboe Favors Barrow Over Jammeh but Accuses Him of Abandoning 2016 Reform Promises",
+      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), has said he would choose President Adama Barrow over former President Yahya Jammeh, despite his sharp criticism of the current administration and its failure to deliver on the ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-favors-barrow-over-jammeh-but-accuses-him-of-abandoning-2016-reform-promises/",
+      "publishedAt": "2026-12-31T20:59:39.000Z",
+      "collectedAt": "2027-01-01T02:35:46.278Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "b56e828a4b8dad49",
+      "title": "Disability Advocate Muktarr Touray Calls for Greater Political Inclusion and Representation",
+      "summary": "By Fatou Sillah Muktarr Touray, a teacher and disability rights advocate, has called on political parties in The Gambia to give persons with disabilities greater representation in their leadership structures and decision-making bodies, criticizing what he described as symbolic...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/disability-advocate-muktarr-touray-calls-for-greater-political-inclusion-and-representation/",
+      "publishedAt": "2026-12-31T20:53:11.000Z",
+      "collectedAt": "2027-01-01T02:35:46.278Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "02da90d7efedff3e",
       "title": "Gitteh Says Comium-Sonatel Deal Is Illegal, Must Be Reversed",
       "summary": "By Seedy Jobe Ahmad Gitteh, special adviser to the minister of communications and digital economy, said on Thursday that the reported sale of a stake in Comium to Senegalese telecommunications giant Sonatel was illegal, arguing that the transaction lacked the requisite ministe...",
@@ -1972,23 +2042,22 @@
       "status": "published"
     },
     {
-      "id": "45ee7bb74e694b06",
-      "title": "Darboe Denies Bensouda Influenced His Decision to Concede Election Defeat",
-      "summary": "By Fatou Sillah Ousainou Darboe, leader of the United Democratic Party, has dismissed suggestions that Talib Ahmed Bensouda influenced his decision to concede defeat in The Gambia’s 2026 presidential election, saying he reached the decision independently after reviewing the re...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-denies-bensouda-influenced-his-decision-to-concede-election-defeat/",
-      "publishedAt": "2026-12-19T23:28:32.000Z",
-      "collectedAt": "2026-12-20T00:40:42.968Z",
+      "id": "48c24b33d6fa9df2",
+      "title": "Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party",
+      "summary": "Semesters currently spending their holidays in the country are reportedly set to get an opportunity to…\nThe post Semesters to Meet Home-Based Girls at New Year’s Eve Pool Party appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/semesters-to-meet-home-based-girls-at-new-years-eve-pool-party/",
+      "publishedAt": "2026-12-16T04:51:38.000Z",
+      "collectedAt": "2027-01-01T02:35:44.379Z",
       "region": "banjul",
       "categories": [
-        "politics",
-        "diaspora"
+        "business"
       ],
       "contentType": "article",
       "thumbnailUrl": null,
-      "author": "Fatou Sillah",
+      "author": "Lamin Saidy",
       "language": "en",
       "isGoodNews": false,
       "isOfficialSource": false,
@@ -1996,47 +2065,22 @@
       "status": "published"
     },
     {
-      "id": "23612e0b1cca2f05",
-      "title": "GID: AUDIT RECORDS TRAINING FOR GAMBIAN IMMIGRATION OFFICERS ON SECURIPORT SYSTEM",
-      "summary": "Gambian immigration officers had received training to operate Securiport’s passenger processing system at Banjul International Airport, according to the National Audit Office, which examined both day to day operations and the technical skills required to maintain the equipment...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/audit-records-training-for-gambian-immigration-officers-on-securiport-system/",
-      "publishedAt": "2026-12-18T20:18:26.000Z",
-      "collectedAt": "2026-12-18T23:31:52.207Z",
+      "id": "f997a92ee61b1cea",
+      "title": "FATHER languishes in Mile 2 Prison for five years over alleged r*pe of daughter as family cries foul",
+      "summary": "A father has reportedly spent more than five years behind bars at Mile 2 Central Prison…\nThe post FATHER languishes in Mile 2 Prison for five years over alleged r*pe of daughter as family cries foul appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/father-languishes-in-mile-2-prison-for-five-years-over-alleged-rpe-of-daughter-as-family-cries-foul/",
+      "publishedAt": "2026-12-16T04:50:20.000Z",
+      "collectedAt": "2027-01-01T02:35:44.379Z",
       "region": "banjul",
       "categories": [
-        "business",
-        "technology",
-        "diaspora"
+        "business"
       ],
       "contentType": "article",
       "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
-      "language": "en",
-      "isGoodNews": true,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
-    },
-    {
-      "id": "7150f111a5b682a7",
-      "title": "GAMBIAN POWERLIFTER ABDOU BARROW WINS GOLD IN FRANCE AFTER OVERCOMING FINANCIAL HURDLES",
-      "summary": "Written by: Seringe S.T. Touray Gambian powerlifter Abdou Barrow won gold in the 125kg weight category at the 2026 GPF/GPA Raw Powerlifting World Cup in Annecy, France, overcoming financial difficulties to represent The Gambia on the international stage. According to the Natio...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/gambian-powerlifter-abdou-barrow-wins-gold-in-france-after-overcoming-financial-hurdles/",
-      "publishedAt": "2026-12-18T20:17:21.000Z",
-      "collectedAt": "2026-12-18T23:31:52.207Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Seringe S.T. Touray",
+      "author": "Lamin Saidy",
       "language": "en",
       "isGoodNews": false,
       "isOfficialSource": false,
@@ -2044,23 +2088,22 @@
       "status": "published"
     },
     {
-      "id": "63d756e13a5f4a31",
-      "title": "Darboe Urges Gambians to Give Opposition Parliamentary Majority to Advance Constitutional Reform",
-      "summary": "By Fatou Sillah Ousainou Darboe, the leader of the United Democratic Party (UDP), has urged Gambians to give the opposition a majority in the National Assembly, arguing that opposition control of the legislature would help advance constitutional reform and guard against the co...",
-      "sourceId": "kerr-fatou",
-      "sourceName": "Kerr Fatou",
-      "sourceUrl": "https://kerrfatou.com/feed/",
-      "originalUrl": "https://www.kerrfatou.com/darboe-urges-gambians-to-give-opposition-parliamentary-majority-to-advance-constitutional-reform/",
-      "publishedAt": "2026-12-18T19:02:33.000Z",
-      "collectedAt": "2026-12-18T23:32:04.349Z",
+      "id": "0e8260861723aceb",
+      "title": "Essa’s Pharmacy Shut Down by High Court Over Alleged Child Maintenance Arrears",
+      "summary": "A prominent pharmacist, Essa Camara, was left shocked after officials from the Sheriff Division reportedly shut…\nThe post Essa’s Pharmacy Shut Down by High Court Over Alleged Child Maintenance Arrears appeared first on What's On Gambia.",
+      "sourceId": "whats-on-gambia",
+      "sourceName": "What's On Gambia",
+      "sourceUrl": "https://whatson-gambia.com/feed/",
+      "originalUrl": "https://whatson-gambia.com/essas-pharmacy-shut-down-by-high-court-over-alleged-child-maintenance-arrears/",
+      "publishedAt": "2026-12-16T04:47:53.000Z",
+      "collectedAt": "2027-01-01T02:35:44.379Z",
       "region": "banjul",
       "categories": [
-        "politics",
-        "diaspora"
+        "business"
       ],
       "contentType": "article",
       "thumbnailUrl": null,
-      "author": "Admin",
+      "author": "Eddy Jatta",
       "language": "en",
       "isGoodNews": false,
       "isOfficialSource": false,
@@ -2069,7 +2112,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T20:52:21.900Z",
-    "count": 90
+    "generatedAt": "2027-01-01T02:35:50.387Z",
+    "count": 92
   }
 }

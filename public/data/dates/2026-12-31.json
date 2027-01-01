@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "id": "e5a82b6f67649957",
+      "title": "Barrow Thanks Gambians for Third-Term Mandate, Calls for National Unity in New Year Address",
+      "summary": "By Makutu Manneh President Adama Barrow expressed gratitude to Gambians for electing him to a third term, using his New Year’s address to call for national reconciliation and unity while pledging to build on his administration’s development agenda over the next five years. In ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/barrow-thanks-gambians-for-third-term-mandate-calls-for-national-unity-in-new-year-address/",
+      "publishedAt": "2026-12-31T22:46:32.000Z",
+      "collectedAt": "2027-01-01T02:35:46.278Z",
+      "region": "banjul",
+      "categories": [
+        "politics"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Makutu Manneh",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "a1b8df927f4eed7e",
+      "title": "Darboe Favors Barrow Over Jammeh but Accuses Him of Abandoning 2016 Reform Promises",
+      "summary": "By Seedy Jobe Ousainu Darboe, the secretary general and leader of the United Democratic Party (UDP), has said he would choose President Adama Barrow over former President Yahya Jammeh, despite his sharp criticism of the current administration and its failure to deliver on the ...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/darboe-favors-barrow-over-jammeh-but-accuses-him-of-abandoning-2016-reform-promises/",
+      "publishedAt": "2026-12-31T20:59:39.000Z",
+      "collectedAt": "2027-01-01T02:35:46.278Z",
+      "region": "banjul",
+      "categories": [
+        "politics",
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Seedy Jobe",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
+      "id": "b56e828a4b8dad49",
+      "title": "Disability Advocate Muktarr Touray Calls for Greater Political Inclusion and Representation",
+      "summary": "By Fatou Sillah Muktarr Touray, a teacher and disability rights advocate, has called on political parties in The Gambia to give persons with disabilities greater representation in their leadership structures and decision-making bodies, criticizing what he described as symbolic...",
+      "sourceId": "kerr-fatou",
+      "sourceName": "Kerr Fatou",
+      "sourceUrl": "https://kerrfatou.com/feed/",
+      "originalUrl": "https://www.kerrfatou.com/disability-advocate-muktarr-touray-calls-for-greater-political-inclusion-and-representation/",
+      "publishedAt": "2026-12-31T20:53:11.000Z",
+      "collectedAt": "2027-01-01T02:35:46.278Z",
+      "region": "banjul",
+      "categories": [
+        "diaspora"
+      ],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Fatou Sillah",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "02da90d7efedff3e",
       "title": "Gitteh Says Comium-Sonatel Deal Is Illegal, Must Be Reversed",
       "summary": "By Seedy Jobe Ahmad Gitteh, special adviser to the minister of communications and digital economy, said on Thursday that the reported sale of a stake in Comium to Senegalese telecommunications giant Sonatel was illegal, arguing that the transaction lacked the requisite ministe...",
@@ -208,7 +278,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-31T20:52:21.900Z",
-    "count": 9
+    "generatedAt": "2027-01-01T02:35:50.387Z",
+    "count": 12
   }
 }
