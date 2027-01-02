@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "674092ba5678a636",
+      "title": "Parents Urged to Educate Girls About Menstruation as SGSA Distributes 640 Sanitary Pads",
+      "summary": "By Mama A. Touray Parents have been urged to educate their daughters about menstruation before they experience their first period, as the Sare Gubu Students Association (SGSA) distributes 640 sanitary pads to promote menstrual hygiene and reproductive health awareness in rural...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/parents-urged-to-educate-girls-about-menstruation-as-sgsa-distributes-640-sanitary-pads/",
+      "publishedAt": "2027-01-02T12:05:52.000Z",
+      "collectedAt": "2027-01-02T18:08:56.994Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8d1b07f1ea81a922",
       "title": "Ebrima Dibba Says UNITE Will Contest All Future Elections, Dismisses Doubts Over Party’s Future",
       "summary": "By Fatou Sillah Ebrima Dibba, the national president of UNITE Party, has reaffirmed the party’s commitment to remaining an active force in Gambian politics, saying it will contest all future elections and was not established solely to participate in the 2026 presidential race....",
@@ -2267,33 +2288,10 @@
       "isOfficialSource": false,
       "embedUrl": null,
       "status": "published"
-    },
-    {
-      "id": "5800f27115de33e0",
-      "title": "Why Adama Fadera Should Be Kiang Central’s Next National Assembly Member",
-      "summary": "OPINION By Buba Gagigo I know Adama Fadera not from politics, but from school. We were college classmates for three years, and for all three years, he showed absolute leadership. While others were thinking about themselves, Adama was always talking about one thing: how he want...",
-      "sourceId": "the-fatu-network",
-      "sourceName": "The Fatu Network",
-      "sourceUrl": "https://thefatunetwork.com/feed/",
-      "originalUrl": "https://thefatunetwork.com/why-adama-fadera-should-be-kiang-centrals-next-national-assembly-member/",
-      "publishedAt": "2026-12-21T14:35:55.000Z",
-      "collectedAt": "2026-12-21T14:51:04.106Z",
-      "region": "banjul",
-      "categories": [
-        "politics"
-      ],
-      "contentType": "article",
-      "thumbnailUrl": null,
-      "author": "Hadram Hydara",
-      "language": "en",
-      "isGoodNews": false,
-      "isOfficialSource": false,
-      "embedUrl": null,
-      "status": "published"
     }
   ],
   "meta": {
-    "generatedAt": "2027-01-02T11:16:24.025Z",
+    "generatedAt": "2027-01-02T18:09:01.985Z",
     "count": 100
   }
 }

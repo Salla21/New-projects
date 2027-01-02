@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "674092ba5678a636",
+      "title": "Parents Urged to Educate Girls About Menstruation as SGSA Distributes 640 Sanitary Pads",
+      "summary": "By Mama A. Touray Parents have been urged to educate their daughters about menstruation before they experience their first period, as the Sare Gubu Students Association (SGSA) distributes 640 sanitary pads to promote menstrual hygiene and reproductive health awareness in rural...",
+      "sourceId": "the-fatu-network",
+      "sourceName": "The Fatu Network",
+      "sourceUrl": "https://thefatunetwork.com/feed/",
+      "originalUrl": "https://thefatunetwork.com/parents-urged-to-educate-girls-about-menstruation-as-sgsa-distributes-640-sanitary-pads/",
+      "publishedAt": "2027-01-02T12:05:52.000Z",
+      "collectedAt": "2027-01-02T18:08:56.994Z",
+      "region": "banjul",
+      "categories": [],
+      "contentType": "article",
+      "thumbnailUrl": null,
+      "author": "Hadram Hydara",
+      "language": "en",
+      "isGoodNews": false,
+      "isOfficialSource": false,
+      "embedUrl": null,
+      "status": "published"
+    },
+    {
       "id": "8d1b07f1ea81a922",
       "title": "Ebrima Dibba Says UNITE Will Contest All Future Elections, Dismisses Doubts Over Party’s Future",
       "summary": "By Fatou Sillah Ebrima Dibba, the national president of UNITE Party, has reaffirmed the party’s commitment to remaining an active force in Gambian politics, saying it will contest all future elections and was not established solely to participate in the 2026 presidential race....",
@@ -2047,7 +2068,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/semesters-to-meet-home-based-girls-at-new-years-eve-pool-party/",
       "publishedAt": "2026-12-16T04:51:38.000Z",
-      "collectedAt": "2027-01-02T11:16:18.901Z",
+      "collectedAt": "2027-01-02T18:08:56.895Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2070,7 +2091,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/father-languishes-in-mile-2-prison-for-five-years-over-alleged-rpe-of-daughter-as-family-cries-foul/",
       "publishedAt": "2026-12-16T04:50:20.000Z",
-      "collectedAt": "2027-01-02T11:16:18.901Z",
+      "collectedAt": "2027-01-02T18:08:56.895Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2093,7 +2114,7 @@
       "sourceUrl": "https://whatson-gambia.com/feed/",
       "originalUrl": "https://whatson-gambia.com/essas-pharmacy-shut-down-by-high-court-over-alleged-child-maintenance-arrears/",
       "publishedAt": "2026-12-16T04:47:53.000Z",
-      "collectedAt": "2027-01-02T11:16:18.901Z",
+      "collectedAt": "2027-01-02T18:08:56.895Z",
       "region": "banjul",
       "categories": [
         "business"
@@ -2109,7 +2130,7 @@
     }
   ],
   "meta": {
-    "generatedAt": "2027-01-02T11:16:24.025Z",
-    "count": 92
+    "generatedAt": "2027-01-02T18:09:01.985Z",
+    "count": 93
   }
 }
